@@ -1,0 +1,10 @@
+Prompt Key | Input Tokens | Output Tokens | Total Tokens |
+================================================================================
+Business Needs and Requirements | 301 | 0 | 301 | 
+Key Stakeholders | 128 | 0 | 128 | 
+Key Milestones with Timelines | 125 | 0 | 125 | 
+Executive Summary | 140 | 0 | 140 | 
+Purpose | 138 | 0 | 138 | 
+Objectives | 138 | 0 | 138 | 
+
+Total Tokens: 970

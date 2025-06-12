@@ -1,0 +1,179 @@
+Section,Content
+Executive Summary,"This document outlines the requirements for the integration of the Customer Relationship Management (CRM) systems of the Parent Company and Target Company Brands. The primary objective of this initiative is to migrate Target Company’s CRM data into the Parent Company’s Salesforce-based CRM platform, thereby enhancing data accuracy, reporting capabilities, and customer relationship workflows. 
+
+The integration will encompass the migration of critical data elements, including accounts, contacts, products, and opportunities, while also streamlining lead and opportunity management processes. A Master Data Management (MDM) solution will be defined and implemented to harmonize data across both organizations, ensuring consistency and reliability in reporting and analytics.
+
+Key stakeholders, including the Project Sponsor and Project Coordinator, will oversee the project to ensure alignment with strategic goals and operational efficiency. The project is designed to facilitate better account planning and commercialization processes, ultimately improving sales efficiency and effectiveness post-acquisition.
+
+The scope of the project includes data migration, integration of lead management processes, development of interim MDM solutions, and enhanced reporting capabilities. However, it will not cover product creation or updates beyond the agreed-upon scope, nor will it involve manual PIB process updates or automation.
+
+This initiative is critical for achieving operational alignment and maximizing the value of the combined entities, with a focus on adhering to budget and timeline constraints to avoid delays in post-acquisition activities."
+Purpose,"The integration of the disparate CRM systems of Parent Company and Target Company Brands is essential to enhance operational efficiency and strategic alignment following the acquisition. This document outlines the requirements necessary to successfully migrate Target Company’s CRM data into Parent Company’s Salesforce-based CRM platform. By consolidating customer relationship management processes, the project aims to improve data accuracy, streamline lead and opportunity management, and facilitate better reporting and analytics capabilities. The initiative will ensure that both companies operate under a unified CRM framework, enabling improved customer relationship workflows and enhanced sales performance. This document serves as a comprehensive guide for the implementation team, detailing the necessary specifications and requirements to achieve a successful integration and alignment of CRM functionalities across both organizations."
+Objectives,"1. Migrate all relevant CRM data from Target Company’s legacy system to Parent Company’s Salesforce-based CRM platform, ensuring the integrity and accuracy of accounts, contacts, products, and opportunities.
+
+2. Define and implement a Master Data Management (MDM) solution that harmonizes and standardizes data across both Parent Company and Target Company, facilitating a unified view of customer information.
+
+3. Update and align lead import processes to integrate seamlessly with Parent Company’s CRM, ensuring that the selling processes of Target Company are effectively incorporated.
+
+4. Enhance lead and opportunity management workflows to improve tracking, follow-up, and conversion rates, thereby optimizing sales performance across both organizations.
+
+5. Develop robust reporting and analytics capabilities that provide insights into opportunities and sales performance, enabling data-driven decision-making and strategic planning.
+
+6. Facilitate operational alignment between Parent Company and Target Company by improving account planning and commercialization processes, ultimately enhancing overall sales efficiency and effectiveness."
+Business Needs and Requirements,"### Business Requirements Document (BRD) for CRM Consolidation
+
+#### 1. Functional Requirements
+
+**1.1 Customer Creation Process**
+- **Requirement**: New customers must be created in the Target Master Data Management (MDM) system.
+- **Acceptance Criteria**:
+  - A defined process for creating new customers in Target MDM is documented.
+  - New customer entries are validated against existing records to prevent duplication.
+  - A notification system is in place to alert relevant stakeholders upon successful customer creation.
+
+**1.2 Customer Data Maintenance**
+- **Requirement**: The process for maintaining customer data, including updates and retirements, must be established.
+- **Acceptance Criteria**:
+  - A documented procedure for updating customer information in Target MDM is available.
+  - A data governance process is defined for handling dormant or duplicate customer records.
+  - Regular audits are conducted to ensure data accuracy and compliance with governance standards.
+
+**1.3 Order Management Integration**
+- **Requirement**: Orders must be processed through the Parent Company CRM platform, with no integration to the legacy Target Company CRM.
+- **Acceptance Criteria**:
+  - Orders are successfully created and tracked in the Parent Company CRM without reliance on the legacy system.
+  - A manual process for order entry is documented and communicated to all relevant users.
+  - Confirmation emails are sent to stakeholders upon order completion.
+
+**1.4 Reporting and Analytics**
+- **Requirement**: Reporting capabilities must be established to provide operational insights and analytics.
+- **Acceptance Criteria**:
+  - Existing operational reports from the Parent Company CRM are accessible to Target Company sellers.
+  - Sales data from Target Company is integrated into the Parent Company’s MicroStrategy for analytical reporting.
+  - Dashboards are created to visualize key performance metrics relevant to sales and customer management.
+
+**1.5 Data Migration and Cleansing**
+- **Requirement**: A one-time data migration process must be defined for transferring legacy data to the new system.
+- **Acceptance Criteria**:
+  - A data cleansing strategy is documented and executed prior to migration.
+  - All relevant data from the legacy system is successfully migrated to the Parent Company CRM.
+  - Post-migration validation confirms data integrity and completeness.
+
+#### 2. Technical Requirements
+
+**2.1 Integration with Parent Company CRM**
+- **Requirement**: The Target Company CRM must integrate with the Parent Company CRM for seamless data flow.
+- **Acceptance Criteria**:
+  - Integration points are identified and documented, including field mappings between systems.
+  - Data transfer processes are established to ensure real-time updates where applicable.
+  - A testing plan is executed to validate integration functionality before go-live.
+
+**2.2 Master Data Management (MDM) Strategy**
+- **Requirement**: An MDM strategy must be developed to govern customer and product data.
+- **Acceptance Criteria**:
+  - A comprehensive MDM framework is documented, outlining roles, responsibilities, and processes.
+  - Data governance policies are established and communicated to all stakeholders.
+  - Regular reviews of MDM processes are scheduled to ensure ongoing compliance and effectiveness.
+
+**2.3 User Roles and Permissions**
+- **Requirement**: User roles and permissions must be defined to control access to the CRM systems.
+- **Acceptance Criteria**:
+  - A role-based access control model is documented, specifying permissions for different user groups.
+  - User training is conducted to ensure understanding of access levels and responsibilities.
+  - Access logs are implemented to monitor user activity and ensure compliance with security policies.
+
+#### 3. Additional Considerations
+- **Change Management**: A change management plan must be developed to address user adoption and training needs.
+- **Stakeholder Communication**: Regular updates must be provided to stakeholders throughout the project lifecycle to ensure alignment and transparency.
+- **Risk Management**: A risk assessment must be conducted to identify potential challenges and mitigation strategies related to the CRM consolidation.
+
+This BRD outlines the essential requirements for the CRM consolidation project, ensuring that all functional and technical aspects are addressed to achieve a successful integration between the Parent Company and Target Company systems."
+Key Stakeholders,"**Primary Decision-Makers and Impacted Departments/Teams**
+
+1. **SPEAKER_05 (Role: Project Lead)**
+   - **Responsibilities:** Oversee the CRM consolidation project, make high-level decisions regarding the integration of the Parent Company CRM platform and Legacy Target Company CRM, and ensure alignment with business objectives.
+   - **Sign-off Authority:** Final approval of the Business Requirement Document (BRD) and project deliverables.
+
+2. **SPEAKER_00 (Role: Business Relationship Manager - IT)**
+   - **Responsibilities:** Act as a liaison between IT and business units, facilitate communication, and ensure that the technical requirements align with business needs. Lead the assessment of current and future state processes.
+   - **Sign-off Authority:** Review and approve technical aspects of the BRD.
+
+3. **SPEAKER_01 (Role: Sales Team Representative)**
+   - **Responsibilities:** Provide insights on sales processes, ensure that the CRM system meets the needs of the sales team, and contribute to defining requirements for opportunity management and account planning.
+   - **Sign-off Authority:** Review and provide feedback on sales-related requirements in the BRD.
+
+4. **SPEAKER_03 (Role: Project Team Member)**
+   - **Responsibilities:** Contribute to the analysis of in-flight projects that may impact the CRM consolidation, assist in identifying key areas of impact, and support the overall project execution.
+   - **Sign-off Authority:** Review and provide input on project scope and requirements.
+
+5. **SPEAKER_04 (Role: Process Owner)**
+   - **Responsibilities:** Define and document business processes related to CRM usage, ensure that the new system aligns with existing workflows, and oversee the integration of master data management processes.
+   - **Sign-off Authority:** Review and approve business process documentation in the BRD.
+
+6. **SPEAKER_02 (Role: Data Management Specialist)**
+   - **Responsibilities:** Ensure that master data is accurately migrated and maintained, oversee data governance processes, and contribute to the design of data integration strategies.
+   - **Sign-off Authority:** Review and approve data-related requirements in the BRD.
+
+7. **SPEAKER_10 (Role: Project Oversight)**
+   - **Responsibilities:** Provide oversight and guidance on project direction, ensure alignment with strategic goals, and facilitate stakeholder engagement throughout the project lifecycle.
+   - **Sign-off Authority:** Final review and approval of the overall project direction and deliverables.
+
+8. **SPEAKER_06 (Role: Reporting Analyst)**
+   - **Responsibilities:** Define reporting requirements and ensure that the new CRM system can generate necessary reports for business analysis and decision-making.
+   - **Sign-off Authority:** Review and approve reporting requirements in the BRD.
+
+Each stakeholder will play a critical role in the successful implementation of the CRM consolidation project, ensuring that all aspects of the business are considered and that the final deliverables meet the needs of the organization."
+Key Milestones with Timelines,"1. **Project Kickoff**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** All stakeholders are identified, project scope is defined, and initial project plan is established.
+
+2. **Current State Assessment**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** Comprehensive analysis of existing CRM systems (Legacy Target Company CRM and Parent Company CRM platform) is completed, including data mapping and identification of gaps.
+
+3. **Requirements Gathering**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** All business requirements are documented, reviewed, and approved by stakeholders, including MDM and order management needs.
+
+4. **Design Phase**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** High-level design of the consolidated CRM system is completed, including data migration strategy and integration points.
+
+5. **Development and Configuration**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** The Parent Company CRM platform is configured according to the approved design, and necessary customizations are developed.
+
+6. **Data Migration Planning**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** Data migration plan is finalized, including cleansing, mapping, and validation processes for customer and product data.
+
+7. **Testing Phase**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** All testing (unit, system, user acceptance) is completed, and any identified issues are resolved.
+
+8. **Training and Change Management**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** Training materials are developed, and training sessions for end-users are conducted, ensuring users are prepared for the transition.
+
+9. **Go-Live Preparation**
+   - **Start Date:** [Insert Date]
+   - **End Date:** [Insert Date]
+   - **Completion Criteria:** Final readiness assessment is completed, and all stakeholders approve the go-live decision.
+
+10. **Go-Live**
+    - **Start Date:** [Insert Date]
+    - **End Date:** [Insert Date]
+    - **Completion Criteria:** The consolidated CRM system is live, and initial post-launch support is in place.
+
+11. **Post-Go-Live Support and Review**
+    - **Start Date:** [Insert Date]
+    - **End Date:** [Insert Date]
+    - **Completion Criteria:** Post-go-live support is provided for a defined period, and a review meeting is held to assess project success and gather feedback for future improvements."

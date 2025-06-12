@@ -1,0 +1,438 @@
+This is a followup Q&A session is various stakeholders
+Speaker SPEAKER_06:  Let me know if I need to make it bigger or is that good?
+Speaker SPEAKER_06: Just put glasses on.
+Speaker SPEAKER_06:  It's good.
+Speaker SPEAKER_05: Yeah, and I think this is maybe just a. Just just an alignment of the of some assumptions.
+Speaker SPEAKER_05: So I guess we'll start with with opportunity management.
+Speaker SPEAKER_05: So you know, there's a fundamental difference in when something is considered closed one.
+Speaker SPEAKER_05: You know, in in the demo world, it's you know, it's not until shipped, but in in the venture world, it's when when confirmed.
+Speaker SPEAKER_05:  when the confirmed stage is complete.
+Speaker SPEAKER_05: I just want to make sure that we're all aligned, that we're going to kind of follow the edge selling cycle process.
+Speaker SPEAKER_05: Any questions about that one?
+Speaker SPEAKER_02: So you're saying the difference between when it gets confirmed, right?
+Speaker SPEAKER_05: And the process itself, right?
+Speaker SPEAKER_05: Yeah, when it's technically closed one.
+Speaker SPEAKER_05: Right.
+Speaker SPEAKER_05: So let's... Yeah, go ahead.
+Speaker SPEAKER_02:  No, no, no.
+Speaker SPEAKER_02: So just to, again, just to confirm and clarify, what we're saying is like those two processes are different, Parent Company CRM platform (that Target Company is migrating) and what's happening in Legacy Target Company CRM, right?
+Speaker SPEAKER_02: From the overall, we have a Parent Company CRM platform (that Target Company is migrating) edge setting cycle that Legacy Target Company CRM has its own, you know, process of from idea all the way to close.
+Speaker SPEAKER_02: The key call out that you're saying is that Target Company does not consider close one until the first shipment.
+Speaker SPEAKER_02: Correct.
+Speaker SPEAKER_02:  Parent Company, you know, through the edge setting cycle, consider a close one, right?
+Speaker SPEAKER_02: When it's marked that, okay, yep, we got a confirmation or commitment from the customer saying that, hey, you know, we're good.
+Speaker SPEAKER_02: That's what close one means versus Target Company.
+Speaker SPEAKER_02: The first shipment is when it happens, right?
+Speaker SPEAKER_02: And that is also, just to clarify, that's a manual process, right?
+Speaker SPEAKER_02: There's no integration from ERP saying that, hey, order got shipped and that's why it got changed, right?
+Speaker SPEAKER_02:  For Target Company.
+Speaker SPEAKER_07: For Target Company, again, it was installed simply because, again, when we had Salesforce, same as the Parent Company CRM platform (that Target Company is migrating) side, we just ran into it a number of times in which a salesperson would say sold, closed, and then when we'd be going through the opportunities,
+Speaker SPEAKER_07:  Somebody in senior leadership would say, well, this is sold, but where are the cases yet?
+Speaker SPEAKER_07: And it got to be a frustrating conversation, that's why we added, all right, we've got confirmation from the customer, it's actually not sold until I've got an invoice.
+Speaker SPEAKER_02: Okay, but that is also, just to clarify, Peter, right, that's a manual process, right?
+Speaker SPEAKER_02: Somebody marking that in the system, right?
+Speaker SPEAKER_02: Correct.
+Speaker SPEAKER_02:  Okay, perfect.
+Speaker SPEAKER_02: So, okay, so it is a first shipment, which is more of a confirmation that whatever was committed, we're seeing it in the order, right?
+Speaker SPEAKER_02: From the customer.
+Speaker SPEAKER_03: Okay, so that's the key difference.
+Speaker SPEAKER_03: Shailesh, I think the question, I think what Francisco was trying to ask also was, what would be the to-be process?
+Speaker SPEAKER_08: You know, so the question... Yeah, going forward, I'll just answer that.
+Speaker SPEAKER_08: I mean, going forward, we're not going to maintain two different
+Speaker SPEAKER_08:  balance cycles and stages, right?
+Speaker SPEAKER_08: So the edge selling cycle will be what will engage with the Target Company team going forward.
+Speaker SPEAKER_08: Peter, I like, we have the same challenge though, to your point around validation of close rates.
+Speaker SPEAKER_08: So we can, my solve for that would be to work with sales reporting to validate the sale and do some kind of post-close
+Speaker SPEAKER_08:  analysis, which we've done before.
+Speaker SPEAKER_08: So we can solve it through sales reporting, but it's a good call out.
+Speaker SPEAKER_02: Perfect.
+Speaker SPEAKER_02: So we're going to go forward with an extending cycle, right?
+Speaker SPEAKER_02: With the close one as soon as the commitment from the customers there, and then enforced through reporting or validated through reporting.
+Speaker SPEAKER_02: Correct.
+Speaker SPEAKER_02: Yeah, perfect.
+Speaker SPEAKER_02: Thanks.
+Speaker SPEAKER_09: Bill, that is not in place today.
+Speaker SPEAKER_09: Am I correct?
+Speaker SPEAKER_08:  No, but we've we've done it before, but we yeah, we should.
+Speaker SPEAKER_08: It's something we can work on through Audrey and Mark and so forth.
+Speaker SPEAKER_09: Yeah, it'd be, but it wouldn't be part of the MVP for getting Dima up and running, correct?
+Speaker SPEAKER_08: Correct, OK.
+Speaker SPEAKER_09: I just want to make it clear that yeah, good point.
+Speaker SPEAKER_03: It won't be, so it won't be.
+Speaker SPEAKER_03: So I didn't miss miss that point.
+Speaker SPEAKER_03: So are we saying it will move
+Speaker SPEAKER_03:  The process and the process is not been established in Parent Company CRM platform (that Target Company is migrating).
+Speaker SPEAKER_03: Did I hear that or did I misunderstand?
+Speaker SPEAKER_08: We're going to move to the edge selling cycle, which is the Parent Company CRM platform (that Target Company is migrating) process, correct?
+Speaker SPEAKER_02: That I think the reporting needs to be built, right?
+Speaker SPEAKER_02: I think that's what we're saying.
+Speaker SPEAKER_08: Reporting after the fact.
+Speaker SPEAKER_09: Oh OK, but it's not part of the diamond integration.
+Speaker SPEAKER_02: That's not part of the MVP.
+Speaker SPEAKER_02: Be clear, yeah.
+Speaker SPEAKER_02: Got it, thank you.
+Speaker SPEAKER_02:  All right, Francisco.
+Speaker SPEAKER_05: Then the second part of this, currently it is kind of a one product per opportunity paradigm in DIMA, but in the edge selling cycle, it's kind of one opportunity can have multiple things in it.
+Speaker SPEAKER_05: So just confirming that we'll kind of follow that.
+Speaker SPEAKER_07: And just calling out why ours did that, is that when we would go into an opportunity, sometimes it would be across
+Speaker SPEAKER_07:  multiple product categories and or products within an RFP or inside of an opportunity may fall off while others stay on.
+Speaker SPEAKER_07: It was not, and again, that's the reason why we did it that way.
+Speaker SPEAKER_07: It was a little bit of a learning curve for us as well.
+Speaker SPEAKER_07: Again, coming from a Salesforce platform, we were used to the opportunity
+Speaker SPEAKER_07:  being at a higher level, not down to the skew level.
+Speaker SPEAKER_07: So it was somewhat new to us as we started learning Legacy Target Company CRM and doing it at that point.
+Speaker SPEAKER_08: We've had the same challenge when we have opportunities that have multiple products categories where some are won, some are lost.
+Speaker SPEAKER_08: So it's a training opportunity for us that we've
+Speaker SPEAKER_08:  been reinforcing from a business process to make sure that you close out the appropriate products when you close out the total opportunity.
+Speaker SPEAKER_08: I don't know, Audrey, if you want to share anything else.
+Speaker SPEAKER_01: Yeah, just to add to this, yeah, we do allow multiple OLIs.
+Speaker SPEAKER_01:  within an opportunity O line, meaning opportunity line items, basically products.
+Speaker SPEAKER_01: But existing products versus new products follow a different path in our system, even though it's in the same opportunity.
+Speaker SPEAKER_01: So something that's like an existing product, we already produce it, it goes through our forecast submittal process, which is like our SNOP and demand planning approvals.
+Speaker SPEAKER_01: If it's a new product, it goes through PCS, which is our commercialization system.
+Speaker SPEAKER_01: So it's two different paths.
+Speaker SPEAKER_01:  even though it's in the same opportunity.
+Speaker SPEAKER_07: And the potential for that happening within our system using the PIB could be part of an opportunity along with established items.
+Speaker SPEAKER_07: Can't we have the same situation?
+Speaker SPEAKER_06: Yeah.
+Speaker SPEAKER_06: Perfect.
+Speaker SPEAKER_02: So I think that clarifies that we're going to go forward with having multiple products in the opportunity there.
+Speaker SPEAKER_05: Thanks.
+Speaker SPEAKER_05: And then the last one on this
+Speaker SPEAKER_05:  On this topic is today there is in the demo world is kind of a prior like an opportunity priority that's assigned, you know.
+Speaker SPEAKER_05: How are we doing that in Parent Company CRM platform (that Target Company is migrating) today?
+Speaker SPEAKER_05: And you know, will we adopt the Parent Company CRM platform (that Target Company is migrating)?
+Speaker SPEAKER_05: Process is there any prioritization?
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_01: I would call it prioritization.
+Speaker SPEAKER_01: We have two record types in Parent Company CRM platform (that Target Company is migrating).
+Speaker SPEAKER_01: One is a fast track and one is an actual opportunity.
+Speaker SPEAKER_01:  simple change in forecast, increase, decrease, okay.
+Speaker SPEAKER_01: An opportunity is something we're actually working on winning a business, you know, or like RFPs, for example, you're trying to keep your existing business or win more.
+Speaker SPEAKER_01: So there's two record types in Parent Company CRM platform (that Target Company is migrating), and I don't know if you'd call that prioritization, but again, two different paths.
+Speaker SPEAKER_07: To be clear, if we're talking about the A, B, C, D,
+Speaker SPEAKER_07:  prioritization.
+Speaker SPEAKER_07: Right.
+Speaker SPEAKER_07: We did not, we had not gotten to the point of utilizing that part of Calypso.
+Speaker SPEAKER_07: We were trying to kind of get everybody to walk before we started prioritizing things.
+Speaker SPEAKER_08: Yep, that's exactly.
+Speaker SPEAKER_08: Peter, is that a segmentation, is that a segmentation criteria?
+Speaker SPEAKER_08: Is that what that is?
+Speaker SPEAKER_07: No, I think the idea being, hey, we're going to give priority to something that has, you know, that is of a larger size,
+Speaker SPEAKER_07:  and has a higher probability of success than something that might be smaller and less.
+Speaker SPEAKER_07: So it's prioritization possibly of resources and focus more than anything else.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: It's not a count.
+Speaker SPEAKER_07: No.
+Speaker SPEAKER_07: It was more, hey, if I've got, again, considering our size and I've got 350 opportunities, I can't focus on all of them at once.
+Speaker SPEAKER_07: Which ones come first?
+Speaker SPEAKER_07: That was going to be the intent of the use.
+Speaker SPEAKER_07: We just never got around to doing that.
+Speaker SPEAKER_02:  So we're OK, basically, not factoring that in the future solution.
+Speaker SPEAKER_08: That's what we're saying.
+Speaker SPEAKER_08: Because that's easy to solve with through reporting.
+Speaker SPEAKER_06: Perfect.
+Speaker SPEAKER_05: Moving on to territories.
+Speaker SPEAKER_05: Bill, this probably is a question for you.
+Speaker SPEAKER_05: Who's kind of our go-to for
+Speaker SPEAKER_02:  adapting or or reconciling the kind of the two territory structures uh you know because that will that will be a pretty critical um step for uh for this i think with audrey right audrey would be the the one bill who can help us out with the categorization or territory harmonization between the two or how would that work yeah i think um well
+Speaker SPEAKER_08:  Remind me team, is this something that our finance team technically manages on our side?
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: I mean, like if there's two Cisco's, we're going to have to kind of combine them because we cannot have two Cisco's in a system.
+Speaker SPEAKER_08: That part we'll manage is the accounts.
+Speaker SPEAKER_08: I think this is specific to territory, like sales territories.
+Speaker SPEAKER_08: Is that what we're referring to?
+Speaker SPEAKER_08: Can you define territory?
+Speaker SPEAKER_09:  can handle that in the interim.
+Speaker SPEAKER_09: I mean, basically.
+Speaker SPEAKER_09: We have.
+Speaker SPEAKER_09: If I make it real simple, we have a food service organization within Target Company.
+Speaker SPEAKER_09: Peter, I'm going to really simplify this, but we have two food service organizations.
+Speaker SPEAKER_09: One is a Target Company sales.
+Speaker SPEAKER_09: One is a Parent Company sales.
+Speaker SPEAKER_09: Those many of those.
+Speaker SPEAKER_09: Just on the food service side, the broad line distribution side report up
+Speaker SPEAKER_09:  either a DIMA or a Parent Company person.
+Speaker SPEAKER_09: So in essence, there are five, what is it, Peter?
+Speaker SPEAKER_09: Is there five or six people that came over from DIMA into the Parent Company organization that are now reporting up to a director?
+Speaker SPEAKER_09: So for all intents and purposes, we might have three regional account managers on the Parent Company side reporting into that director.
+Speaker SPEAKER_09: And on the DIMA side, we probably have all that
+Speaker SPEAKER_09:  rolled into one person.
+Speaker SPEAKER_09: So in the short term, we'll have three Parent Company territories and one Daima territory that segments those sales.
+Speaker SPEAKER_09: Longer term, that organization probably comes together into one, but for this purpose, we should assume that they're separate, in my opinion.
+Speaker SPEAKER_02: Because we don't know what the future state looks like.
+Speaker SPEAKER_02: So we'll work with you, right, Gary?
+Speaker SPEAKER_02: We'll work with you then to get that.
+Speaker SPEAKER_09:  Constantine and I can guide you through that.
+Speaker SPEAKER_02: Perfect.
+Speaker SPEAKER_07: And again, just from, you know, I'm being self-centered here.
+Speaker SPEAKER_07: From a convenience store standpoint, on the retail side, ours also is somewhat geographical, but it's going to be account-driven.
+Speaker SPEAKER_07: So it would be assigned accounts from that side.
+Speaker SPEAKER_07: So it'll be kind of new for both sides that we're doing that.
+Speaker SPEAKER_07:  I could work on that.
+Speaker SPEAKER_09: Yeah, I I get I get where you're coming from Peter.
+Speaker SPEAKER_09: At some point we have to those.
+Speaker SPEAKER_09: We kind of got the accounts so the cases 711.
+Speaker SPEAKER_09: Those are easy to assign.
+Speaker SPEAKER_09: It's the more the the distribution side.
+Speaker SPEAKER_09: It gets a little gray and you know my early design on that is if we can design if we know that a distributors exclusive to C stores, then we'll just point that to the C store division.
+Speaker SPEAKER_09:  If it's rolling through Broadline, we're going to have to do reporting on the backside because we don't have a solve for that.
+Speaker SPEAKER_09: Nobody in the industry does, to be quite honest with you.
+Speaker SPEAKER_09: So we're correct.
+Speaker SPEAKER_02: But we'll move forward.
+Speaker SPEAKER_02: I mean, not to solve it here, but we'll move it forward with you, Kerry, and then you can coordinate, right, with the Daimler folks to make it happen behind the scenes.
+Speaker SPEAKER_02: OK.
+Speaker SPEAKER_02: Makes sense.
+Speaker SPEAKER_02: Is Francisco going to move on?
+Speaker SPEAKER_02: I just want to make sure.
+Speaker SPEAKER_05: Yeah, off the back of that, we didn't really talk about kind of
+Speaker SPEAKER_05:  you know, targets or, you know, targets by territory or by account manager?
+Speaker SPEAKER_05: Or will we just fold into the Parent Company CRM platform (that Target Company is migrating) process for that?
+Speaker SPEAKER_02: Yeah, because there's a target piece in DIMA, right?
+Speaker SPEAKER_02: If I'm not mistaken, as part of the account man planning, you know, we have targets that goes through the activities or tasks, right, or calls.
+Speaker SPEAKER_02: And then within the calls, there are opportunities that are tied to the calls, right?
+Speaker SPEAKER_02:  So we're saying that that will basically fold into the account planning process within Parent Company CRM platform (that Target Company is migrating), which is a little different.
+Speaker SPEAKER_02: It has the large account planning and then there's territory management.
+Speaker SPEAKER_02: So we'll use this, the account planning structure within Parent Company CRM platform (that Target Company is migrating) moving forward.
+Speaker SPEAKER_08: Yes, which is just getting launched at Parent Company as well.
+Speaker SPEAKER_08: So it's new for everyone.
+Speaker SPEAKER_02: All right.
+Speaker SPEAKER_02:  But I think this is then the how should large accounts, so it's kind of related to that, Francisco, right?
+Speaker SPEAKER_02: Basically, we'll just have to- Hold on, hold on.
+Speaker SPEAKER_01: Hold on.
+Speaker SPEAKER_01: I have a question.
+Speaker SPEAKER_01: So, yeah, I think most of the DETarget Company people or food service, or I think all, so they will be doing territory management.
+Speaker SPEAKER_01: Mark, question for you.
+Speaker SPEAKER_01: How would we get their data?
+Speaker SPEAKER_01: You know, we're feeding the system like automatically.
+Speaker SPEAKER_01:  as far as master data.
+Speaker SPEAKER_04: We'd have to pull it in and put it in that application.
+Speaker SPEAKER_04: I mean, we need sales data to feed it if we're going to do that the same way.
+Speaker SPEAKER_01: Yeah, we need build back data.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_04: I mean, I don't know, Bill, where is this in the timeline scope, the territory management part?
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_04: Not.
+Speaker UNKNOWN: OK.
+Speaker SPEAKER_08: I mean, Carrie, I'll default to you.
+Speaker SPEAKER_08: I mean, how critical that is or not for
+Speaker SPEAKER_08:  the interim.
+Speaker SPEAKER_09: Yeah, I mean if we need integration of.
+Speaker SPEAKER_09: Forge data, which a doesn't exist today on the diamond side.
+Speaker SPEAKER_09: An integration of sales data, which is another project that the IT team is working on just to get something temporarily set up.
+Speaker SPEAKER_09: I can't see any scenario where that's in scope.
+Speaker SPEAKER_02: OK, so this is not a part of MVP.
+Speaker SPEAKER_02: That's what we're saying.
+Speaker SPEAKER_02: The territory management.
+Speaker SPEAKER_09: Yeah, longer term.
+Speaker SPEAKER_02:  Good point to note then for the MVP scope.
+Speaker SPEAKER_05: I know we have about less than 10 minutes.
+Speaker SPEAKER_05: Do we want to go through these or do you want to try?
+Speaker SPEAKER_02: Yeah, I'm going to like if you don't mind Francisco, let me prioritize with few things that like for example, calls to Parent Company CRM platform (that Target Company is migrating) task.
+Speaker SPEAKER_02: Like from again from Target Company perspective, there are calls.
+Speaker SPEAKER_02:  And Parent Company CRM platform (that Target Company is migrating), of course, has task.
+Speaker SPEAKER_02: So are we okay from historic perspective, like the data that's coming in from historic, are we okay from moving those calls into Parent Company CRM platform (that Target Company is migrating) task?
+Speaker SPEAKER_02: I think that is that the question, right, Francisco?
+Speaker SPEAKER_02: I just want to make sure I'm interpreting this correctly, right?
+Speaker SPEAKER_05: Yeah, I think we mainly just need a point of contact of mapping the data objects if needed.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: What's a call?
+Speaker SPEAKER_01: Hold on.
+Speaker SPEAKER_01: Is a call basically a task record
+Speaker SPEAKER_01:  In it is correct.
+Speaker SPEAKER_01: OK, let's just.
+Speaker SPEAKER_05: OK, yeah, it's just there's under a call.
+Speaker SPEAKER_01: There's different attributes and we just need to make sure we met those attributes to what's impossible because we may have a different like set of I don't know pick list values for a task, right?
+Speaker SPEAKER_05: Yeah, it probably will be different.
+Speaker SPEAKER_05: Yeah, correct.
+Speaker SPEAKER_01: OK, so I guess at this point who's doing the upload for this task?
+Speaker SPEAKER_02:  I'm just saying at this point, we'll just basically put it as we'll work with you Audrey on mapping this because of course there's going to be to your point.
+Speaker SPEAKER_02: I think we'll just have to go through that extensive mapping exercise between the calls and the Parent Company CRM platform (that Target Company is migrating) task and make sure that everything is adding up and then we'll confirm with the team to ensure that if there are missing gaps, how do we address those?
+Speaker SPEAKER_03: And I think Shaz, it'll be only the open tasks, right?
+Speaker SPEAKER_03: At the time of the go live.
+Speaker SPEAKER_03:  We're not talking about any historical.
+Speaker SPEAKER_01: That makes sense.
+Speaker SPEAKER_03: Yeah, so let's put that specifically.
+Speaker SPEAKER_03: That is only for the open tasks.
+Speaker SPEAKER_02: We will migrate into Parent Company CRM platform (that Target Company is migrating), but that OK that takes me to like historic.
+Speaker SPEAKER_02: I think that's that's that's a great point, but same time are we actually from historic data perspective we need to bring it in right?
+Speaker SPEAKER_02: Because that's part of the like all those opportunities that are already there.
+Speaker SPEAKER_02: Or should we not put that as part of the MVP scope?
+Speaker SPEAKER_09:  Peter, how long have we been, yeah, before we get too hung up on this, Peter, how long have we even been effectively using CRM, whether it was Salesforce or Legacy Target Company CRM for tasks, so to speak?
+Speaker SPEAKER_07: Keyword is effectively.
+Speaker SPEAKER_07: So again, we have been, I would love to say we'd be further along on this, but with
+Speaker SPEAKER_07:  all the chatter, all the stuff going on, there's probably been less of it.
+Speaker SPEAKER_07: I have been pushing at our team.
+Speaker SPEAKER_07: Some have done better than others, but I would say that this is not something in which they've done a great job in.
+Speaker SPEAKER_07: There's some that, as I said, have done better than others, and some are keeping up on it, but there's probably more in tune to the idea of
+Speaker SPEAKER_07:  opportunities than there are of tasks.
+Speaker SPEAKER_07: I don't think they've gotten very good at projecting targets and calls that are coming.
+Speaker SPEAKER_07: They kind of like as that opportunity happens, it suddenly gets brought in.
+Speaker SPEAKER_07: So, I don't know if that helps, but.
+Speaker SPEAKER_01: Yeah, I would say for the tasks, I mean, maybe Target Company just kind of starts fresh, like once they have access to the, you know, instead of loading history.
+Speaker SPEAKER_07:  I think that's what's happening.
+Speaker SPEAKER_07: There's a lot of people are going, well, we're going to be heading over here anyway.
+Speaker SPEAKER_07: They're not putting it in.
+Speaker SPEAKER_07: Correct.
+Speaker SPEAKER_07: But again, my push to them is also what a direction from Lewis, which was keep them doing this.
+Speaker SPEAKER_07: They need, one, we need the data, two, they need to build the discipline.
+Speaker SPEAKER_07: That's why I've been at them about it, that they're going to need to be good at this.
+Speaker SPEAKER_07:  unless I said some are better than others, but some are also going, well, I'm going to Salesforce, so why am I doing this?
+Speaker SPEAKER_02: I guess what we're making decision here is that we're not doing historic tasks, but we're doing historic opportunities then to bring that in, right?
+Speaker SPEAKER_02: Yeah.
+Speaker SPEAKER_02: Okay.
+Speaker SPEAKER_02: All right, so let's move on.
+Speaker SPEAKER_02: It seems like the Outlook integration required from calendar contact perspective, is that something you want or is it okay moving forward without having those contacts?
+Speaker SPEAKER_02: Do they currently use it?
+Speaker SPEAKER_02:  Any ways from Outlook to the Target Company Legacy Target Company CRM piece, Peter?
+Speaker SPEAKER_02: No.
+Speaker SPEAKER_02: No, right?
+Speaker SPEAKER_02: No.
+Speaker SPEAKER_02: OK.
+Speaker SPEAKER_02: So we don't have to worry about that then, right?
+Speaker SPEAKER_02: Integration.
+Speaker UNKNOWN: OK.
+Speaker SPEAKER_02: I think that will simplify the scope, if you will, for MVP.
+Speaker SPEAKER_02: So I think that, and to your earlier comment, for account planning perspective, the targets and so forth, you're not so keen on bringing the targets, right?
+Speaker SPEAKER_02: Or are you?
+Speaker SPEAKER_07: Targets being, again, in the Legacy Target Company CRM view, targets are
+Speaker SPEAKER_07:  tasks or calls coming forward, right?
+Speaker SPEAKER_07: Targets are not so much, you know, that's in that vernacular.
+Speaker SPEAKER_07: So if we're not bringing tasks and call forward, then no.
+Speaker SPEAKER_05: It's target accounts, not target revenue.
+Speaker SPEAKER_02: Right.
+Speaker SPEAKER_02: And I think I'm more leaning towards the lead management part of it, Peter, like
+Speaker SPEAKER_02:  Right?
+Speaker SPEAKER_02: We noticed that it was going through the account planning piece, like, you know, that the leads and whatnot are assigned as targets.
+Speaker SPEAKER_07: Objectives.
+Speaker SPEAKER_07: So, inside of the Legacy Target Company CRM world, those are objectives that are assigned.
+Speaker SPEAKER_07: So, like, when we come out of NRA or NAX, we'd assign to those.
+Speaker SPEAKER_07: But that was stopped, oh, God, maybe two, three months ago by Louis.
+Speaker SPEAKER_07: He wanted no more objectives being put in.
+Speaker SPEAKER_07: So, we stopped.
+Speaker SPEAKER_07:  So it sounds like there's any active objectives anymore.
+Speaker SPEAKER_02: Got it.
+Speaker SPEAKER_02: Okay.
+Speaker SPEAKER_02: So, so truly we don't doing so.
+Speaker SPEAKER_02: So I guess the question is the leads and whatnot.
+Speaker SPEAKER_02: Do we need to bring those leads in somehow or the process, you know, or do we start fresh?
+Speaker SPEAKER_07: I'd start fresh.
+Speaker SPEAKER_02: Okay.
+Speaker SPEAKER_02: So we don't need to worry about the leads then.
+Speaker UNKNOWN: Correct.
+Speaker SPEAKER_02: Okay.
+Speaker SPEAKER_02: I think that is that addressing Francisco, those questions about leads or do we need to go?
+Speaker SPEAKER_05: Yeah, that, that, that addresses, uh,
+Speaker SPEAKER_05:  That addresses that one.
+Speaker SPEAKER_05: I think in the five minutes we have, you know, data syndication is a good big topic we wanted to talk about and then any.
+Speaker SPEAKER_05: Any MDM decisions that need to be made?
+Speaker SPEAKER_02: Yeah, so do we Peter?
+Speaker SPEAKER_02: Do we use any data that's syndicated?
+Speaker SPEAKER_02: What that means is like you know we have data that's coming out from somewhere else like you know.
+Speaker SPEAKER_02: You know we had some data on Parent Company CRM platform (that Target Company is migrating).
+Speaker SPEAKER_02: Audrey, if you can refresh my memory, some of the data that we use from outside we use
+Speaker SPEAKER_07:  Yeah, no, it was just an internal system.
+Speaker SPEAKER_07: We have nothing being put into it from anything outside.
+Speaker SPEAKER_02: Okay, so that clarifies that.
+Speaker SPEAKER_02: And I think this is more IT.
+Speaker SPEAKER_02: And then MDM, Francisco, if you want to just clarify what was the question from the MDM perspective?
+Speaker SPEAKER_05: Well, just highlighting that, you know, we'll have to do a lot of mapping.
+Speaker SPEAKER_05: We're not doing this call, but if we have
+Speaker SPEAKER_05:  anyone to a good key contact for accounts, the contacts, products.
+Speaker SPEAKER_05: I know there's no concept of product platform, but a lot of that will have to be ironed out and then there'll have to be a solution and discussion about where we'll live.
+Speaker SPEAKER_03: I think, Francisco, you may also want to cover, will there be, what kind of integration needed, maintenance needed from Target Company into
+Speaker SPEAKER_03:  Parent Company CRM platform (that Target Company is migrating) where would that when those kind of discussions you know needs to be done from a scope perspective?
+Speaker SPEAKER_03: Like when you add a new account or a new product, how does it flow into, you know?
+Speaker SPEAKER_05: So yeah, so what will what will I guess my understanding is that there's no integrations with the RP on on the diamond side that you know when when a new account is created and then that order an order happens on that account, it's manually created.
+Speaker SPEAKER_05:  in ERP as well, is that a valid statement?
+Speaker SPEAKER_07: Correct.
+Speaker SPEAKER_07: We look at it two ways.
+Speaker SPEAKER_07: From a distributor side, somebody in the field cannot add a new distributor and it has to almost be manually done because that data flows out of our ERP into Legacy Target Company CRM.
+Speaker SPEAKER_07: If they haven't bought anything yet, they don't exist.
+Speaker SPEAKER_07: It's hard to add a distributor from a target or opportunity standpoint if they aren't already buying from us.
+Speaker SPEAKER_07:  Operators get added easily and get put into the system.
+Speaker SPEAKER_07: But yeah, that's the only way that that data is updated is through when we, again, from our ERP, publish out.
+Speaker SPEAKER_07: It'll publish back and tell us, we'll tell Legacy Target Company CRM, Legacy Target Company CRM will update throughout.
+Speaker SPEAKER_07: It's kind of a one-way stream.
+Speaker SPEAKER_07: It only goes into Legacy Target Company CRM.
+Speaker SPEAKER_02: Peter, just to confirm, what's the process?
+Speaker SPEAKER_08: How does that work, Peter?
+Speaker SPEAKER_08: Yeah, exactly.
+Speaker SPEAKER_08: Sorry.
+Speaker SPEAKER_08:  I'm sorry?
+Speaker SPEAKER_08: How does that process work, Peter?
+Speaker SPEAKER_08: So if I'm a salesperson and I need to add a new distributor, what do I do?
+Speaker SPEAKER_07: So they would then, usually what would end up happening, they'd contact Taylor from Legacy Target Company CRM, who would then kind of set them up as a kind of a one-off until there's a sale.
+Speaker SPEAKER_07: But once there's a sale, once we know that they've been set up, they have a customer number, then it would be something in which we would call
+Speaker SPEAKER_07:  say a Arlette, who then would trigger it to be flushed back through.
+Speaker SPEAKER_07: So then suddenly they would show up, that customer, that distributor would suddenly show up in the list of distributors inside of their region.
+Speaker SPEAKER_07: Once a customer number is set up, they show up.
+Speaker SPEAKER_08: And Arlette manages that.
+Speaker SPEAKER_07: Right.
+Speaker SPEAKER_07: Again, it's not something that, it's
+Speaker SPEAKER_07:  somewhat manual to do that.
+Speaker SPEAKER_07: You're going to have to notify somebody that, hey, this customer just came on and someone refreshed Legacy Target Company CRM.
+Speaker SPEAKER_07: They then send a note, they refresh back out to Legacy Target Company CRM with new information.
+Speaker SPEAKER_07: The reason we did it that way, quite honestly, was everybody's got a different name for some of these distributors.
+Speaker SPEAKER_07: Cisco National gets called Robert or Cisco half the time.
+Speaker SPEAKER_07: We only wanted one name.
+Speaker SPEAKER_07:  and this way we could control the name of the distributors and it fit within our system.
+Speaker SPEAKER_00: There is no interface from our ERP into Legacy Target Company CRM.
+Speaker SPEAKER_00: We did a one-time spreadsheet load, and so I'm not sure how that account gets added.
+Speaker SPEAKER_00: We're not doing anything to do that.
+Speaker SPEAKER_02:  Okay, so it's a manual process right now that we need to factor in, like as we go through the, you know, Parent Company CRM platform (that Target Company is migrating) piece, like how do we, I guess the need will be still there to update the data, right?
+Speaker SPEAKER_02: Whether it's operator as well as for, on the product side too, to be honest, right?
+Speaker SPEAKER_02: So new products need to be there.
+Speaker SPEAKER_09: I guess, how do we do that on the Parent Company side?
+Speaker SPEAKER_09: Because that's, go ahead Audrey, sorry.
+Speaker SPEAKER_01:  From a distributor standpoint, yes, you can add a distributor within Parent Company CRM platform (that Target Company is migrating), but you can't just do it like an operator.
+Speaker SPEAKER_01: There's going to be credit checks.
+Speaker SPEAKER_01: You got to fill out forms and submit that to finance.
+Speaker SPEAKER_01: Then someone sets it up on the ERP side and then it flows through.
+Speaker SPEAKER_04: But in both cases, they're added as a prospect.
+Speaker SPEAKER_00: That's correct.
+Speaker SPEAKER_04: They don't become active.
+Speaker SPEAKER_04:  records until it goes into ERP and flows back through to Parent Company CRM platform (that Target Company is migrating).
+Speaker SPEAKER_09: So you still have the ability to create opportunities against that prospect distributor?
+Speaker SPEAKER_01: You can.
+Speaker SPEAKER_09: Okay.
+Speaker SPEAKER_09: So I'm not sure what we're solving for.
+Speaker SPEAKER_08: We should just adopt our process, period.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_03: Yeah, but I think we need to make...
+Speaker SPEAKER_08:  But we need to make connections.
+Speaker SPEAKER_03: It happens.
+Speaker SPEAKER_03: So yeah, yeah, yeah.
+Speaker SPEAKER_03: So it's been exist for some time.
+Speaker SPEAKER_07: Sorry, go ahead.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_07: Within the way we go to market as different from venture.
+Speaker SPEAKER_07: There were very few distributors we didn't actually have set up or had an answer though, right?
+Speaker SPEAKER_07: So it was unique and weird when it would happen, but it wasn't something that happened very much.
+Speaker SPEAKER_07: They don't just I always look at it as.
+Speaker SPEAKER_07:  Yeah, I was like there's no, you know.
+Speaker SPEAKER_01: It's the same on our side.
+Speaker SPEAKER_01: We don't like always set up distributors like it's not a frequent thing.
+Speaker SPEAKER_04: It's very rare.
+Speaker SPEAKER_09: Once it's set up, if once we're live on Salesforce.
+Speaker SPEAKER_09: The rep, I believe, has the ability to set up that distributor account should they need to to capture an opportunity.
+Speaker SPEAKER_09:  It's just not official until they actually go through the process of getting credit approval, get the sale, take it over.
+Speaker SPEAKER_07: Yeah, so.
+Speaker SPEAKER_07: We were just doing it using TAIL as a manual way.
+Speaker SPEAKER_02: I need to jump off to another call, but thank you again.
+Speaker SPEAKER_08: Hold on one second, though, because I don't think you got an answer to that last question, which is a critical one, Shez, is who's going to work with him on the accounts.
+Speaker SPEAKER_08: So that's going to be Mark, Audrey,
+Speaker SPEAKER_08:  It's going to be Mark, Audrey, myself, and Kerry I'd like to start with on defining the one source of truth to the account name, one source of truth to the territories, all of that detail.
+Speaker SPEAKER_08: So that's who we'll work with.
+Speaker SPEAKER_03: Yeah, we'll recommend to have Arlette as well, because the systems would still be separate for some time, even though we are moving the Target Company sales into Parent Company CRM platform (that Target Company is migrating).
+Speaker SPEAKER_08:  I totally agree.
+Speaker SPEAKER_08: I was just identifying who on the Parent Company side was.
+Speaker SPEAKER_05: Yeah, yeah, and this is beyond the accounts.
+Speaker SPEAKER_05: This is products too, so yeah, and products exactly.
+Speaker SPEAKER_02: OK, and we'll share the notes in action items, but this is a definitely a follow up item that will make sure that will clarify.
+Speaker SPEAKER_02: Maybe it's a separate call or something just just on that topic.
+Speaker SPEAKER_02: I think so.
+Speaker SPEAKER_02: Thank you everyone.
+Speaker SPEAKER_06: Appreciate it.
+Speaker SPEAKER_06: Thanks.
+Speaker UNKNOWN:  you

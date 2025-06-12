@@ -1,0 +1,513 @@
+Speaker SPEAKER_03:  We got everybody, at least most of the people.
+Speaker SPEAKER_03: So Bill, you can hear us, right Bill?
+Speaker SPEAKER_02: Yes, sorry, my audio was set off.
+Speaker SPEAKER_12: Sorry about that.
+Speaker SPEAKER_12: You want to kick off Bill?
+Speaker SPEAKER_09: Yeah, go ahead.
+Speaker SPEAKER_12: Yeah, I'll get us started.
+Speaker SPEAKER_12: Thank you guys for joining today.
+Speaker SPEAKER_12: Looks like we've got a full house here.
+Speaker SPEAKER_12:  The intent of this session was really to try to map out the process that target company uses today for submitting forecasts.
+Speaker SPEAKER_12: So in our world, I think we typically, any increase or decrease in demand from a customer that needs to be communicated, I guess we just want to learn a little bit more about your current process and how we might be able to ultimately
+Speaker SPEAKER_12:  Embed that into our salesforce environment which is how ventura today submits our forecast so we.
+Speaker SPEAKER_12: I'll just give a little more background on that part from.
+Speaker SPEAKER_12:  From a process standpoint, Ventura does use Salesforce.
+Speaker SPEAKER_12: Our system, we refer to it as parent company CRM platform.
+Speaker SPEAKER_12: Within parent company CRM platform, when a sales team member executes a new piece of business, they'll submit a forecast submittal.
+Speaker SPEAKER_12: Once they've closed out, the opportunity is won.
+Speaker SPEAKER_12: That report, and maybe Carolina, you can help me with this part, it gets generated and sent back to the demand planning team, ultimately, I think,
+Speaker SPEAKER_12:  to execute it into their forecast.
+Speaker SPEAKER_12: But do you want to talk about the back end part a little bit, Caroline, if you don't mind?
+Speaker SPEAKER_00: Sure.
+Speaker SPEAKER_00: So a little bit of what Bill described.
+Speaker SPEAKER_00: We have our parent company CRM platformsystem where we input what's increasing, what's decreasing.
+Speaker SPEAKER_00: That goes through an approval process.
+Speaker SPEAKER_00: So that first approval is going to be SNLP.
+Speaker SPEAKER_00:  Um, and that's because we want to make sure that we check capacity at the plant level.
+Speaker SPEAKER_00: Um, and we want to make sure that we can accommodate that increase, um, and, you know, kind of get that approval going with, with the plants affected.
+Speaker SPEAKER_00: Um, once they provide their approval, um, it would go into a, another set of approvals with demand planning.
+Speaker SPEAKER_00: So they will review your forecast middle.
+Speaker SPEAKER_00: They will make sure what's changing.
+Speaker SPEAKER_00: Um, they will make those changes into their demand, uh, system.
+Speaker SPEAKER_00:  and they will go ahead and make their approval.
+Speaker SPEAKER_00: So there goes, we go through like two sets of approvals at that point.
+Speaker SPEAKER_00: And then there's a report that gets generated into our micro strategy system where the plants can access and they can see what is driving that forecast change, what's increasing, what's decreasing, what's being eliminated, and then take that action against at a plant level.
+Speaker SPEAKER_12:  Thanks, Carolina.
+Speaker SPEAKER_12: So enough about enough about our process, though.
+Speaker SPEAKER_12: We really wanted more.
+Speaker SPEAKER_12: More importantly, we wanted to hear about how do you guys do it today?
+Speaker SPEAKER_12: So I don't know who wants to kick us off.
+Speaker SPEAKER_12: I know Stacey mentioned, Michael, that you might be a good place to start, but happy to hear from any of you as far as how how you guys historically manage any of these, quote unquote, changes in demand, I guess, for lack of a better term.
+Speaker SPEAKER_10:  Yeah, pretty simple.
+Speaker SPEAKER_10: Sales, the sales team just tells us demand's going up or down.
+Speaker SPEAKER_10: Done.
+Speaker SPEAKER_10: No.
+Speaker SPEAKER_12: Calls over.
+Speaker SPEAKER_12: Thank you.
+Speaker SPEAKER_12: That was good.
+Speaker SPEAKER_01: I was going to start with they're supposed to tell us.
+Speaker SPEAKER_10: So we are we're working to the rough end of that.
+Speaker SPEAKER_10: Truly, it is about just just about that simple.
+Speaker SPEAKER_10: That said,
+Speaker SPEAKER_10:  There's not you mentioned you have two rounds of approval processes, increases and demand capture typically goes to our marketing and demand planning team as a notification, not as an approval process.
+Speaker SPEAKER_10: So it's just a nicety for them to be notified that.
+Speaker SPEAKER_10:  demand is increasing or decreasing via customers' demand or expectations.
+Speaker SPEAKER_10: Our, not demand planning, but our marketing team, the previous forecaster now, he and the rest of their team work to ensure that the customer is still within our minimum order quantity requirements.
+Speaker SPEAKER_10: That's based off of film currently, not based off of cases or pounds.
+Speaker SPEAKER_10: It's based off of film.
+Speaker SPEAKER_10:  That process is not going to be changed, but that's the process they currently use to make sure that it meets a certain threshold.
+Speaker SPEAKER_10: In addition to that, at the same time, that notification typically will go to, or they enter their information to, not Salesforce anymore, but into Legacy target company CRM.
+Speaker SPEAKER_10: But we don't currently use that.
+Speaker SPEAKER_10: That's more, or we don't use that for increases or decreases.
+Speaker SPEAKER_10: We use that for new business opportunities.
+Speaker SPEAKER_10:  Um, so any increase or decrease in demand goes directly to, uh, the marketing team as well as myself.
+Speaker SPEAKER_10: And then those changes are directly added into, uh, our forecasting system.
+Speaker SPEAKER_10: Uh, we don't, we, while we do have buyers for the individual plants, there's no demand planner specifically per plant.
+Speaker SPEAKER_10: Um, I basically handled that and then provide any insights that I see, uh, to those teams.
+Speaker SPEAKER_10: Um,
+Speaker SPEAKER_10:  We are in the process of revamping and rebuilding our S&OP process, but that is currently a slow-moving procedure, especially with the acquisition and the integration.
+Speaker SPEAKER_10: That's about all the details of our process.
+Speaker SPEAKER_10: Go ahead, Lindy.
+Speaker SPEAKER_01: The one thing I would add is if it is completely new business, so it's not an item that is already on our price list, then it goes through our PIB process, which I think
+Speaker SPEAKER_01:  Um, you guys have been in Ventura has been involved in already with some of the things coming through us.
+Speaker SPEAKER_01: So that, from that standpoint, there's an approval process of, can we do it?
+Speaker SPEAKER_01: Um, if it's large volume.
+Speaker SPEAKER_01: Rough line of what the capacity availability is, um, but that is separate from.
+Speaker SPEAKER_01:  existing business and increases, so.
+Speaker SPEAKER_09: Sorry, Lindy, real quick.
+Speaker SPEAKER_09: When you're saying new business, do you mean the new SKU, right?
+Speaker SPEAKER_09: That's correct.
+Speaker SPEAKER_09: But if it's a new business on existing SKU.
+Speaker SPEAKER_01: On existing SKU, it does not.
+Speaker SPEAKER_01: It does not go through PIV at that point.
+Speaker SPEAKER_10: Right.
+Speaker SPEAKER_01: Because it's a price list item.
+Speaker SPEAKER_10: It does go through a process for approval for when we can execute and supply that demand.
+Speaker SPEAKER_10:  depending upon materials.
+Speaker SPEAKER_10: So we will delay orders until we can print more film, get more boxes in, et cetera, whatever raw materials are required for that, or even ingredients if it's a specific spice or product formula.
+Speaker SPEAKER_01: If it's a large gain on an existing item.
+Speaker SPEAKER_01: Other things, when we did have Salesforce, the sales team was supposed to be putting those wins in.
+Speaker SPEAKER_01:  And when it got to closed one, it would generate a fire over to the demand planner.
+Speaker SPEAKER_01: It was Michael now at the time, it was Garrett, to do those.
+Speaker SPEAKER_01: Also things we have, since Michael has taken over, we set up an individual email account, target company Forecast.
+Speaker SPEAKER_01: So we're trying to get the sales teams used to emailing anything over their hearing from their customers or also GFS, Cisco, US Foods, as they fire off their changes.
+Speaker SPEAKER_01:  Those are going to that email as well for Michael to then recap and make a change as an adjustments for the monthly forecast update.
+Speaker SPEAKER_10: And I do believe it's worth noting because we've learned this about your system.
+Speaker SPEAKER_10: We actually can control our demand and demand inputs at the customer ship to level.
+Speaker SPEAKER_10:  So if GFS has 36 different locations that we're shipping to, we can control the demand individually for those, which then ramps up into the aggregate per SKU item.
+Speaker SPEAKER_10: So that is also a notation that the sales team will forward over to those emails.
+Speaker SPEAKER_10: Do you do that all the time, Michael, or only when requested?
+Speaker SPEAKER_10: All the time when requested, but it's
+Speaker SPEAKER_10:  It's on a review basis, meaning that if I get a notification that says that a customer at these locations is willing to increase their quantity by 100 cases, I'll go in and I'll review to make sure an override into the system is required.
+Speaker SPEAKER_10: If not, then I can just let that demand naturally tick back up.
+Speaker SPEAKER_10: I'm finding, as I've been exploring with ForecastPro over these past several months,
+Speaker SPEAKER_10:  it is far better to let the system naturally receive inputs versus manually doing overrides.
+Speaker SPEAKER_10: However, I will notate any significant gains after the system runs, just so the system can learn, but then I can add in any increases on top of that so the buyers have forewarning appropriately.
+Speaker SPEAKER_09: I'm sorry, Michael, what is the system again?
+Speaker SPEAKER_09: Is it Forecast Pro, you said?
+Speaker SPEAKER_10: Forecast Pro, correct.
+Speaker SPEAKER_09:  Okay, so that's a system that you're inputting all the data in and it's suggesting, you know, like whether we are on target, you know, below target and so forth, right?
+Speaker SPEAKER_09: Correct.
+Speaker SPEAKER_09: Okay, so that's something that we need to explore too.
+Speaker SPEAKER_09: Okay, got it.
+Speaker SPEAKER_09: And there's no direct integration between forecast where it's being entered manually, right?
+Speaker SPEAKER_09: All manually, correct.
+Speaker SPEAKER_07: So, Michael, do you use that input from the AS400 anymore or no?
+Speaker SPEAKER_10:  Absolutely, yes.
+Speaker SPEAKER_10: The input is what pulls the monthly data.
+Speaker SPEAKER_10: So, I do not pull, essentially every month I pull in the previous month's information and then batch upload all of that in addition to the rest of our previous demand so that it goes into FARCIS programs that calculated that way.
+Speaker SPEAKER_10: But AS400 is what drives the data because that AS400 is what controls the SHP2s.
+Speaker SPEAKER_01:  But they're not directly linked.
+Speaker SPEAKER_01: It's done with an upload file.
+Speaker SPEAKER_10: It is manually done.
+Speaker SPEAKER_09:  Menu done in both places, sorry.
+Speaker SPEAKER_09: Menu done in AS400 as well as ForecastPro, right?
+Speaker SPEAKER_10: It was manually downloaded from AS400 in a simple report and then manipulated in Excel to match ForecastPro's rather strict formatting requirements and then it is uploaded into the system.
+Speaker SPEAKER_09: OK, so then Excel is used as a, you know, as an interim piece to manipulate into the formatting and then put in the ForecastPro.
+Speaker SPEAKER_09: Exactly.
+Speaker SPEAKER_07: And in the 400 we use Sylvan
+Speaker SPEAKER_07:  data tracker tool, and we report invoices, cases, and dollars from invoicing.
+Speaker SPEAKER_07: But for demand planning, what we do is we take the customer's demand, so if it's 100 cases and we cut them to 75, for instance, 75 would be invoiced, but for demand planning, the whole 100 would be shown.
+Speaker SPEAKER_07: If we move the ship date or the request date around, we use the customer's original request,
+Speaker SPEAKER_07:  So that's the data, and we use their date instead of our invoice date.
+Speaker SPEAKER_07: So that's what the data that is fed over to Michael, and he puts that in ForecastPro.
+Speaker SPEAKER_09: And just to confirm one thing, Michael, you mentioned it, just to confirm one thing, on the Legacy target company CRMsite, there's nothing being generated from Legacy target company CRMright now, right?
+Speaker SPEAKER_09: It's all manually emailed
+Speaker SPEAKER_09:  from the salesperson or different salespeople to you, or to the team, or to that forecast email, right?
+Speaker SPEAKER_10: To the forecast email slash myself, yes.
+Speaker SPEAKER_09: Right.
+Speaker SPEAKER_09: Are there like thresholds or targets saying that above certain target, the email, or do they just say, okay, you know what, this is like, even for smaller increase or decrease, they're sending it?
+Speaker SPEAKER_10: It doesn't matter if it's 10 cases or 10,000, they send it.
+Speaker SPEAKER_12:  They should send it though.
+Speaker SPEAKER_12: I think I heard one of you reference that maybe not all the time and I'll be like we had.
+Speaker SPEAKER_12: We had the same issue, so it's not.
+Speaker SPEAKER_10: Yeah, you're correct.
+Speaker SPEAKER_10: We catch that where we can and we and we provide.
+Speaker SPEAKER_10: Enthusiastic reminders.
+Speaker SPEAKER_01: That's a good way of putting it and I don't know in our leg can probably speak to this more if she's been involved, but tell us is relatively a new software.
+Speaker SPEAKER_01: We had the sales or sales.
+Speaker SPEAKER_01: Salesforce.
+Speaker SPEAKER_01:  And that went away shortly before the acquisition.
+Speaker SPEAKER_01: So it's kind of just this in-between type of thing.
+Speaker SPEAKER_01: So we've never fully launched the Legacy target company CRMfrom the standpoint of using it to drive input into the forecasting, especially knowing that you guys are on Salesforce.
+Speaker SPEAKER_01: So the assumption is we're probably going to be going back to it.
+Speaker SPEAKER_12: Odds are very good.
+Speaker SPEAKER_12: Yes.
+Speaker SPEAKER_07: We had a demo, Lindy, yesterday of Legacy target company CRMfor
+Speaker SPEAKER_07:  for Ventura Foods, and Chez was involved in that, as was Francisco.
+Speaker SPEAKER_12: Oh, I was hoping to see that as well.
+Speaker SPEAKER_12: Is that something?
+Speaker SPEAKER_09: I will share the recording, Bill.
+Speaker SPEAKER_09: I'll share the recording.
+Speaker SPEAKER_12: I was going to ask Peter to walk us through it, but did he leave that demo or someone else?
+Speaker SPEAKER_09:  We did record the demo and then we are going to share that.
+Speaker SPEAKER_09: We haven't had a chance to do the note-taking, so we'll do the note-taking on that and share with the team.
+Speaker SPEAKER_09: Then I guess what I could do is, Bill, I could request for the access as well.
+Speaker SPEAKER_09: We had a couple of people on the call.
+Speaker SPEAKER_09: He provided us access to the environment, read-only, so we can do the same.
+Speaker SPEAKER_07: Tyler from Legacy target company CRMwas the one that led that discussion and it was mostly marketing folks on there, and Peter Reed as well.
+Speaker SPEAKER_12:  Peter was on the call.
+Speaker SPEAKER_00: Michael, I had some questions.
+Speaker SPEAKER_00: When you do get that notification or that email that something is changing within the demand, is there at any point where you would say, or marketing, there's no way we can accommodate this?
+Speaker SPEAKER_00: We have to reject.
+Speaker SPEAKER_10: Supply chain's motto is that we'll get it done.
+Speaker SPEAKER_10:  And we always do, really.
+Speaker SPEAKER_10: The only caveat to that is going back to what I said, if there is a massive increase or opportunity,
+Speaker SPEAKER_10:  We will check with our buyers to ensure that raw materials are available.
+Speaker SPEAKER_10: And then if we are finding ourselves into deficit, we'll reach out to the buyer, find out when more materials can be brought in to accommodate that increase in demand.
+Speaker SPEAKER_10: And then they provide that timing and feedback, at which point any orders that the new customer or the uptick is looking for, those will be pushed out until that appropriate date for when we can support.
+Speaker SPEAKER_10: And if we can get it done earlier, then we do so.
+Speaker SPEAKER_10:  That is how we handle large increases.
+Speaker SPEAKER_10: I would say that's an extremely rare instance where we cannot accommodate that on an immediate basis, but as an ongoing, sometimes the buyers do have to work with us to increase their loads appropriately, or the print shop needs to adjust their printing order appropriately to manage that.
+Speaker SPEAKER_01:  Yeah, and I think, too, sometimes there's conversations in the background with us being such a smaller organization that are able to happen.
+Speaker SPEAKER_01: You know, if a salesperson thinks that somebody is going to be doing a drastic increase before it gets to that point, even though it's existing volume, there's sideline conversations happening because supply chain is a total of four people for us.
+Speaker SPEAKER_01: So at the corporate level, so getting, you know,
+Speaker SPEAKER_01:  Pulling aside and going through the data with, hey, can we handle this or not before there's the big conversations with the customers, I think happens a lot more offline than it does within the actual process.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: So then their requests would basically go to either Michael or the marketing team.
+Speaker SPEAKER_10: Typically they're both simultaneously.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: And that's through that email that we talked about, right?
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_00:  Okay, is there, how many people in marketing?
+Speaker SPEAKER_00: Are we talking about one person?
+Speaker SPEAKER_00: Does it- Three total.
+Speaker SPEAKER_10: Okay, so- Two basically handle the majority of it though.
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: Just trying to get an idea of how many people this touches, right?
+Speaker SPEAKER_00: And who kind of takes ownership or maybe one says, yes, we can do it.
+Speaker SPEAKER_00: Or does somebody else says, no, we can't, right?
+Speaker SPEAKER_00: Just having,
+Speaker SPEAKER_00:  And the reason why I ask is because we go just by category, right?
+Speaker SPEAKER_00: So if it's like a margarine, we have that marketing, the margarine, say category manager, kind of manage that through our plants just to make sure, can we do it?
+Speaker SPEAKER_00: Can we not?
+Speaker SPEAKER_00: So that's just the reason I'm trying to ask.
+Speaker SPEAKER_10: For existing items, an increase in demand is never really questioned by the marketing team.
+Speaker SPEAKER_10: That's really entirely on forecasting and supply chain.
+Speaker SPEAKER_10:  uh, to manage, uh, for new items that goes through, uh, our commercialization process, which has several steps.
+Speaker SPEAKER_10: Involved, uh, and which takes approximately about two months between the time that the Genesis of the item, the formulation with R and D, the checking of film and approval, uh, with all teams, as well as the customer and then to execution.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: And the, and the PIB process has whatever plants involved, um, R and D QA.
+Speaker SPEAKER_01:  myself and Michael, marketing, sales, everybody involved in it.
+Speaker SPEAKER_01: And then once a PIB has been approved for, yeah, we will look at it or yes, we'll go into pricing, then we're broken out as liquid and dry blended because we don't have a lot of PIBs coming through on salt and pepper.
+Speaker SPEAKER_01: And every week there's a commercialization meeting with the plants, with myself, with R&D, with marketing,
+Speaker SPEAKER_01:  Where, okay, what steps have we moved through on that?
+Speaker SPEAKER_01: So it has to get to the closed, basically the closed one to then, you know, Michael's updating forecast program.
+Speaker SPEAKER_01: So there are those approval procedures, but it's not necessarily, the only approval is the PIB of yes, we will look at it.
+Speaker SPEAKER_01: Then everything else is done through the commercialization process.
+Speaker SPEAKER_12: Andrew, can you remind me,
+Speaker SPEAKER_12:  Who owns the PIV form ultimately?
+Speaker SPEAKER_12: And how does that get updated?
+Speaker SPEAKER_12: Because there's not, my understanding is there's no real formal workflow that's happening.
+Speaker SPEAKER_12: It's you guys get on these calls, you work through it, which is very fast and fantastic that you can get everybody on the call and get to an answer.
+Speaker SPEAKER_12: But then how does that, does someone actually own that form and to make sure that it's updated and that aggregated anywhere?
+Speaker SPEAKER_01:  Technically, it would be Garrett for the commercialization process, who is then under Jenna.
+Speaker SPEAKER_01: He's following up with sales, and then he's putting the data into the commercialization tracker and all that.
+Speaker SPEAKER_01: And I know, too, in addition to the weekly commercialization calls that are happening with the plants and stuff, there is a roll-up of the commercialization process that's done with our SLT group and updating them on statuses of things.
+Speaker SPEAKER_02:  Thank you for that.
+Speaker SPEAKER_02: Audrey, Mark, do you guys have any questions?
+Speaker SPEAKER_02: Yeah.
+Speaker SPEAKER_08: Yeah, I have a question.
+Speaker SPEAKER_08: So for just for existing products where, you know, demand goes up and down.
+Speaker SPEAKER_08: So when you guys get from the email, the forecast, the target company forecast team gets it, right?
+Speaker SPEAKER_08: Marketing and you guys.
+Speaker SPEAKER_08: Where does the back and forth conversation go?
+Speaker SPEAKER_08: We're like, oh, we can do it in two months or we don't have enough material.
+Speaker SPEAKER_08: It's in a month.
+Speaker SPEAKER_08: Is that just email back and forth between sales and you guys?
+Speaker SPEAKER_08:  Yes.
+Speaker SPEAKER_08: Or it's somewhere.
+Speaker SPEAKER_01: Yes.
+Speaker SPEAKER_08: OK.
+Speaker SPEAKER_01: Typically, if it's a bigger opportunity of increasing, there may be a meeting that's called with all the different parties on it.
+Speaker SPEAKER_01: And then that goes.
+Speaker SPEAKER_01: And sometimes, depending on what it is, it'll get added into the commercialization tracker as a separate from a PIB.
+Speaker SPEAKER_01: But hey, this is going to happen of this big increase.
+Speaker SPEAKER_01:  OK, I have another question.
+Speaker SPEAKER_01: We have a lot of meetings.
+Speaker SPEAKER_00: When the email goes out saying it's going to be an increase, do they formally have to tell you how that increase occurred?
+Speaker SPEAKER_00: Is it a promotion, an LTO, awarded business?
+Speaker SPEAKER_00: And the same thing goes for a decrease, right?
+Speaker SPEAKER_00: Did we lose the business because they took that one item off their menu and things like that?
+Speaker SPEAKER_10:  Decreases are rarely called out, but significant drop-offs are notated, typically when an item doesn't decrease more of when it drops off of their list of items that a customer will order.
+Speaker SPEAKER_10: For increases, there's really no reason beyond limited time offers.
+Speaker SPEAKER_10:  for them to provide that if it's if it's a special instance they will but typically it will say or the majority of the instances will be used food service wants to increase their buying through x number of stores here the ship to locations and the quantities there and that they wish to increase approximately bi-monthly for a duration of x and that could just
+Speaker SPEAKER_10:  Yeah, follow any flow at that point, which we'll just invite into the forecast, but go ahead.
+Speaker SPEAKER_12: You bring up a good point.
+Speaker SPEAKER_12: So if it's a Carl's junior, which I think is okay.
+Speaker SPEAKER_12: And do they, I don't know the answer of this, but assuming they work through Cisco or multiple distributors, does the team provide you that level of detail as far as the ship to locations and the volume per location?
+Speaker SPEAKER_10: We have been
+Speaker SPEAKER_10:  Mainly firm on that however most of our customers that have a brand item products those have their own.
+Speaker SPEAKER_10: Use an items themselves and so it will be a direct increase of their branded item if it's not an item that we don't have branded so.
+Speaker SPEAKER_10:  A good example is that GFS orders a generic peanut butter pouch from us.
+Speaker SPEAKER_10: That will mean that I have to go in and identify their direct ship to.
+Speaker SPEAKER_10: If I'm not provided that information in the email, then I will go back to the sales team requesting that information.
+Speaker SPEAKER_10: And I can find that via the number that's assigned to the ship to location or by the city.
+Speaker SPEAKER_10: OK.
+Speaker SPEAKER_03: Thank you.
+Speaker SPEAKER_11: Question on existing business.
+Speaker SPEAKER_11:  does ForecastPro end up being just kind of the source of truth for that?
+Speaker SPEAKER_11: Or are you kind of refreshing it from somewhere else or at least maintaining it somewhere else?
+Speaker SPEAKER_10: Say that one more time, you cut out on my end, I'm sorry.
+Speaker SPEAKER_11: So for existing business, does ForecastPro kind of end up being the source of truth for that?
+Speaker SPEAKER_11: The source of?
+Speaker SPEAKER_11: Of truth.
+Speaker SPEAKER_11: Of truth.
+Speaker SPEAKER_11: Yeah, is that where that lives, you know, well after the new business is done?
+Speaker SPEAKER_10:  So that's where it lives.
+Speaker SPEAKER_10: It goes in as any increase that's going to substantially move the needle, which is dependent upon the quantity that they already order or that ship two orders.
+Speaker SPEAKER_10: If it hits a certain threshold, which is about a 20% increase approximately, depending upon the customer, that will then require an override that I will have to manually enter in until ForecastPro learns.
+Speaker SPEAKER_10:  that increase, but that is where it will reside with full notations.
+Speaker SPEAKER_10: I will put in, when I enter an override, I will enter the date that I entered it in, and I will reference the email that was sent as an identifier so I can go backwards in three or four months and remember exactly why or what happened.
+Speaker SPEAKER_10: That also gives us a tool to then reference
+Speaker SPEAKER_10:  if there's any drop-offs or if the customer did not order based off their expectations and we had have materials especially brought in to accommodate that so we can try to hold some of our customers to the fire on that.
+Speaker SPEAKER_11: Thanks and then is there any like estimation of any like one-off seasonality or if it's a if it's a one-time offer or limited time offer
+Speaker SPEAKER_11:  When it comes in, you handle it, or is there any attempt to do that before?
+Speaker SPEAKER_10: Limited time offers will be entered in as overrides directly.
+Speaker SPEAKER_10: If it's an item that's going to be created specifically for limited time offer and then it's going to entirely drop off, we will enter those items into a discontinued status so that they do not generate on the reports, or I will provide an override of zero cases on the SKU entirely so that it disappears.
+Speaker SPEAKER_10:  from the output report from ForecastPro.
+Speaker SPEAKER_10: Seasonality, however, utilizing machine learning and, let's see here, so we're utilizing three processes, and I'm blanking on the name, I apologize.
+Speaker SPEAKER_10: Expert selection, machine learning, and exponential smoothing, utilizing all three of those functions.
+Speaker SPEAKER_10: You're typically going to
+Speaker SPEAKER_10:  be tracking seasonality or forecast pro will track seasonalities by itself uh occasionally it does need gentle nudges um but as a general call out uh this is a great instance and probably getting a little too into the weeds but this uh past summer was incredibly hot earlier than normal and so several of our items were ordered in bulk earlier than expected which pulled the entire forecast in an extra month uh
+Speaker SPEAKER_10:  But ForecastPro still thinks that one month after this wave, it's going to need heavier volumes than expected.
+Speaker SPEAKER_10: I have to go in and manually adjust those down for a single month and then allow them to go back to standard business flow.
+Speaker SPEAKER_09:  And Michael, what's the baseline data in the forecast for?
+Speaker SPEAKER_09: Is it like for a couple years?
+Speaker SPEAKER_09: Is it like 10 years, 15 years?
+Speaker SPEAKER_09: You know, because it continues learning.
+Speaker SPEAKER_09: So I'm assuming there's a, you know, like historic data that you're using for learning purposes.
+Speaker SPEAKER_10: It uses everything.
+Speaker SPEAKER_10: In fact, if you'd like to see, I can show you very quickly.
+Speaker SPEAKER_10: It goes back to, I think, 2016.
+Speaker SPEAKER_10:  Yes, it goes back to 2016.
+Speaker SPEAKER_10: So this is the grand number of cases that we have sold going back to January of 2016.
+Speaker SPEAKER_10: And so it just goes by year, by month, all the way down.
+Speaker SPEAKER_10: And then we can go into anything that's classified as a liquid product, as a grouping of LA.
+Speaker SPEAKER_10: And then we can go into the SKU itself to show how many cases were sold.
+Speaker SPEAKER_10: And then that's a bad example.
+Speaker SPEAKER_10: That's a better example.
+Speaker SPEAKER_10:  There are this many ship two locations that buy this item that have ever bought this item in the past seven years.
+Speaker SPEAKER_10: So some of these are, it looks like this is a newer item, so it's only been available really for the past year.
+Speaker SPEAKER_10: But these are- 72441, that should help.
+Speaker SPEAKER_10: We really want to go that one?
+Speaker SPEAKER_10: Okay.
+Speaker SPEAKER_01: I'm just saying it'll give a good view of what you can do.
+Speaker SPEAKER_10:  And it will limit based off of all of these customers.
+Speaker SPEAKER_10: As customers or ship to location shut down, change or cease to buy, and other customers do pick up demand, then the machine learning and expert selection is going to then give less weight to locations that have dropped off so that we don't have a bunch of zeros that are dragging down the averages.
+Speaker SPEAKER_10: Forecast Pro is pretty solid about doing that.
+Speaker SPEAKER_10: However, sometimes it takes a little bit longer to
+Speaker SPEAKER_10:  to track that information or to adjust.
+Speaker SPEAKER_10: When given an override, it will automatically, if given an override of zero, it will automatically remove that location from its calculations.
+Speaker SPEAKER_09: So you're using override to kind of factor in or not, basically, right?
+Speaker SPEAKER_10: Yes, factor in or not.
+Speaker SPEAKER_10: So a good example, anything that's green means that it does not have any human providing an override.
+Speaker SPEAKER_10:  A red indicates that I'm directly overriding the total amount regardless of the number of ship to locations.
+Speaker SPEAKER_10: I'm saying 9500 cases is what the forecast is going to be for this month.
+Speaker SPEAKER_10: So it recommends the statistical data of 9149 for the month of August.
+Speaker SPEAKER_10: The customers told us that they're going to order 9500 cases, so we're holding them to that.
+Speaker SPEAKER_10: This matches with
+Speaker SPEAKER_10:  was purchased in July, but a little bit short in June.
+Speaker SPEAKER_10: So we're trying to figure out how to balance these large swings, despite being told by our customer that they would be ordering 9500 across all their locations in the past.
+Speaker SPEAKER_10: Anything that has an orange means that a specific ship two has an edit, not the SKU itself.
+Speaker SPEAKER_10: This is a bad example because this is a newer item.
+Speaker SPEAKER_10:  and only has one ship to at the moment.
+Speaker SPEAKER_10: But we can edit individual ship to locations as we see needs and you have a report.
+Speaker SPEAKER_09: I'm sure that goes into forecast accuracy, right?
+Speaker SPEAKER_09: Kind of like you always kind of gauge how like from month to month.
+Speaker SPEAKER_09: How accurate is your forecast versus actual?
+Speaker SPEAKER_10: We're developing them that existed.
+Speaker SPEAKER_10: However, it existed in incredibly raw form, but we do have.
+Speaker SPEAKER_10: I'm developing the analysis to look backwards.
+Speaker SPEAKER_10:  Bigger callout for us is not necessarily on the number of cases, but month to month, it's more of the accuracy for our buyers to ensure that raw materials are available.
+Speaker SPEAKER_10: That seems to be our biggest challenge, is making sure that the buyers have as big of a warning as possible from ForecastPro.
+Speaker SPEAKER_10: But yes, that does exist.
+Speaker SPEAKER_10: It has MAPE, BIAS,
+Speaker SPEAKER_10:  And then I've even done my own individual RMS calculation for understanding how machine learning is analyzing this data.
+Speaker SPEAKER_10: But even so, overall, our bias is about 20.3% right now that I calculated a couple of days ago.
+Speaker SPEAKER_01: And just so the forecast pro information is held just with Michael, we only have a single license.
+Speaker SPEAKER_01:  So it goes into an Excel format to go out to the plants and it's just passed at SKU level to them.
+Speaker SPEAKER_01: So they're not seeing all the different buying groups or sites and stuff like that.
+Speaker SPEAKER_01: The spreadsheet that we send it out to them has historical information of where that item's made and in what percentages.
+Speaker SPEAKER_01: So if we make, for example, Carl's Jr., is typically 97% out at our Visalia facility and 3% in Bremen.
+Speaker SPEAKER_01:  There's columns there that indicate what that historical information is, so that then the buyers can take the forecast and multiply it out to see what their volume is.
+Speaker SPEAKER_03: So they're just getting it at the item level.
+Speaker SPEAKER_03: Got it.
+Speaker SPEAKER_03: Thanks, Lindy.
+Speaker SPEAKER_02: Team, any other questions for
+Speaker SPEAKER_02:  I feel like I've learned a lot.
+Speaker SPEAKER_02: Thank you all for sharing.
+Speaker SPEAKER_02: Mark, Audrey, you guys good?
+Speaker SPEAKER_08: Yeah, I mean for me it sounds straightforward.
+Speaker SPEAKER_06: Yeah, good too.
+Speaker SPEAKER_06: I'm just trying to put this in the parent company CRM platformperspective of what we can actually provide here to help with the process.
+Speaker SPEAKER_06:  Because my understanding is we're not looking to change any back-end processes.
+Speaker SPEAKER_06: We just want to provide info.
+Speaker SPEAKER_12: Exactly.
+Speaker SPEAKER_12: And I guess I'll just close with that comment, too, again, just for the Dymo folks, that our process, as we alluded to on the front end, is sales team is required to, when they close out an opportunity, they submit their forecast.
+Speaker SPEAKER_12: We actually have
+Speaker SPEAKER_12:  Get into the weeds, but we have two scenarios.
+Speaker SPEAKER_12: One is called a fast track, which is.
+Speaker SPEAKER_12: Submission of existing volume that's increasing or decreasing.
+Speaker SPEAKER_12: Right?
+Speaker SPEAKER_12: So let's say we're selling.
+Speaker SPEAKER_12: Burger King, you know, a barbecue dip cup.
+Speaker SPEAKER_12: And they tell us that they're going to run a promotion and they'll.
+Speaker SPEAKER_12: Increase by 50%, so the salesperson would put that in as a fast track.
+Speaker SPEAKER_12:  the forecast submittals are typically for what's considered truly new business, right?
+Speaker SPEAKER_12: Something we didn't have before, but it's an existing item.
+Speaker SPEAKER_12: Otherwise, we have a similar process to what you call your PIB process, where we send things to what we call PCS or our product commercialization system for anything that is new to Ventura, right?
+Speaker SPEAKER_12: So a new SKU, new formula, something that we haven't done before that goes through our PCS process.
+Speaker SPEAKER_12: So it sounds like
+Speaker SPEAKER_12:  Candidly, I feel like they're very similar process steps.
+Speaker SPEAKER_12: They're just, you guys are using email and probably a lot more efficient and faster than we are, to be honest, because we have a lot more of these flying around.
+Speaker SPEAKER_12: So we're just trying to figure out how can we potentially leverage our Salesforce environment to maybe take the email process away.
+Speaker SPEAKER_12: So instead of Michael, you would, in theory, receive a list of all the forecasts and middles.
+Speaker SPEAKER_12:  through a report and you'd have visibility to that and be able to go back to them versus having to mine through your emails all the time.
+Speaker SPEAKER_12: So that would be something we can probably share with you how that work looks on our end at some point if you'd like.
+Speaker SPEAKER_12: Absolutely.
+Speaker SPEAKER_01: The reason we just created the DIMA forecast was for that reason, especially as we changed positions.
+Speaker SPEAKER_01: As Garrett moved over to commercialization and
+Speaker SPEAKER_01:  hear all this history is in the email directly to Garrett, not something that could be transferred over or, you know, Garrett that on vacation, I couldn't look it up and stuff like that.
+Speaker SPEAKER_12: Yeah, exactly.
+Speaker SPEAKER_01: That was part of the reason why we created kind of our short stake to it was to create the DIMA forecast to where at least it's all in one place.
+Speaker SPEAKER_10: One email box, right?
+Speaker SPEAKER_10:  This is also a bit of a critical piece.
+Speaker SPEAKER_10: I forgot to mention this.
+Speaker SPEAKER_10: My apologies.
+Speaker SPEAKER_10: But the forecast email does get direct emails from our customers' auto reporting systems.
+Speaker SPEAKER_10: So Cisco and GFS and HelloFresh, many of our customers provide a direct email for their forecast across their SKUs to us.
+Speaker SPEAKER_10: Those reports don't currently have shipped to locations.
+Speaker SPEAKER_10: They just have a SKU basis.
+Speaker SPEAKER_10:  our SKU by SKU list of changes and potential forecasts.
+Speaker SPEAKER_10: And so I will then review all of those items each month based off of the demand that they're showing versus the aggregate demand of all the SHP2s, and then review any specific deviations from that, and then report that back up to the sales team asking for clarification.
+Speaker SPEAKER_08: Oh, that's a little different, huh?
+Speaker SPEAKER_02: Yeah, that's a manual process.
+Speaker SPEAKER_08:  No, just the process where Cisco, for example, emails the supply chain directly versus going through sales.
+Speaker SPEAKER_01: Sales is getting it too.
+Speaker SPEAKER_01: Oh, they're copied.
+Speaker SPEAKER_01: They're copied.
+Speaker SPEAKER_01: Yeah, it's a big email that they send out.
+Speaker SPEAKER_01: It's just that sales was always forwarding it to us anyway, because they were like, I don't know what to do with it.
+Speaker SPEAKER_02: They can't do anything with it, correct.
+Speaker SPEAKER_01: So we've just gotten added on them.
+Speaker SPEAKER_01: Because I actually have meetings weekly with Cisco with our main
+Speaker SPEAKER_01:  point of contact at Cisco that our sales team does, as well as GFS.
+Speaker SPEAKER_01: I'm on those meetings with our sales team going through, you know, what things are issues or potential issues.
+Speaker SPEAKER_01: Like for Cisco, every week I do a review.
+Speaker SPEAKER_01: Peanut butter cups and syrup cups is a big issue, not issue with them right now, but a hot topic.
+Speaker SPEAKER_01: So there's weekly reports that I send to them where we're tracking, you know, their usage.
+Speaker SPEAKER_01:  across, same thing for GFS, all of their branded liquid items.
+Speaker SPEAKER_01: Every once a month, I'm sending them, here's what we've got in our system.
+Speaker SPEAKER_01: Is it on schedule?
+Speaker SPEAKER_01: Is it not on schedule?
+Speaker SPEAKER_01: To where we're staying on top of that.
+Speaker SPEAKER_01: And I'm meeting with the GFS rep as well as the salesperson.
+Speaker SPEAKER_12: I'm afraid to ask this question, but I'm going to ask it anyway.
+Speaker SPEAKER_12: When you get these forecasts from Cisco and GFS, how accurate are they?
+Speaker SPEAKER_01:  We did a specific review a while back, and Cisco's comment was, y'all's forecast is more accurate than what we give you.
+Speaker SPEAKER_10: So, yes, we look for those special seasonal increases or any limit time offers that they have that they have not notified our sales teams of.
+Speaker SPEAKER_10: Those occasionally do happen because those are essentially human processes, not automated processes.
+Speaker SPEAKER_10:  And so I do review those.
+Speaker SPEAKER_10: They pop up occasionally, but they're not rampant.
+Speaker SPEAKER_10: But yes, I would say that tightening forecast accuracy would be wonderful.
+Speaker SPEAKER_10: We just need that buy-in from our customers, as well as agreements to ensure that they are fully ordering what they forecasted us in the past.
+Speaker SPEAKER_08:  Just one other question.
+Speaker SPEAKER_08: You guys have brokers, right?
+Speaker SPEAKER_08: Yes.
+Speaker SPEAKER_08: Yeah.
+Speaker SPEAKER_08: So do they also just email you directly for forecast changes or someone in sales?
+Speaker SPEAKER_08: All of them do.
+Speaker SPEAKER_10: If it's anyone in sales, they will send it over or they will send it directly to their report and then that report will send it to me.
+Speaker SPEAKER_01: Yep.
+Speaker SPEAKER_01: A lot of the broker ones get flipped by our sales team to us, but they get flipped over.
+Speaker SPEAKER_12: Yep.
+Speaker SPEAKER_12:  But the brokers can go directly to that same email.
+Speaker SPEAKER_12: Thank you.
+Speaker SPEAKER_03: Everyone can.
+Speaker SPEAKER_03: Everyone can.
+Speaker SPEAKER_03: It's open.
+Speaker SPEAKER_03: Any other questions for the DIMA team?
+Speaker SPEAKER_02: I've exhausted my list.
+Speaker SPEAKER_02: You good, Carolina?
+Speaker SPEAKER_08: Yeah, I'm good for now.
+Speaker SPEAKER_12:  Jeesh, Francisco, anything on your end, I guess?
+Speaker SPEAKER_12: Nothing else on my list.
+Speaker SPEAKER_12: Josh, you as well.
+Speaker SPEAKER_05: Yeah, I think one question on the reporting side, I think I heard that you use Sylvan for reporting on this process, just to confirm that everything is in Forecast Pro itself.
+Speaker SPEAKER_10: Everything's pulled from S400.
+Speaker SPEAKER_10:  modified in Excel, upload into Forecast Pro, and then the output is then put back into a new Excel forecast file to be sent out to the team.
+Speaker SPEAKER_01: I think Arlette can probably speak to where Sylvan is involved in that.
+Speaker SPEAKER_02: Yeah, Arlette mentioned Data Tracker, though, at some point.
+Speaker SPEAKER_06: I would assume the Data Tracker data is the AS400 data just formatted in there, and then you're extracting from it.
+Speaker SPEAKER_10:  Well, that's sales data.
+Speaker SPEAKER_10: That's actual sales, not nothing.
+Speaker SPEAKER_07: So we take the order information.
+Speaker SPEAKER_07: You know, we use the invoice information for, you know, sales and cases that we've sold.
+Speaker SPEAKER_07: But for the forecast data, we take the customer's demand date, so the requested ship date, etc.
+Speaker SPEAKER_07: And then we use their original
+Speaker SPEAKER_07:  So if it gets cut, we use the original demand from the customer.
+Speaker SPEAKER_07: So we use the requested ship date as the date instead of the invoice date.
+Speaker SPEAKER_07: And then that information is what he downloads and then formats into ForecastPro.
+Speaker SPEAKER_06: But you're feeding that to DataTracker and then extracting from DataTracker?
+Speaker SPEAKER_07: Yes, it's an automated process that runs.
+Speaker SPEAKER_06: So it's the same data, just in a different place, sales data.
+Speaker SPEAKER_07:  Yeah, it's sales data, but it's the date is not the invoice date and the cases and quantities are, you know, are the original customer demand.
+Speaker SPEAKER_07: But it is in Data Tracker.
+Speaker SPEAKER_07: And then I guess Michael says he downloads that, formats it into Forecast Pro.
+Speaker SPEAKER_01: And we went to some of that where we're using, where she's talking about using their actual requested volumes, their requested dates.
+Speaker SPEAKER_01:  After COVID, I think everybody was short on getting stuff, and so we were having to allocate across.
+Speaker SPEAKER_01: We didn't want to put just our sold volumes in there because that wasn't the true demand.
+Speaker SPEAKER_01: That's when we went to, we're using the demand number, not the invoiced or shipped out dates to where we kept our history as what the customer was wanting, not what we were able to do.
+Speaker SPEAKER_06: Yeah, it makes total sense.
+Speaker SPEAKER_05:  And Michael, just to play back, and just a confirmation that all the forecasting is having those item categories and customer hierarchy data itself, right?
+Speaker SPEAKER_05: You would do forecasting at that level, which also goes down to a SKU level, right?
+Speaker SPEAKER_10: Yeah, it's SKU level down to the customership level.
+Speaker SPEAKER_10: So each individual store that we provide product to has its own reporting up.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_01:  OK, yeah, that did the data.
+Speaker SPEAKER_01: Sylvan data tracker goes in at the customer ship to level and rolls up to the item number versus total for the item number and pushing down.
+Speaker SPEAKER_05: But also would like to see if a category or a family level as well, right?
+Speaker SPEAKER_05: I mean that those things are also part of your forecasting, correct?
+Speaker SPEAKER_05: The product group, yes, yeah.
+Speaker SPEAKER_05:  I think, Bill, that kind of ties up to the whole MDM conversation we're going to have later today in probably an hour's time.
+Speaker SPEAKER_05: Yeah, I think so.
+Speaker SPEAKER_05: That becomes kind of another dependency that we need to do the harmonization as part of the whole CRM program.
+Speaker UNKNOWN: Yep.
+Speaker SPEAKER_03: Certainly.
+Speaker SPEAKER_12: Well,
+Speaker SPEAKER_12:  No one else has any other questions.
+Speaker SPEAKER_12: Thank you again, Michael, Lindy, Arlette.
+Speaker SPEAKER_12: Really appreciate you walking us through this process and sharing how you navigate your forecasts and middles today and look forward to working with you all on how we kind of migrate that in the future.
+Speaker SPEAKER_12: So, well, I think maybe next time, maybe this is for Caroline or Audrey.
+Speaker SPEAKER_12:  Maybe we can set up a similar call with this group and walk them through our process just so they can see it.
+Speaker SPEAKER_12: Might be helpful to see how things start in Salesforce and ultimately end up in the demand planning team for the MicroStrategy report and to the plans.
+Speaker SPEAKER_12: Absolutely.
+Speaker SPEAKER_12: That'd be great.
+Speaker SPEAKER_01: Look forward to it.
+Speaker SPEAKER_12: We'll get that on the books.
+Speaker SPEAKER_12: Thank you all.
+Speaker SPEAKER_01: All right.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_12: Thank you.

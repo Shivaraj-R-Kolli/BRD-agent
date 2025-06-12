@@ -1,0 +1,743 @@
+This is a meeting transcript of a BRD review session
+
+Speaker SPEAKER_05:  by the Target Company and the Parent Companybusiness.
+Speaker SPEAKER_05: That's it.
+Speaker SPEAKER_05: We are saying it will not cover as part of any system capability.
+Speaker SPEAKER_05: No system capability for validation, nothing.
+Speaker SPEAKER_05: So whatever the process, they take care of it.
+Speaker SPEAKER_05: And they define the process around that.
+Speaker SPEAKER_05: We just say that.
+Speaker SPEAKER_04: The account discussion.
+Speaker SPEAKER_04:  So, you know, I updated the verbiage for this.
+Speaker SPEAKER_04: So if there's a new opportunity, right, and this account has never been in Target Company, and there's a Target Company product, you know, there has to be a process to create that downstream.
+Speaker SPEAKER_05: Yeah, so basically what we're saying is we have a point, right, that will follow the MDM process needs to be defined.
+Speaker SPEAKER_01:  Exactly.
+Speaker SPEAKER_01: I think that's what we're saying.
+Speaker SPEAKER_01: That's one of the, I guess, the variable that we're highlighting as part of the request gathering that we don't have all the nuances to understand that process, but that's part of the, I would say, just to confirm that, Rajesh, let me make sure that we're aligned.
+Speaker SPEAKER_01: That would be part of the design
+Speaker SPEAKER_05:  Yeah, but the requirement needs to be put in here.
+Speaker SPEAKER_05: So either we put down, so see that's the MDMPs, we have to capture in some shape or form in this BRD and not to solution it, to be saying that the account, for example, the harmonization has to be done and new Target Company products
+Speaker SPEAKER_05:  And customers have to be created in VFMDM.
+Speaker SPEAKER_05: Just say that basically.
+Speaker SPEAKER_05: How?
+Speaker SPEAKER_05: We're not trying to solve for it.
+Speaker SPEAKER_05: And any kind of customers who are dormant or, you know, needs to be kind of, let's say, duplication needs to be cleaned up, will be owned by the business and follow the standard VFMDM data governance process.
+Speaker SPEAKER_05: That's it.
+Speaker SPEAKER_05: What it is?
+Speaker SPEAKER_05: I don't know.
+Speaker SPEAKER_05:  That's a good point.
+Speaker SPEAKER_05: OK, so so it creation part we're saying and the retirement possibly part we're saying to maintain part.
+Speaker SPEAKER_05: So the two parts have to be part of this BRD.
+Speaker SPEAKER_05: Now that has to be solution, which basically means, for example, Kiran is thinking about a separate MDM solution outside of legacy in VF, right?
+Speaker SPEAKER_05: So that comes part of solution, but the requirement needs to be there that all of those all of the products like a data migration.
+Speaker SPEAKER_05:  For data migration, any cleansing needs to be done.
+Speaker SPEAKER_05: Three parts of the requirement for MDM.
+Speaker SPEAKER_05: One is a migration, which is post-cleansing into one-time migration into the legacy.
+Speaker SPEAKER_05: Number two, new creation for both product and customers.
+Speaker SPEAKER_05: Number three is basically the maintain part of it.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_04: Quick call out.
+Speaker SPEAKER_04: This is like section 3 where we were is proposed business process.
+Speaker SPEAKER_04:  Anything that's like one time migration.
+Speaker SPEAKER_04: I did not put in like proposed business process.
+Speaker SPEAKER_05: But in that in that capability you mentioned there are three parts of that capability.
+Speaker SPEAKER_05: One is the one time migration.
+Speaker SPEAKER_05: Second is the new creation.
+Speaker SPEAKER_05: Fourth is the maintain part.
+Speaker SPEAKER_05: That's a third is a maintain part.
+Speaker SPEAKER_05: So three you put as part of the capability block.
+Speaker SPEAKER_05: Yeah, in this one.
+Speaker SPEAKER_05:  Yeah, so and within that within that you mentioned, let's say if it is customer hierarchy, mention that number to mention about product hierarchy.
+Speaker SPEAKER_05: You know number 3 sales hierarchy.
+Speaker SPEAKER_05: So those three things are your, you know, kind of that.
+Speaker SPEAKER_05: I guess you have account only, but if you want to combine account and product into one as saying an MDM, then you can say put master data, right?
+Speaker SPEAKER_01: I mean, I guess master data as a as a big pocket and master data will have customer product and the hierarchies.
+Speaker SPEAKER_01:  Right?
+Speaker SPEAKER_05: And we have to say that the harmonization rules everything up.
+Speaker SPEAKER_05: So I think that question is that as a assumption that the harmonization rules have been provided by the business.
+Speaker SPEAKER_05: Yeah, that's that there's a there's a assumption ready for that because you don't have that because that's another part because the IT team will ask the solution team like from.
+Speaker SPEAKER_05:  What is the name?
+Speaker SPEAKER_05: Jason will ask what's the harmonization rules.
+Speaker SPEAKER_05: So that will come as part of the actual implementation or the solution.
+Speaker SPEAKER_04: Yeah, so I have account and product harmonization.
+Speaker SPEAKER_04: Will be done by commercial sales sales sales hierarchy.
+Speaker SPEAKER_05: The territories I don't know where territories comes in the definition.
+Speaker SPEAKER_05: Is it customer or is it sales?
+Speaker SPEAKER_01: I mean the sales territories truly are from customer perspective, but we need to assign those territories and align those accounts to those respective territories.
+Speaker SPEAKER_05:  And one of the biggest points, we have to put an assumption, any harmonization of the sales role will be done, which may impact this engagement, will be done by the business teams kind of a thing.
+Speaker SPEAKER_05: So that leads to the user persona definition and stuff like that.
+Speaker SPEAKER_05: If the new personas, for example, they decide to create a new persona just for Target Company, then you need to define that.
+Speaker SPEAKER_03: So we put that as part of the assumption.
+Speaker SPEAKER_03:  Make sense?
+Speaker SPEAKER_04: I think for the MDM piece, we might have to iterate a couple of times next week.
+Speaker SPEAKER_01: Yeah, that's fine.
+Speaker SPEAKER_01: I think there was also a follow-up call that we needed to have for the MDM with the commercial team.
+Speaker SPEAKER_01: We haven't had that right on the schedule yet, so I think that's a follow-up just to make sure that we're aligned.
+Speaker SPEAKER_01:  on the MDM, excuse me, assumptions as well as like, you know, who's gonna do what.
+Speaker SPEAKER_01: In the MDM, I think they definitely have the capabilities on the commercial side.
+Speaker SPEAKER_01: We just need to make sure that, you know, that holds.
+Speaker SPEAKER_01: So I guess just so that I'm aligned, and this is not something we're gonna communicate back, Rajesh, but in my mind, I wanna clarify, we're gonna basically, IT is gonna have a solution, a platform for MDM, how it's gonna manage, how it's gonna harmonize, all that stuff will be owned by the commercial team.
+Speaker SPEAKER_01:  We're not going to mention that, right?
+Speaker SPEAKER_01: I mean, I just want to have a clarity.
+Speaker SPEAKER_05: You don't even mention about there's a heavily dependent on the interim and remove that sentence completely.
+Speaker SPEAKER_05: That's not a BRD requirement.
+Speaker SPEAKER_05: That's the how part.
+Speaker SPEAKER_05: Right now, the whole the MDM harmonization, hierarchy harmonization, any translation rules for conversion, blah, blah, blah, everything owned by business put in assumption section very clear.
+Speaker SPEAKER_05: That's a nice assumption.
+Speaker SPEAKER_04:  That's here.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05: So let's go back to that table.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05: I know you've done that, but yeah.
+Speaker SPEAKER_05: What is PIB interface?
+Speaker SPEAKER_05: I'm just getting confused.
+Speaker SPEAKER_05: Why is it part of the scope here?
+Speaker SPEAKER_04: So there's a commercialization for, you know, for say custom SKU, right?
+Speaker SPEAKER_04: And so when they manage this commercialization process manually, but at some point in the opportunity, they have to be notified to start that process.
+Speaker SPEAKER_05: So how is it different than a new product creation?
+Speaker SPEAKER_05:  Go ahead.
+Speaker SPEAKER_04: The new product creation, where they're building the bomb and all of that, that's part of the opportunity lifecycle.
+Speaker SPEAKER_04:  They don't create the product, then have an opportunity.
+Speaker SPEAKER_04: As part of the opportunity, there's joint brainstorming with the customer, and then they say, hey, I think we're going to have a new sandwich and we need the sauce.
+Speaker SPEAKER_04: Then they start PIB, and then that's when they start talking about formulations.
+Speaker SPEAKER_05: How do they even create an opportunity?
+Speaker SPEAKER_05: I thought to create an opportunity, a product SKU, a product ID was mandatory field, no?
+Speaker SPEAKER_01:  No, so you could actually have in Parent companyCRM platform, you could have a new concept, a new product.
+Speaker SPEAKER_01: When you do a new product, it goes through a product commercialization piece.
+Speaker SPEAKER_01: And then there's a PCS, kind of go through like, so there's a PCS ID that's assigned, and then you have a whole PCS flow, bidirectional flow.
+Speaker SPEAKER_05: So PCS is the system in VF?
+Speaker SPEAKER_05:  Yeah, if PCF, yeah, yeah, we have.
+Speaker SPEAKER_05: So PCS needs to be brought up for Dima.
+Speaker SPEAKER_01: So no, no, no, no, no, we're not doing that.
+Speaker SPEAKER_01: That's what I'm saying.
+Speaker SPEAKER_01: So scope.
+Speaker SPEAKER_01: In fact, you should clarify that in scope if you haven't done that Francisco, but truly the scope for Dima is it's going to continue with the PIB and that's what Francisco is saying.
+Speaker SPEAKER_01: All it all we need to do is for Dima.
+Speaker SPEAKER_01: New concepts if you will.
+Speaker SPEAKER_01: New opportunity that's related to Dima.
+Speaker SPEAKER_01:  new concept then it needs to go through and send the email to the PIB, someone on the PIB side so that they can continue the PIB process on their side.
+Speaker SPEAKER_05: And PIB is where?
+Speaker SPEAKER_05: Is in Target Company or Parent Company?
+Speaker SPEAKER_01: Target Company.
+Speaker SPEAKER_01: It's a Target Company Excel spreadsheet.
+Speaker SPEAKER_01: The product information brief.
+Speaker SPEAKER_01: Okay, so it's an email alias then.
+Speaker SPEAKER_01: It just basically need to just send an email and then they follow the same process that they do on their end.
+Speaker SPEAKER_01: The only thing is how would that come back
+Speaker SPEAKER_05:  But we don't need to solve that, but we need to mention that at least assumption.
+Speaker SPEAKER_05: And I don't like this thing called PIV interface.
+Speaker SPEAKER_05: Mention about what's a product commercialization, maybe?
+Speaker SPEAKER_05: Yeah, exactly.
+Speaker SPEAKER_05: Product commercialization at opportunity management, something like that, because you're just trying to specify that I'm not really solving that product commercialization end to end, but I'm just saying in the context of your opportunity management workflow.
+Speaker SPEAKER_05:  Ability to send automated email from Parent companyCRM platform to Target Company PIB alias something like that too.
+Speaker SPEAKER_04: Yeah, so.
+Speaker SPEAKER_04: Yeah, in the scope it's there, but let me clarify here.
+Speaker SPEAKER_05: I mean people who start reading this first, right?
+Speaker SPEAKER_04: So we can yeah.
+Speaker SPEAKER_04:  I'm I've been calling it like PIB.
+Speaker SPEAKER_05: Please put dimer as much as I agree with because there are two systems running here.
+Speaker SPEAKER_05: I'm just saying people may get confused, right?
+Speaker SPEAKER_01: I agree 100% yeah.
+Speaker SPEAKER_05: I think.
+Speaker SPEAKER_05: So instead of automated forecasting emails, that's your capability, but yeah, and forecasting and then exactly.
+Speaker SPEAKER_01: Yeah, that's a good point.
+Speaker SPEAKER_05: Yeah, forecasting and then say the scope for forecasting is to do only this.
+Speaker SPEAKER_03: That's kind of the thing.
+Speaker SPEAKER_01:  Now, again, one clarification, Francisco, I'm thinking out loud is do we need to do we need to figure out how do we separate the or do we have an opportunity?
+Speaker SPEAKER_01: I'm not sure to separate the fast track here or is it all going to go through?
+Speaker SPEAKER_01: Because in just to clarify the graduation on the Parent Companyside, there's a fast track piece, which is just to kind of like let's say if there's no
+Speaker SPEAKER_01:  uh there's no new business if you will but there's a change in demand for whatever reason right so it's an existing business that either we lost for example right or something changed like where they they're now buying they were buying 100 cases 100 pounds now they're buying 50 or vice versa 100 and then 200 so they go through this fast track and venture aside it's all about demand they're not adding new what's the purpose what's the purpose is to keep the supply uh team supply demand uh team
+Speaker SPEAKER_01:  Engage on any change so that they can capture that.
+Speaker SPEAKER_05: So supply demand does not.
+Speaker SPEAKER_05: So supply does not supply demand.
+Speaker SPEAKER_05: Team of diamond is not is not part of the vehicle ecosystem.
+Speaker SPEAKER_01: So how do I get it?
+Speaker SPEAKER_01: But I'm just saying from the from the from the diamond perspective, we're just sending email for any forecasting change.
+Speaker SPEAKER_01: That's happening.
+Speaker SPEAKER_05: Right, would it include the fact you're saying so?
+Speaker SPEAKER_05: OK, basic question if forecasting.
+Speaker SPEAKER_05:  process is not in scope for this implementation, then we have to be very clearly saying that the forecasting process of Target Company will be offline managed and everything.
+Speaker SPEAKER_05: There's no system capability from Parent Company's Parent companyCRM platform platform because those things are linked together in Parent Company ecosystem.
+Speaker SPEAKER_05: Tomorrow, when you implement Target Company, it will not be linked.
+Speaker SPEAKER_05:  Be careful.
+Speaker SPEAKER_05: I saw a lot of emails on forecasting, automation, etc.
+Speaker SPEAKER_05: How will that even happen?
+Speaker SPEAKER_05: And to whom?
+Speaker SPEAKER_05:  Because commercialization was clear, you create an opportunity.
+Speaker SPEAKER_05: And at that opportunity, you figured out you need a new SKU, and hence trigger an email.
+Speaker SPEAKER_05: So that is, so in terms of forecasting, how does it work?
+Speaker SPEAKER_04: Yeah, so in this context, right, let's say, let's say there's a new operator, like a new restaurant starts, right?
+Speaker SPEAKER_04: And they say, Hey, I want like, you know, hey, I want this many ranch cups a year.
+Speaker SPEAKER_04:  From a forecasting perspective, they assume that's indefinite.
+Speaker SPEAKER_04: There's no term, there's no contract term.
+Speaker SPEAKER_04: It's just like, you will order this much.
+Speaker SPEAKER_04: Who is the customer?
+Speaker SPEAKER_04: Right?
+Speaker SPEAKER_05: So, but you're still an opportunity stage.
+Speaker SPEAKER_05: This opportunity.
+Speaker SPEAKER_04: I'll get there.
+Speaker SPEAKER_04: I'll get there.
+Speaker SPEAKER_04: So, so new business, right?
+Speaker SPEAKER_04: You close the new business and then you say, Hey, I'm ordering this much every year.
+Speaker SPEAKER_04: That's indefinite.
+Speaker SPEAKER_04: Right?
+Speaker SPEAKER_04:  Now, and forecasting just will assume this is my run rate forever.
+Speaker SPEAKER_04: Now, if they have to increase or decrease that run rate, they do that through a fast track opportunity.
+Speaker SPEAKER_05: But I get that point.
+Speaker SPEAKER_05: But the original statement which you made, I'm going to challenge that.
+Speaker SPEAKER_05: That this is a forecast the customer accepts it.
+Speaker SPEAKER_05: That is not in Parent companyCRM platform.
+Speaker SPEAKER_05: That is offline in Target Company system.
+Speaker SPEAKER_05:  If it does offline in the diamond system, why do we think what for faster at all?
+Speaker SPEAKER_04: Yeah, but they they need they need to know from the opportunity when we have links.
+Speaker SPEAKER_05:  Connection that needs to be there, Rajesh.
+Speaker SPEAKER_05: So let's give me let's play a scenario, right?
+Speaker SPEAKER_05: Let's say you played a scenario that is a new opportunity.
+Speaker SPEAKER_05: I'm I'm a seller of diamond.
+Speaker SPEAKER_04: Opportunities assume it's already like a existing business, right?
+Speaker SPEAKER_05: So let's existing business.
+Speaker SPEAKER_05: So I'm not so and I'm entering a new opportunity for Burger King in April 1st when the system goes live.
+Speaker SPEAKER_04:  So the question is, is this for a new product for Burger King, or are you changing the order?
+Speaker SPEAKER_05: Existing branded product.
+Speaker SPEAKER_05: Let's do branded product, just to keep it simple.
+Speaker SPEAKER_05: Existing product, let's simple.
+Speaker SPEAKER_05: We'll have two scenarios again.
+Speaker SPEAKER_05: So let's assume I go and enter opportunity that, hey, Burger King, I know here is, and that's something you have to think through it, because if there is some discussion that happened in the past, obviously, if it is already locked in, that opportunity is one, you don't need to bring that opportunity into Parent companyCRM platform.
+Speaker SPEAKER_05:  So you enter a new opportunity saying that for this new location in northwest Seattle region, you know, I want to order a thousand cups of, you know, that ranch.
+Speaker SPEAKER_05: Now I enter that.
+Speaker SPEAKER_05: I see that there's a product existing product.
+Speaker SPEAKER_05: I enter that opportunity.
+Speaker SPEAKER_05: Right now, tell me when in this scenario, what is that forecasting thing which I will do?
+Speaker SPEAKER_04: So when, so today, when, when that happens today in, in Target Company, the,
+Speaker SPEAKER_04:  The seller will say, OK, hey, they they normally order 1000 a month and now they need 1100 a month.
+Speaker SPEAKER_04: OK, they will.
+Speaker SPEAKER_04: They will email.
+Speaker SPEAKER_04: The forecasting guy.
+Speaker SPEAKER_05: And say, hey, who will email the seller from there?
+Speaker SPEAKER_05: Will it show my outlook or will you expect that we'll see a Salesforce system to extend that email?
+Speaker SPEAKER_04:  So, I mean, as part of the requirement, we're putting Parent companyCRM platform will do it.
+Speaker SPEAKER_04: But if you want to maintain that... No, no.
+Speaker SPEAKER_05: So, I just want to be very clear that, see, there is a forecasting process of Target Company currently.
+Speaker SPEAKER_05: We are not integrating into the Parent Company for forecasting process.
+Speaker SPEAKER_05: Correct.
+Speaker SPEAKER_05: So, in the context of a Parent companyCRM platform console, we have to play ourselves that I'm entering a new opportunity.
+Speaker SPEAKER_05:  When I enter a new opportunity, I want to communicate that demand signal to my supply team, the operations team.
+Speaker SPEAKER_05: We have to say that any kind of a forecasting for any new opportunities or updates to the opportunities will follow the as-is process outside of Parent companyCRM platform.
+Speaker SPEAKER_05: Let's make a declarative statement.
+Speaker SPEAKER_05: Let people question that.
+Speaker SPEAKER_05:  then the question is that, okay, now what do you need here?
+Speaker SPEAKER_05: Do you need, when I create a demand, you want a demand signal to go to my supply chain team and operations team?
+Speaker SPEAKER_05: Will you want me to send an email to somebody that we have to configure those emails in Parent companyCRM platform?
+Speaker SPEAKER_05: Today, it is an integration between, I'm making a statement, Shaz, correct me.
+Speaker SPEAKER_05: Today in Parent companyCRM platform, today there's an integration between Salesforce and the forecasting system of VF.
+Speaker SPEAKER_05:  where it lands into that application or yeah.
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_05: So, yeah, so it is landing there directly.
+Speaker SPEAKER_05: So here I'm not, because that would mean that I have to build an integration into my forecasting system of time, which you're not touching.
+Speaker SPEAKER_05:  So mention it very clearly.
+Speaker SPEAKER_05: Forecasting, all processes will be handled offline from the Parent companyCRM platform platform.
+Speaker SPEAKER_05: There is no automation.
+Speaker SPEAKER_01: I think Francisco, you and I, what we're thinking is trying to solve this.
+Speaker SPEAKER_01: We're not trying to solve it.
+Speaker SPEAKER_01: Let's not solve it.
+Speaker SPEAKER_01: So I get where Rajesh is coming from.
+Speaker SPEAKER_01: Let's clarify scope at this point.
+Speaker SPEAKER_01: The solution will come afterwards, like how the email will go, which stage, all the stuff we have to figure out.
+Speaker SPEAKER_01:  All we're saying is like this at this point, this is not going to happen.
+Speaker SPEAKER_05: But however, I just forgot the solving part.
+Speaker SPEAKER_05: Solving is one thing says what I'm trying to say is that let's be very declarative that forecasting is not in scope in any shape and form for this project.
+Speaker SPEAKER_05: Even sending you to send emails, then we have to be very clear that when the question would be, hey, what do you mean by this question?
+Speaker SPEAKER_05: We don't have to say if I'm expected to send and trigger an email, then you say, hey, yes,
+Speaker SPEAKER_05:  the email aliases of the supplier and the supply team of Target Company needs to be configured within Parent companyCRM platform.
+Speaker SPEAKER_05: Make that declarative if you want to send an email out.
+Speaker SPEAKER_04: I think we need to treat this the same for PID and for forecasting.
+Speaker SPEAKER_04: Are we going to say no automation at all and then let them challenge it?
+Speaker SPEAKER_04: Or are we going to say there will be an automated email to the manual process and that's it?
+Speaker SPEAKER_05: Yeah, whatever it is.
+Speaker SPEAKER_05: Mention that clearly.
+Speaker SPEAKER_05: What do you think understand as of now?
+Speaker SPEAKER_05:  See, because my worry is this, they will say something and keep on adding these things.
+Speaker SPEAKER_05: Let's make a declarative, it's not in scope.
+Speaker SPEAKER_05: Let them come back and say it is in scope.
+Speaker SPEAKER_04:  So for both PIV and forecasting, you know, the thought is fine.
+Speaker SPEAKER_05: In my view, PIV is fine because you're in the journey of your opportunity lifecycle and then you're triggering an email.
+Speaker SPEAKER_05: I think in that case, in the context of forecasting during the opportunity creation or update process, if you want, I can trigger that email as a demand signal to my operations team.
+Speaker SPEAKER_05:  Send that out, send put that as a requirement.
+Speaker SPEAKER_05: Same yeah, it's the same thing.
+Speaker SPEAKER_05: It's the same approach for both and so like maybe but mention but mention forecast notification to Target Company supplier team.
+Speaker SPEAKER_01: I think no more supply.
+Speaker SPEAKER_01: Yeah, explicit.
+Speaker SPEAKER_01: That's what that's what the ask is.
+Speaker SPEAKER_03: Forecast notifications to Target Company.
+Speaker SPEAKER_03:  Yeah, I'll scrub through to make sure like everything matches.
+Speaker SPEAKER_04: This is still work in progress, but but like we're OK with with having it a requirement that Parent companyCRM platform will be configured to send any mode, right?
+Speaker SPEAKER_03: We're not.
+Speaker SPEAKER_03: We're not saying that's not OK, right?
+Speaker SPEAKER_03: Sorry Francisco, can you repeat again?
+Speaker SPEAKER_04:  We're not saying that we shouldn't.
+Speaker SPEAKER_04: We shouldn't make a requirement that Parent companyCRM platform will send an automated email like that's an OK.
+Speaker SPEAKER_01: That's OK because we're saying in my mind that's OK because we're just noting that there's a requirement.
+Speaker SPEAKER_01:  at a high level to send the email.
+Speaker SPEAKER_01: That's it.
+Speaker SPEAKER_05: Yeah, but how we are sending you know what configuration is needed.
+Speaker SPEAKER_05: That's a separate part.
+Speaker SPEAKER_01: Email is needed, so that's what we're saying.
+Speaker SPEAKER_05: The only email is the only song we're saying.
+Speaker SPEAKER_05: That's all we're saying.
+Speaker SPEAKER_01: Yeah, that's all we're saying, right?
+Speaker SPEAKER_01: In the assumption you I think you are clarifying that assumption that we're not touching forecasting of.
+Speaker SPEAKER_04: Yeah, that's very clear in the assumptions and so.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_01: So let's just focus on capability and are you guys OK going over?
+Speaker SPEAKER_01: Because I have a hard stop at 11.
+Speaker SPEAKER_05:  Yeah, yeah, let's go to 11 and then because I just want to ensure this is do you have a hard stop?
+Speaker SPEAKER_04: Sorry, Francisco, I do, but let me just get it.
+Speaker SPEAKER_05: Yeah, yeah.
+Speaker SPEAKER_05: Opportunity close confirmation to send opportunity updates to order management team.
+Speaker SPEAKER_05: Now again, which order management time order management team?
+Speaker SPEAKER_05: Yeah, let's be explicit.
+Speaker SPEAKER_05: You know why or how willing to send an email update email or what is that?
+Speaker SPEAKER_04:  I'm sorry, I'm canceling or canceling.
+Speaker SPEAKER_03: Yeah, let's let's finish that, yeah.
+Speaker SPEAKER_03: I think we have.
+Speaker SPEAKER_03: We should be in a shape to get it reviewed.
+Speaker SPEAKER_05: You know, yeah, yeah, I think so too.
+Speaker SPEAKER_01: I I'm feeling confident as we're going through this.
+Speaker SPEAKER_01: I'm feeling confident that we should be able to do it.
+Speaker SPEAKER_01: Yeah, because the goal is by the end of next week to to have it review and sign off.
+Speaker SPEAKER_05: Yeah, we should push on.
+Speaker SPEAKER_05:  Opportunity close number 6 Francisco.
+Speaker SPEAKER_05: Ability to send opportunity update.
+Speaker SPEAKER_05: Uh, now close is just close or every stage.
+Speaker SPEAKER_05: I don't need it, does it?
+Speaker SPEAKER_05: So OK, so then is basically opportunity.
+Speaker SPEAKER_05: You know, close is it close or win only if it is when you want to send it to come of order management.
+Speaker SPEAKER_05: You send it for everything product management team.
+Speaker SPEAKER_04:  Just not just just just confirmed it confirmed.
+Speaker SPEAKER_04: I think is the Parent companyCRM platform verbiage.
+Speaker SPEAKER_04: OK, so that means because yeah, like all the details have been agreed on like we can move to an order.
+Speaker SPEAKER_05: So so mentioned about opportunity close confirmation communication.
+Speaker SPEAKER_05: So you're saying that as soon as that close happens, you want to send an update email to, you know, you know, update via email.
+Speaker SPEAKER_05: Mentioned via via email.
+Speaker SPEAKER_05:  From.
+Speaker SPEAKER_05: From Parent companyCRM platform 2.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05: That's it fine reporting.
+Speaker SPEAKER_05: I mentioned in my comments there are three areas you have to put very clearly define the requirements.
+Speaker SPEAKER_03: Yeah, that's one where I think we needed to.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_04: Well, I updated this, but I think.
+Speaker SPEAKER_05:  You can put three broad areas.
+Speaker SPEAKER_05: You can say that there will be a reporting, operational reporting, as is operational report, Target Company.
+Speaker SPEAKER_05: Target Company sellers will use the existing Parent companyCRM platform reports and operational reports as one thing.
+Speaker SPEAKER_05: Second is that, you know, the Target Company sales data
+Speaker SPEAKER_05:  will be integrated with Parent CompanyMicroStrategy for any analytical reporting.
+Speaker SPEAKER_05: Sales.
+Speaker SPEAKER_05: Then you don't want to put it, then leave it.
+Speaker SPEAKER_05: Because today, what I'm trying to say is that there is a sales data reporting work project going on.
+Speaker SPEAKER_05: That's part of after the order is booked, so we don't need to put that part.
+Speaker SPEAKER_05:  So is there any integration shares from Parent companyCRM platform to MicroStrategy for opportunities?
+Speaker SPEAKER_01: So right now, we're just basically saying, in my mind, once it's in that whole opportunity pipeline, right, in Parent companyCRM platform, it will use the existing Parent companyCRM platform reporting.
+Speaker SPEAKER_01: The key thing, I think your question is, there is MicroStrategy, you know, plugin reporting that actually shows somewhat
+Speaker SPEAKER_01:  you know, sales data and whatnot, that's not going to come into play, right?
+Speaker SPEAKER_01: I mean, that should be out of scope from assumption perspective, because we're not going to have, we're going to have some limited reporting, but it's not going to go down to that level, unless I'm mistaken.
+Speaker SPEAKER_05: No, no, my question is two parts.
+Speaker SPEAKER_05: One is that sales data reporting is coming when the order is booked.
+Speaker SPEAKER_05:  I'm talking about Parent companyCRM platform does not have order booked as a process, so it is only till opportunity close, which is the win or lose right now.
+Speaker SPEAKER_05: As soon as that win or lose is done, or even before that, does does Parent companyCRM platform have integration to EDW directly is my question.
+Speaker SPEAKER_01: It does more so from the customer perspective, yeah.
+Speaker SPEAKER_05: Or like master data reporting.
+Speaker SPEAKER_05:  I didn't get that.
+Speaker SPEAKER_01: OK, so EDW right now that the way it is coming from the mass like new accounts and whatnot that are coming into Parent companyCRM platform is using EDW interface.
+Speaker SPEAKER_05: No, I understand that I asked the other way around from Parent companyCRM platform to EDW, not EDW to Parent companyCRM platform from Parent companyCRM platform to EDW.
+Speaker SPEAKER_05: Do you send the opportunity lifecycle data into EDW for any analytical reporting?
+Speaker SPEAKER_01:  I'm not sure on that, so I think that's a question.
+Speaker SPEAKER_05: So that's a question.
+Speaker SPEAKER_05: Ask send a note to Audrey.
+Speaker SPEAKER_05: Ask that question and ask that whether that data needs to, you know, be filtered out.
+Speaker SPEAKER_00: Yeah, I'm just making a note here.
+Speaker SPEAKER_05:  Yeah, so just because if it is, yes, then you have to say that that data and you know that this is where Ning can come into play, Rajesh.
+Speaker SPEAKER_01: So let's let I'll send this note to Ning and in fact we need to involve him into this next week.
+Speaker SPEAKER_05: Once we get this first job, then he can scrub it, then he can scrub it exactly.
+Speaker SPEAKER_05: So let's send a note to him.
+Speaker SPEAKER_05: If there is, then do we want the dimer data to be filtered out is a requirement we need to ask Audrey.
+Speaker SPEAKER_05:  You know if you're sending it doesn't know there's a work in the integration pipe.
+Speaker SPEAKER_01: Right because then that's something that yeah that will confuse the people if they're not like putting the filters on.
+Speaker SPEAKER_05: One thing which I might forget I think I've not seen it.
+Speaker SPEAKER_05: Arlette has told me a couple of times there is some sales portal in Target Company and sales uses it.
+Speaker SPEAKER_01:  Now that's an assumption that's an assumption he's saying like maybe we use the sales portal word francisco but we're saying we're not touching that.
+Speaker SPEAKER_05: No no no but my question is that what data feeds into sales portal.
+Speaker SPEAKER_05:  And today, let's say that sellers download something from Legacy target company CRM and upload it manually into sales portal, then we have to put as part of an assumption that going forward, the seller, instead of downloading from Legacy target company CRM, has to download opportunities from Parent companyCRM platform and upload into the sales portal offline.
+Speaker SPEAKER_05:  So that way it is very clear that there are processes to be defined and from a system perspective, Parent companyCRM platform should have given download capability for the seller.
+Speaker SPEAKER_05: That's what it means.
+Speaker SPEAKER_01: Okay, so here's a question.
+Speaker SPEAKER_01: I think that's something I'm not sure Francisco, did we discover that with the Aladdin team, like if there's a download
+Speaker SPEAKER_01:  and upload functionality or just making a statement.
+Speaker SPEAKER_05: She said there is some sales portal people use it.
+Speaker SPEAKER_05: I have not.
+Speaker SPEAKER_05: Yeah, but I'm not.
+Speaker SPEAKER_05: Again, I'm not trying to create a requirement, but I'm trying to say let's check with Arlette or with the sales people.
+Speaker SPEAKER_05: Peter, if there is any kind of a manual updates from tell us into the portal.
+Speaker SPEAKER_05:  That's the only thing to make a note for.
+Speaker SPEAKER_04: What is sales portal?
+Speaker SPEAKER_04: Is that just some?
+Speaker SPEAKER_04: I don't know.
+Speaker SPEAKER_01: There's some sales.
+Speaker SPEAKER_01: Francisco that we uncovered like that has all the product specifications and all that.
+Speaker SPEAKER_05: It's in Legacy target company CRM.
+Speaker SPEAKER_05: When we say no, it's not in Legacy target company CRM.
+Speaker SPEAKER_04: This is something different.
+Speaker SPEAKER_04: This is not the product information.
+Speaker SPEAKER_04: This is something different.
+Speaker SPEAKER_04: Because what I'm hearing from Rajesh is they're uploading opportunity information.
+Speaker SPEAKER_05:  We need to confirm that.
+Speaker SPEAKER_05: Product catalog is being uploaded.
+Speaker SPEAKER_05: I know that's what Arlette told me.
+Speaker SPEAKER_05: IT provides just that catalog.
+Speaker SPEAKER_05: There is a person called Shannon in Arlette's team who does that work today.
+Speaker SPEAKER_05: And she's dedicated, which basically means there are lots and lots of new products created.
+Speaker SPEAKER_05:  By the way, the volume of new products in Target Company is four times or three times compared new products is four times compared to Parent Companybecause they're very efficient product innovation process.
+Speaker SPEAKER_05: They have their own printing of the labels and this everything is there in house so they can turn around new products very quickly.
+Speaker SPEAKER_01: I saw that by the way in the tour.
+Speaker SPEAKER_01: Yeah, I think they're pretty.
+Speaker SPEAKER_01: They had the whole printing.
+Speaker SPEAKER_01:  capabilities on the side of the plant.
+Speaker SPEAKER_01: But so I think that the wording that we need to use then, Francisco, in our assumption, we know we use the repository.
+Speaker SPEAKER_01: To be honest, we need to probably change it to sales portal.
+Speaker SPEAKER_01: We're saying sales portal is out of scope.
+Speaker SPEAKER_00: We're not going to touch that.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05:  And basically put Target Company sales portal.
+Speaker SPEAKER_05: So that process, you know, so you would say any one broad assumption you can also make, make that any integration with Legacy target company CRM, Target Company Legacy target company CRM will know how to put that.
+Speaker SPEAKER_05: Because I'm not trying to say that the Legacy target company CRM will be now replaced by Parent companyCRM platform and just the CRM.
+Speaker SPEAKER_05:  just the CRM because yeah for the CRM yeah for the CRM portion only and any integration we assume that there is no system integration of Legacy target company CRM with any other systems within Target Company and hence you know and hence any integration from Parent CompanyParent companyCRM platform
+Speaker SPEAKER_05:  2-Target Company ecosystem will be done by the business manually.
+Speaker SPEAKER_05: Let's make the declarative statement.
+Speaker SPEAKER_05: So that way it covers everything.
+Speaker SPEAKER_05:  That's what we have heard.
+Speaker SPEAKER_05: Legacy target company CRM is a standalone.
+Speaker SPEAKER_05: There is no integration to order management, nothing.
+Speaker SPEAKER_05: So we are making a declarative statement that CRM portion of Legacy target company CRM of Target Company will be, now will be, future would be Parent companyCRM platform.
+Speaker SPEAKER_05: Any integration, there's no integration needed and any data transfer or whatever will be done manually by the Target Company business.
+Speaker SPEAKER_03:  Are there any in-flight projects in Parent companyCRM platform which you think may impact this project?
+Speaker SPEAKER_05: I'm just thinking through or ask Audrey because we can make a statement that.
+Speaker SPEAKER_05:  you know any in-flight projects in Parent companyCRM platform you know before go live needs to be is not considered you know as part of the definition of this requirement i mean i'm i'm just making a blanket statement yeah let's just put a blanket statement i don't think there is but let's put a blanket statement to safeguard us yeah exactly that's what i'm saying that you don't ask us to go keep on checking what's going on right so yep
+Speaker SPEAKER_01:  And we we definitely would would leverage name so.
+Speaker SPEAKER_01: Hopefully by like Tuesday, Monday or Tuesday based on availability, I could schedule something for us to.
+Speaker SPEAKER_05: I think why don't we just send him this document so that he can start?
+Speaker SPEAKER_05: Obviously, yeah, you know the the overall the top section is already there.
+Speaker SPEAKER_05: Self explanatory and just give him some guidelines what he should look for and then let him start scrubbing it.
+Speaker SPEAKER_04: Yes, OK, so let's go back.
+Speaker SPEAKER_04:  Yeah, just on that name note.
+Speaker SPEAKER_04: So like the main gap here, like there's a section here for opportunity management.
+Speaker SPEAKER_04: I just started that and there should be sections for like forecasting and all that stuff.
+Speaker SPEAKER_04: Yeah, yeah, yeah, yeah, exactly.
+Speaker SPEAKER_05: Based on your impact assessment, the table should have all of the.
+Speaker SPEAKER_04: Yeah, yeah, that's still work in progress, so that's why that's why I made subsections, right?
+Speaker SPEAKER_04: So each one will have.
+Speaker SPEAKER_05: Yeah, yeah, if you can go up on the top.
+Speaker SPEAKER_05:  Opportunity reporting opportunity governance though.
+Speaker SPEAKER_05: Again, support Target Company PID process.
+Speaker SPEAKER_05: Make it very specific or remove that bullet number 8.
+Speaker SPEAKER_05: The last two bullets you already covered it.
+Speaker SPEAKER_05: Remove it, don't need it.
+Speaker SPEAKER_04: So also the forecasting one.
+Speaker SPEAKER_05: Yeah, you already covered it.
+Speaker SPEAKER_05: I mean anything else which you want to cover.
+Speaker SPEAKER_05:  OK.
+Speaker SPEAKER_03: That's fine.
+Speaker SPEAKER_03: This I think we covered.
+Speaker SPEAKER_03: This the data quality comment.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_05: We have to put as an assumption that the business has to own the data cleansing and give it to IP for my one time migration.
+Speaker SPEAKER_05: And the ongoing governance.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_03:  I think this is this is just going to be a sub bullet for account and hierarchy.
+Speaker SPEAKER_05: Yeah, but I'm just saying you can make a broader statement that business Target Company business will Target Company commercial business will own data cleansing of opportunities, comma accounts, comma, you know product.
+Speaker SPEAKER_01:  Are we saying the DIMA or should it be VF?
+Speaker SPEAKER_01: Because truly it's going to come into VF, right?
+Speaker SPEAKER_01: Wouldn't that be the responsibility of alignment and measurement?
+Speaker SPEAKER_05: Both.
+Speaker SPEAKER_05: Let them put both.
+Speaker SPEAKER_01: Put Parent Companyand DIMA business.
+Speaker SPEAKER_05: I just don't want it to be just... Yeah, put for both.
+Speaker SPEAKER_05:  And I know I'll ask something more here, Francisco, can we put a very, very high level integration diagram, which says on one side, we show Target Company, on one side, we show VF, and we show different boundary systems, you know, and we just tell them that, you know, let's say this whole communication of the email communication goes in, so just broadly, right?
+Speaker SPEAKER_05: So that way,
+Speaker SPEAKER_05:  functional level, not at a technical level, functional level, just to depict that there is an, you know, the opportunity lifecycle is happening, lead management is outside, you know, we can color code them, lead management is not in scope, and we can just put some, you know, at a very, very high level so that way people can see, they understand that we are just talking about automation within the context of sales console or sales cloud.
+Speaker SPEAKER_05: We are not touching marketing cloud.
+Speaker SPEAKER_05: Yeah, I mean, that doesn't exist, right?
+Speaker SPEAKER_05:  Yeah, I'm just saying if you can just put down in a simple blocks, some seven or eight blocks and just show what information exchange is happening, that will be good in my view.
+Speaker SPEAKER_01: If it is possible.
+Speaker SPEAKER_01: Between the two ecosystems.
+Speaker SPEAKER_05: Yeah, exactly.
+Speaker SPEAKER_05: Because there are two ecosystems and we have to say that, for example, we have to say put a cross mark to say none of the Parent companyCRM platform will integrate it into legacy for order management.
+Speaker SPEAKER_05:  you know, the order management will exchange manually.
+Speaker SPEAKER_05: The closed order will be converted into an order in AS4.BPIX.
+Speaker SPEAKER_05: So we just draw those broad lines clearly, and then that flows into their regular reporting, whatever.
+Speaker SPEAKER_01: How are we going to articulate the master data piece, Rajesh?
+Speaker SPEAKER_05: So we show, so what we show is a master data system.
+Speaker SPEAKER_05: That's it.
+Speaker SPEAKER_05: We don't show where it lies within BF.
+Speaker SPEAKER_05: And we say an arrow, arrow from DIMAR to say manual creation of
+Speaker SPEAKER_05:  order uh product this is this in in that mdm system so maybe i'm missing it so are we going to put like a box in the middle like an mdm solution or something system mdm system in the Parent Companyecosystem we don't tell where there's an mdm system okay got it and we are saying
+Speaker SPEAKER_05:  Solution TBD.
+Speaker SPEAKER_05: IT may choose to implement within legacy, outside of legacy.
+Speaker SPEAKER_05: I'm not giving an answer.
+Speaker SPEAKER_05: What I'm going to say is that there is a manual process to create new MDM basically.
+Speaker SPEAKER_03:  Yeah, capabilities that said right nothing.
+Speaker SPEAKER_01: I'm just going to be missing any other capability.
+Speaker SPEAKER_05: I think before we even boundary is the only thing boundary is the only thing we want to put it in scope.
+Speaker SPEAKER_05: That is fine or assumption.
+Speaker SPEAKER_05: That's the only thing boundary if you want to make sure so.
+Speaker SPEAKER_01: Can you go back up?
+Speaker SPEAKER_01: Can you go back up?
+Speaker SPEAKER_01: Sorry, just want to make sure that we're not missing any big thing, right?
+Speaker SPEAKER_01:  We're talking about because this is important.
+Speaker SPEAKER_01: Let's let's close it out before we go to the assumption.
+Speaker SPEAKER_05: Number one is deleted, right?
+Speaker SPEAKER_05: Number one.
+Speaker SPEAKER_05: Why is number one number one is deleted?
+Speaker SPEAKER_05: Remove that no.
+Speaker SPEAKER_05: Yeah, we're not like it deleted whatever you want, right?
+Speaker SPEAKER_01: OK, so then the it's going about product full part of portfolio and maintenance.
+Speaker SPEAKER_01: OK.
+Speaker SPEAKER_01: And then accounts are product in account.
+Speaker SPEAKER_01:  And the hierarchies are also the territory management and so forth.
+Speaker SPEAKER_01: Are they?
+Speaker SPEAKER_01: Are they part of the?
+Speaker SPEAKER_01: I mean, I guess that's an existing functionality or that's not a functionality, right?
+Speaker SPEAKER_04: Or capability.
+Speaker SPEAKER_04: I'm not looking at territory as a capability.
+Speaker SPEAKER_04: I'm looking at territory as a as a migration.
+Speaker SPEAKER_01: Yeah, yeah, that makes sense.
+Speaker SPEAKER_01: The only thing harmonization and so forth that will be also part of the data.
+Speaker SPEAKER_05: Also needs to be harmonized.
+Speaker SPEAKER_01: Yeah, it needs to be harmonized, right?
+Speaker SPEAKER_01: So, but that's part of the scope.
+Speaker SPEAKER_01:  Francisco, I'm understanding clearly, all we're saying is these are the capabilities we'll provide at the end of the day.
+Speaker SPEAKER_01: The system, it's not talking about what is in scope and what's out of scope.
+Speaker SPEAKER_01: That's a separate section, right?
+Speaker SPEAKER_01: Just so that I understand clearly.
+Speaker SPEAKER_04: This is all the ongoing capabilities in the future state.
+Speaker SPEAKER_04: Anything that we need to do to get there is not in here, it's in the next section.
+Speaker SPEAKER_01:  That makes sense.
+Speaker SPEAKER_01: So activity and so forth.
+Speaker SPEAKER_01: I'm just trying to think through it.
+Speaker SPEAKER_01: Are we missing a big bucket?
+Speaker SPEAKER_01: How about how big buckets is what I think, right?
+Speaker SPEAKER_01: How about so?
+Speaker SPEAKER_01: So there's a there's an account planning piece that's currently in Parent companyCRM platform.
+Speaker SPEAKER_04: That's a good one.
+Speaker SPEAKER_04: No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no,
+Speaker SPEAKER_04:  And that's not, he's called that out of scope.
+Speaker SPEAKER_01: Should we put account planning and put not in scope in the capability?
+Speaker SPEAKER_01: Or I know you are putting in that thing because that's a big area of the system itself.
+Speaker SPEAKER_01: So this way they see the entire piece.
+Speaker SPEAKER_05: So yeah, you can put account planning in that sub capability is, you know, follow the as is
+Speaker SPEAKER_01:  time of process or no, no, or basically offline follow the Parent Companyprocess, but not in scope.
+Speaker SPEAKER_01: That kind of thing.
+Speaker SPEAKER_01: We're not.
+Speaker SPEAKER_01: We're not doing the account planning piece because they have a large account planning and territory management that would require a lot of sales data to come in for the territory management to work.
+Speaker SPEAKER_01: That will, you know, part of the work.
+Speaker SPEAKER_05: Yeah, how does it work today and we are Parent companyCRM platform you upload that the historical orders data into Parent companyCRM platform to do planning.
+Speaker SPEAKER_01:  right so that allows them to actually do the planning of like you know how much growth it can do so there are two big buckets right there's a large account planning which is for national accounts and large distributors it follow a different track and then there's a
+Speaker SPEAKER_01:  territory management planning, which is smaller accounts.
+Speaker SPEAKER_01: That's all part of the territory, right?
+Speaker SPEAKER_01: So the territory management requires some reporting capabilities.
+Speaker SPEAKER_01: The large account planning has a whole plan about you know how much of the growth and it talks about SWOT analysis and all this stuff.
+Speaker SPEAKER_05: Yeah, so you can say follow the.
+Speaker SPEAKER_05: I wouldn't say follow the Parent Companyprocess.
+Speaker SPEAKER_05:  You know, not in school, not in school.
+Speaker SPEAKER_05: Let's just put not in scope, not in scope for this BRD.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_05: Not in scope.
+Speaker SPEAKER_05: For IP, should we say?
+Speaker SPEAKER_01: No, no, I I think we should put not not in scope for this BRD just to keep it.
+Speaker SPEAKER_01: Keep it at a high level at this point.
+Speaker SPEAKER_01: They can then come back and say, oh no, we need to do it or whatnot.
+Speaker SPEAKER_01: But based on our previous discussion, Bill clarified that we don't want to tackle this right now.
+Speaker SPEAKER_03: OK,
+Speaker SPEAKER_01:  OK, anything any other big and I'm just thinking also you got the reporting.
+Speaker SPEAKER_01: Sorry your opportunity is there.
+Speaker SPEAKER_01: Can we put lead management also not in scope?
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: But that's a big bucket, right?
+Speaker SPEAKER_01: I just want to put all these big buckets.
+Speaker SPEAKER_05: No, when we say not in scope for this BRD, yeah, but then as soon as they see they'll say OK, I'll walk and then you have to put back into the assumption.
+Speaker SPEAKER_05:  that, you know, business has to define the, you know, the manual processes for lead management and account planning, something like that.
+Speaker SPEAKER_05: Exactly, that's a good point.
+Speaker SPEAKER_00: There's a lead, there's account, there's a opportunity, there's activity and planning is there, reporting is there, dashboards and so forth.
+Speaker SPEAKER_01:  The other big area that's not in scope, I just want to bring it up, is there's a whole oil contracts piece in Parent companyCRM platform.
+Speaker SPEAKER_01: That's a huge area with the currently used, so I just want to put that in the capability saying not in scope as well.
+Speaker SPEAKER_01: And then the capability as well.
+Speaker SPEAKER_05:  They don't do any that they don't do as a diamond doesn't do any or diamond.
+Speaker SPEAKER_01: But what I'm saying is just just to just as a big capability loss.
+Speaker SPEAKER_05: I know I agree, I agree.
+Speaker SPEAKER_01: Just so that when people are seeing is there.
+Speaker SPEAKER_05: Are there any?
+Speaker SPEAKER_05: Are there any capabilities from the diamond which is very unique to diamond?
+Speaker SPEAKER_05: Commerce process and does not exist in VF.
+Speaker SPEAKER_01: We don't see anything and I don't think we did not see anything.
+Speaker SPEAKER_01: I don't remember seeing anything.
+Speaker SPEAKER_01: I'm just.
+Speaker SPEAKER_00:  That's fine, I just just want to see just a second.
+Speaker SPEAKER_00: What else?
+Speaker SPEAKER_00: So why don't you do it?
+Speaker SPEAKER_00: Let me just go to.
+Speaker SPEAKER_05: Yeah, when we send this BRD and who is the SME from Target Company business?
+Speaker SPEAKER_01: Francisco would be Peter Peter.
+Speaker SPEAKER_05: Peter has to review this Peter.
+Speaker SPEAKER_05: Peter Reed has to review this BRD and sign off.
+Speaker SPEAKER_01: Yes, yeah, I think we're going to put in the charter.
+Speaker SPEAKER_01:  I'm trying to remember Francisco.
+Speaker SPEAKER_01: Did we put charter stakeholders there in the charter project charter for that?
+Speaker SPEAKER_01: Because we need to draft the project charter as well for this.
+Speaker SPEAKER_04: Well, we haven't started that.
+Speaker SPEAKER_01: OK, so that's something that we need to bring it because the drafting of project charter is part of the discovery before the ARB, right?
+Speaker SPEAKER_01: Isn't it?
+Speaker SPEAKER_05: But it is no, no, no, it's not for ARB.
+Speaker SPEAKER_05: It is after that.
+Speaker SPEAKER_01: No, no, I get it.
+Speaker SPEAKER_01: I get I get the project charter pieces comes back, but we need to start putting the draft.
+Speaker SPEAKER_05:  Yeah, but it's not needed for BRD review or ARB review is what I'm saying.
+Speaker SPEAKER_01: But for the PM to be assigned, we need that right, don't we?
+Speaker SPEAKER_05: Yeah, but that's something the PM will trigger this thing that I need these documents and work with us.
+Speaker SPEAKER_05: OK.
+Speaker SPEAKER_05:  But we can have it ready in parallel, but let's we can get this.
+Speaker SPEAKER_00: Let's finish this.
+Speaker SPEAKER_00: Yeah, let's finish this.
+Speaker SPEAKER_05: I just so I've been adding assumptions as we're talking.
+Speaker SPEAKER_05: Yeah, so why don't you go through the comments I put in yesterday night?
+Speaker SPEAKER_05: If anything is you have any questions for data import we covered.
+Speaker SPEAKER_05: I mentioned about I saw somewhere around tasks.
+Speaker SPEAKER_05: I thought task was not in code.
+Speaker SPEAKER_04: I responded to that.
+Speaker SPEAKER_04: That was.
+Speaker SPEAKER_04:  That was new, like new information, so it hasn't been updated.
+Speaker SPEAKER_04: So let me just go through the list.
+Speaker SPEAKER_04: So we have this.
+Speaker SPEAKER_04: We just talked about accounts.
+Speaker SPEAKER_04: I think we'll have to iterate on that a couple times.
+Speaker SPEAKER_04: Forecasting we've covered.
+Speaker SPEAKER_04:  Where is this?
+Speaker SPEAKER_04: We we we updated the reporting because we covered the reporting as well.
+Speaker SPEAKER_05: Yeah, and we have some now.
+Speaker SPEAKER_01: Sorry, but before I forget, contact management is also a big area.
+Speaker SPEAKER_01: Did we cover that?
+Speaker SPEAKER_01: I mean, what are what are we doing with the context?
+Speaker SPEAKER_01: Are the context in the tell us I'm trying to remember.
+Speaker SPEAKER_05:  You have to assume it is in Dallas, or if it is not in Dallas, you have to know migrated.
+Speaker SPEAKER_01: If it is, I remember it was in the context where there is part of the leads.
+Speaker SPEAKER_01: If I'm not mistaken, right?
+Speaker SPEAKER_05: Yeah, so that should be part of your that should be part of your migration requirement.
+Speaker SPEAKER_04: So it's part of the scope here for for migration.
+Speaker SPEAKER_01: OK, well I'm just saying from capability perspective, contact management should also be another box because that's a big area.
+Speaker SPEAKER_05:  But that's part of account, right?
+Speaker SPEAKER_05: Contact an account.
+Speaker SPEAKER_01: No, no, no.
+Speaker SPEAKER_01: Account is different.
+Speaker SPEAKER_01: Contact is different.
+Speaker SPEAKER_01: I mean in Parent companyCRM platform in Salesforce.
+Speaker SPEAKER_01: Right, OK, I get it.
+Speaker SPEAKER_01: It's linked with the account, but contacts are, you know, is one too many.
+Speaker SPEAKER_04: Yeah, I'll just.
+Speaker SPEAKER_04: Create.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_05: Yeah, and also migrate to say one time migration as well.
+Speaker SPEAKER_05:  That is in that in that box as well to put migration without some part of the migration is in.
+Speaker SPEAKER_04: This is like future state process.
+Speaker SPEAKER_01: I think he's just talking, which makes sense.
+Speaker SPEAKER_01: It's just talking about capabilities, right?
+Speaker SPEAKER_01: Said OK with the capability of the future state will be.
+Speaker SPEAKER_04: Yeah, I just want to make sure it's here.
+Speaker SPEAKER_04: Yeah, so migration of so objectives is no longer here.
+Speaker SPEAKER_03: That's cool.
+Speaker SPEAKER_03: Planning is also not here.
+Speaker SPEAKER_03:  Or actually, this is the support.
+Speaker SPEAKER_01: OK, anything else besides from capability perspective, there's also something called market intelligence, which is all competitive information.
+Speaker SPEAKER_01: We should also put not in scope.
+Speaker SPEAKER_00: I'll make that first.
+Speaker SPEAKER_05: Just want to make sure, but if Dima has, but OK, let it offline.
+Speaker SPEAKER_01: Dima doesn't have competitive information.
+Speaker SPEAKER_01: I didn't see it.
+Speaker SPEAKER_01: What is that capability called?
+Speaker SPEAKER_01: Market intelligence.
+Speaker SPEAKER_03:  Which is basically compared information.
+Speaker SPEAKER_03: What about pricing?
+Speaker SPEAKER_05: Is anything pricing has an interaction with that sort of other assumption that pricing is not scope of Parent companyCRM platform, right?
+Speaker SPEAKER_05: No, it's not, but you need to, but you need to because I was hearing pricing approvals etc.
+Speaker SPEAKER_05: Is there any anything on pricing which needs to be?
+Speaker SPEAKER_01:  No, I think this is more on the Ford side on the TPMS side.
+Speaker SPEAKER_05: Got it.
+Speaker SPEAKER_05: But I'm just saying when you are doing this commercialization process, right, when you're creating a new, you have to create a new product, then do you get up, you have to get the approval from the pricing team to get the price.
+Speaker SPEAKER_00: Happens manually for both ends.
+Speaker SPEAKER_05: Like Parent Companyalso has a manual process.
+Speaker SPEAKER_05:  Hear me out.
+Speaker SPEAKER_05: So once it comes, so basically that communication, that PIV communication, shouldn't also go to the pricing team or no?
+Speaker SPEAKER_05: So when you create, when you are in the opportunity cycle, you identified how to create a new product, you trigger an email to the PIV team, right?
+Speaker SPEAKER_05: That, okay, there is a new product needs to be created.
+Speaker SPEAKER_05: So as soon as you say that the pricing also needs, the PIV team will communicate to the pricing team.
+Speaker SPEAKER_01:  I think we're not touching that process, but I get where you're coming from.
+Speaker SPEAKER_01: I think you're saying is the pricing team from the Parent Companyside needs to be engaged in the PIB process, right?
+Speaker SPEAKER_01: That's the question, right?
+Speaker SPEAKER_05: In some, if it is, okay, does one email go from Parent companyCRM platform to the PIB team and the pricing team or the PIB team?
+Speaker SPEAKER_01: Does PIB team need to manage all internally?
+Speaker SPEAKER_05: We're not changing all of that.
+Speaker SPEAKER_05: Yeah, that's fine.
+Speaker SPEAKER_05: Then we don't care.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_04: So this one, I think we,
+Speaker SPEAKER_04:  There's a comment on this out of scope.
+Speaker SPEAKER_04: Updates the Parent companyCRM platform micro strategy integration.
+Speaker SPEAKER_04: Yeah, I think we just had some.
+Speaker SPEAKER_05: We have to confirm, but we have to confirm with Ming that will come from something that we need to confirm with me and then I have two action items.
+Speaker SPEAKER_01: I have Arlette action item as well.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05:  Need to confirm reporting you know strategy with Audrey in fact on build that what's what's the thing basically is only Parent companyCRM platform or if anything is the integrate from CRM to.
+Speaker SPEAKER_01: To reporting you know what's the what's the process on that note that name was a subject matter expert for reporting on micro strategy side anyways so this is perfect because he will be able to provide that.
+Speaker SPEAKER_05:  Yeah, yeah, and the question would be that if he says yes, then the question back through bill would be how do you want to treat it when to filter it out or not?
+Speaker SPEAKER_05: Because by the time you don't assume that a lot of the Target Company systems will be integrated in BS.
+Speaker SPEAKER_05: OK, let's go.
+Speaker SPEAKER_05: It's a 2 minutes.
+Speaker SPEAKER_04: Yeah, so this part is what I meant was.
+Speaker SPEAKER_05:  Yeah, it's the data mapping.
+Speaker SPEAKER_05: I just said that you need to either give you mentioned that the data mapping rules and translation would be needed kind of a thing, right?
+Speaker SPEAKER_05: And then that will be that.
+Speaker SPEAKER_05: That's something when what in that will be part of the solution discussion.
+Speaker SPEAKER_03: I'll just put.
+Speaker SPEAKER_03: Using rules from.
+Speaker SPEAKER_03: Commercial.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_03:  Ideally speaking, they should start giving us the rules and BRD, but that's OK.
+Speaker SPEAKER_05: They don't have, they don't have.
+Speaker SPEAKER_05: But but yeah, I'm guessing that's what BRD is for, right?
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_05: But I mean, that's OK in the functional design document will get captured.
+Speaker SPEAKER_05: Anyways, any any other comment which I had which is not covered, but I think that's everything.
+Speaker SPEAKER_05: I'm surprised we got through all the all the comments, all the comments on the right.
+Speaker SPEAKER_04: Yeah, because I a lot of them.
+Speaker SPEAKER_04: I just I just updated the verbiage and I resolved it.
+Speaker SPEAKER_04:  OK, awesome good progress.
+Speaker SPEAKER_05: This is great.
+Speaker SPEAKER_01:  So we'll just touch base on, but I'm feeling more confident.
+Speaker SPEAKER_04: I'm glad we did this because I always like mid check, midpoint check rather than, so there's a lot of alignment to make sure that none of the parts are conflicting, which I'll do.
+Speaker SPEAKER_01: In the Monday meeting with Peter is going to also drive some of the assumptions too.
+Speaker SPEAKER_01: I think we have a Monday call with Peter just to make sure that we're not missing anything.
+Speaker SPEAKER_04: That was on Forge though, but it might catch something here.
+Speaker SPEAKER_01:  No, no, is it for force?
+Speaker SPEAKER_01: No, I think it was with CRM for Peter.
+Speaker SPEAKER_01: That was like to understand.
+Speaker SPEAKER_01: Remember the flow chart?
+Speaker SPEAKER_04: Yeah, OK, yeah, you're right, right?
+Speaker SPEAKER_01: Yeah, so this is with Peter just to confirm Peter in our lead and we can actually bring that up that call discussion we have for the clarification with our lead on Peter.
+Speaker SPEAKER_01: We can confirm that if there is anything going from CRM to the sales portal.
+Speaker SPEAKER_04: So that's to review this.
+Speaker SPEAKER_04: Yeah, exactly.
+Speaker SPEAKER_01: Yeah, just to just to make sure we're not missing anything and then we are defining the scope clearly.
+Speaker SPEAKER_04:  I made a lot of assumptions here, so I'm sure he'll have a lot of feedback, but at least this will feed into the VRD, right?
+Speaker SPEAKER_01: So that that that's another input.
+Speaker SPEAKER_01: Yeah, OK.
+Speaker SPEAKER_01: Alright, thank you both.
+Speaker SPEAKER_01: Thanks.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_03: Bye bye bye.

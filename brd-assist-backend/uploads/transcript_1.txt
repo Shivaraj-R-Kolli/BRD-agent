@@ -1,0 +1,23 @@
+Transcript 1: Demand Analyst, Demand Planner, and Project Manager
+
+Demand Analyst:  
+"Good morning, team. As part of our monthly demand review, I’ve been analyzing the demand patterns across different regions and product lines. This month, I noticed a significant spike in demand for Product X in the North America region, which deviates from our historical trends. We need to understand whether this is due to a new marketing campaign or an unforeseen factor."
+
+Demand Planner:  
+"Yes, and to add to that, I’ve been reviewing our forecast accuracy metrics. There’s an increased variance for certain SKUs, which suggests our forecast models might need to incorporate recent market signals more dynamically. I think we should consider integrating external data sources, like market trends or social media sentiment, into our demand planning process."
+
+Project Manager:  
+"From an operational standpoint, the dashboard must serve as a single source of truth for demand insights, accessible to all stakeholders. It should be updated in real-time or at least daily, so we can respond promptly. We also need to establish clear data governance protocols to ensure data quality, especially since this will inform our supply decisions."
+
+Demand Analyst:  
+"Agreed. I will coordinate with the data engineering team to automate the data extraction and transformation processes. We’ll set up a daily feed from our ERP and forecasting tools, ensuring the demand figures are refreshed consistently."
+
+Demand Planner:  
+"Additionally, I recommend we set up filters and drill-down capabilities—by product, region, and time horizon—so users can perform detailed analyses. We should also highlight high-variance items with flags that trigger alerts for review."
+
+Project Manager:  
+"Good points. Let’s also define KPIs for the dashboard—like forecast accuracy, demand variance, and lead time deviations—so we can track our improvements over time. I propose we have a prototype ready by next week for stakeholder feedback."
+
+Demand Analyst:  
+"Absolutely, I’ll prepare initial dashboards with these features. We should also plan a meeting with demand and supply teams to align on the key metrics and ensure everyone understands how to interpret the data."
+

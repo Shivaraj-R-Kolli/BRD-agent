@@ -1,0 +1,405 @@
+Speaker SPEAKER_00:  Getting notes.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: All right.
+Speaker SPEAKER_00: Sorry.
+Speaker SPEAKER_00: Go ahead.
+Speaker SPEAKER_04: Yeah.
+Speaker SPEAKER_04: Some of the timings here might be off.
+Speaker SPEAKER_04: So just let me know.
+Speaker SPEAKER_04: I'll take a note and update it.
+Speaker SPEAKER_04: Um, but, uh, first of all, can everyone see the screen?
+Speaker SPEAKER_03: Yes, I can see part of it.
+Speaker SPEAKER_00: I mean, zoom out or do you want it?
+Speaker SPEAKER_00: No, I guess we wanted to move it over as we go.
+Speaker SPEAKER_00: Exactly.
+Speaker SPEAKER_00: Exactly.
+Speaker SPEAKER_00: So, um,
+Speaker SPEAKER_04:  You know, at the very top of the funnel, you know, from what we understand, there's kind of two ways to do this.
+Speaker SPEAKER_04: There's a one-off lead where a seller creates, you know, a call, but also there can be kind of this batch, you know, batch creation functionality, if it was like a trade show or something.
+Speaker SPEAKER_04: And then, and this one, you know, we're not sure about the sequence of this, but, you know, at what point is a customer created in Legacy Target Company CRM?
+Speaker SPEAKER_04: Is it right at this point?
+Speaker SPEAKER_03:  Yes, it would be.
+Speaker SPEAKER_03: If it's a new customer, they have to go and create.
+Speaker SPEAKER_03: If it's not, and it's already in the system, they could then find it and move through from there.
+Speaker SPEAKER_04: Yeah, so that's what we have here.
+Speaker SPEAKER_04: And then these two, I think, are kind of the same here, where a call happens, and then products and quantities are entered, and then the first stage is 10%.
+Speaker SPEAKER_04: Is this the first time that
+Speaker SPEAKER_00:  Sorry, so Francisco, let's take a step back on that because that's a pretty big one on the new customer.
+Speaker SPEAKER_00: I just want to make sure that we're not missing anything on the new customer, right?
+Speaker SPEAKER_00: So when the new customer comes in, Peter, then does it actually require, so it is all manual, right?
+Speaker SPEAKER_00: So basically we're saying that that customer gets created, the account information in your ERP.
+Speaker SPEAKER_00:  by someone going in manually?
+Speaker SPEAKER_00: And how do they get notification?
+Speaker SPEAKER_00: Do they get notification via email on this?
+Speaker SPEAKER_00: I mean, how does that work?
+Speaker SPEAKER_03: No.
+Speaker SPEAKER_03: So again, two different processes.
+Speaker SPEAKER_03: So assuming it's an operator, not a distributor, you would go in and have creating the sales call.
+Speaker SPEAKER_03: And it leads you to, if it's not an established customer,
+Speaker SPEAKER_03:  You've got to put in a minimal amount of data.
+Speaker SPEAKER_03: I need a name.
+Speaker SPEAKER_03: I need a company name.
+Speaker SPEAKER_03: There's like four or five pieces you have to fill in to complete the sales call.
+Speaker SPEAKER_03: It won't let you go forward unless it has it.
+Speaker SPEAKER_03: Now, if you already have a customer, you can search it.
+Speaker SPEAKER_03:  It's there, and you can then start the sales call from that point.
+Speaker SPEAKER_03: But if you don't, you're typing in the information.
+Speaker SPEAKER_00: And just to clarify, just so that we're clear on that, you are just creating customer and tell us at this point, like with the basic information for the new one, right?
+Speaker SPEAKER_00: For the existing one, we're fine.
+Speaker SPEAKER_00: You're searching it.
+Speaker SPEAKER_00: For the new customer, you are truly just putting that in.
+Speaker SPEAKER_00: And then there's some kind of workflow that goes from there saying that this customer is new and it needs to be added.
+Speaker SPEAKER_03: Correct.
+Speaker SPEAKER_03: And then in the general,
+Speaker SPEAKER_03:  data field that that customer then now resides.
+Speaker SPEAKER_03: And it resides, it's got a name, it's associated to a geography, it's associated to a salesperson, and it may not be, it probably isn't completely filled out with all the details.
+Speaker SPEAKER_03: Usually it just has the minimum amount if it's new, but it has to have those for it to move forward.
+Speaker SPEAKER_00:  And who picks it up?
+Speaker SPEAKER_00: Like, let's say, like, who, what is that trigger and who picks it up saying that, okay, yeah, I need to do this, like aligning with the hierarchies and all this stuff.
+Speaker SPEAKER_03: So, again, if it's an objective, if we've put it into the system, they have to, it all starts with, all right, I've got to, if it's an objective, they've got to turn that objective into a sales call.
+Speaker SPEAKER_03: The minute they start turning it into a sales call,
+Speaker SPEAKER_03:  If it's not in the system, if we don't have that customer's name, it queues them to fill that out.
+Speaker SPEAKER_03: And then once they fill it out, it lets them go forward with the sales process.
+Speaker SPEAKER_03: That data only remains in, that operator data only remains in Legacy Target Company CRM.
+Speaker SPEAKER_03: It does not find its way back into anything that I'm aware of inside of Dynamo.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: But how, so this is all, so let's say operate, let's focus on operator, right?
+Speaker SPEAKER_00: So the operator is staying in Legacy Target Company CRM.
+Speaker SPEAKER_00: It's not going into,
+Speaker SPEAKER_00:  ERP yet?
+Speaker SPEAKER_00: What does that trigger when it needs to go to ERP for the operator?
+Speaker SPEAKER_03: It's a great question.
+Speaker SPEAKER_03: I don't know.
+Speaker SPEAKER_03: I'm not sure if it would in our system go into ERP.
+Speaker SPEAKER_03: I don't know, Arlette, if you've got any idea of when it would.
+Speaker SPEAKER_02:  when we need to put a contract in.
+Speaker SPEAKER_03: Yeah, I guess that's what I was thinking.
+Speaker SPEAKER_00: As long as you have a trade, that's when it gets into the ERP.
+Speaker SPEAKER_00: Is that fair to say?
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: Similar to ours, right, Ning, on the Parent Company CRM platform (that Target Company is migrating to) side?
+Speaker SPEAKER_00: Ning, just to clarify on the Ning on the Parent Company CRM platform (that Target Company is migrating to) side for the operator, any new operator sits in Parent Company CRM platform (that Target Company is migrating to) until there's a forge
+Speaker SPEAKER_00:  program and that's where it needs to actually have a new custom, new operator in the ERP.
+Speaker SPEAKER_00: Just refresh my memory on that please.
+Speaker SPEAKER_06: I think you're on mute if you're talking.
+Speaker SPEAKER_00: Did we lose him?
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00:  I think we'll confirm back with Ning.
+Speaker SPEAKER_00: Okay, so bottom line, we just need to confirm from your perspective, you do not put that in the ERP until there's a trade program for the operator, right?
+Speaker SPEAKER_03: Until there's a need from either a price or a trade program, there's no need to put it into the ERP.
+Speaker SPEAKER_00: Got it.
+Speaker SPEAKER_00: And then for newer distributor, which is rare, I'm assuming, that new distributor comes in, that's a different process, right?
+Speaker SPEAKER_03: Yeah, that one, again, is also manual, but involves Legacy Target Company CRM creating kind of a
+Speaker SPEAKER_03:  I'm almost going to, you know, almost outside of the round, they have to create this distributed piece, which also stays outside of ERP until a sale is finalized and pricing's approved or there's a contract or anything like that, and then it would move into ERP.
+Speaker SPEAKER_03: Then it would be given a customer number and would sit inside of our system at that point.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00:  So just, I guess, Francisco, we just need to note, and I know we're not going to go detail here, we just need to note that new customer need to be kind of zoomed in process, and we need to then really iron out the details, because that's the part that the MDM is going to be the critical for this.
+Speaker SPEAKER_00: So just know that we'll address that as a more of a deep dive into the new customer process.
+Speaker SPEAKER_04: Yeah, but I think the key takeaway is that for a new customer,
+Speaker SPEAKER_04:  nothing happens outside of tell us until.
+Speaker SPEAKER_04: You know a trade is created or contract or.
+Speaker SPEAKER_00: Either side whether it's the distributor or pricing rates of pricing for the distributors pricing or or a rebate yeah.
+Speaker SPEAKER_00: So those are the 2 triggers that basically get them in the ERP was isn't staying in Legacy Target Company CRM or CRM system.
+Speaker SPEAKER_04: That's cool.
+Speaker SPEAKER_04:  So, anything else, Shazam?
+Speaker SPEAKER_00: No, I think that let's, but we know that this is going to be zoomed in.
+Speaker SPEAKER_00: So, just know that I think that this is a higher level, but then we'll zoom into the new customer process.
+Speaker SPEAKER_00: So, just, we'll just have to document that more in depth.
+Speaker SPEAKER_06: Yeah.
+Speaker SPEAKER_06: Okay.
+Speaker SPEAKER_04:  So then after we create the customer, have that initial sales call, the status or the stage is idea.
+Speaker SPEAKER_04: At this point, there's products entered, and then the opportunity goes into a 10% stage.
+Speaker SPEAKER_03: Don't mean to interrupt, but just, again, this came up in conversations with Louis last week.
+Speaker SPEAKER_03: So inside of our system, and this is,
+Speaker SPEAKER_03:  Reinforce this is what they want.
+Speaker SPEAKER_03: So in that idea status, right?
+Speaker SPEAKER_03: This could be something in which we've talked to the customer or we kind of know the customers out there.
+Speaker SPEAKER_03: We have an idea of about how much business is there.
+Speaker SPEAKER_03: We may have acted on it.
+Speaker SPEAKER_03: We may not have acted on it.
+Speaker SPEAKER_03: It's more trying to capture the market
+Speaker SPEAKER_03:  How much is out there to be had?
+Speaker SPEAKER_03: We may not be actively working on it.
+Speaker SPEAKER_03: We may not work on it for a year, but it's it's a customer.
+Speaker SPEAKER_03: Or an operative that that we see that we've identified that is sitting there under ID.
+Speaker SPEAKER_03: We haven't under idea.
+Speaker SPEAKER_03: I don't know what Parent Company CRM platform (that Target Company is migrating to) may put it under, but it's trying to capture.
+Speaker SPEAKER_03: I didn't want to put a percentage to it because a lot of those ideas are simply trying to understand what.
+Speaker SPEAKER_03:  is the market availability.
+Speaker SPEAKER_03: We don't have a lot sitting there, but again, going from what Lewis has directed is that if it's got an opportunity on it, they want it captured in there.
+Speaker SPEAKER_03: And then it moves forward into an active status of the 10% opportunity.
+Speaker SPEAKER_03: Once we have a conversation, identify that there's an interest on the other side.
+Speaker SPEAKER_03: Got it.
+Speaker SPEAKER_04: Chaz, any questions on that?
+Speaker SPEAKER_04:  I think there'll be a lot of work when, you know, when this is reconciled against the edge selling cycle.
+Speaker SPEAKER_04: But I think right now we're just trying to capture at least the tallest one here.
+Speaker SPEAKER_06: So this is basically as is, right?
+Speaker SPEAKER_00: Just to clarify, we're just focused on as is right now, Peter?
+Speaker SPEAKER_00: The future state will be edge selling cycle, so we don't need to worry about the future state.
+Speaker SPEAKER_00: Right now, this is what it is, right?
+Speaker SPEAKER_04:  So this is where we kind of started to make assumptions.
+Speaker SPEAKER_04: So at this 10%, is this the first time or the main time that forecast goes to, I forgot his name.
+Speaker SPEAKER_04: Garrett.
+Speaker SPEAKER_04: Yeah, yeah, Garrett.
+Speaker SPEAKER_03: So if that opportunity is, so at some point we can put in the sales, perform the sales call, enter in the product, at some point it's,
+Speaker SPEAKER_03:  We go in, it is... The way I viewed it before, and again, I don't wanna get caught up in the sales cycle was, you have a sales call, the sales call can go one of three ways, right?
+Speaker SPEAKER_03: It can go, I didn't sell it, I sold it, right?
+Speaker SPEAKER_03: And here's the quantity, or there needs to be a additional conversation.
+Speaker SPEAKER_03: If there needs to be additional conversation, it becomes an opportunity.
+Speaker SPEAKER_03:  inside of Legacy Target Company CRM.
+Speaker SPEAKER_03: Does it become an opportunity until you've gotten past the, did I sell them?
+Speaker SPEAKER_03: Did I not sell them?
+Speaker SPEAKER_03: If I didn't sell them or not sell them and it's still active, then it becomes an opportunity.
+Speaker SPEAKER_03: That's the thought process behind it.
+Speaker SPEAKER_04: If a sales call closes on the first call, no opportunity is created?
+Speaker SPEAKER_03: Correct.
+Speaker SPEAKER_03: The opportunity was closed on by that sales call.
+Speaker SPEAKER_03: You went in, I saw it, I sold it.
+Speaker SPEAKER_03: If that's rare,
+Speaker SPEAKER_03:  does happen, and then it would go to, hey, sold it, here's the amount, and it would go into forecasting.
+Speaker SPEAKER_03: Rare, but it does happen.
+Speaker SPEAKER_03: It's more, you have three paths, normally it goes to opportunity, there's usually at least another conversation or two before it gets sold.
+Speaker SPEAKER_00:  The forecasting piece doesn't come at the idea stage, right?
+Speaker SPEAKER_00: Just so that we're clear, right?
+Speaker SPEAKER_00: Forecasting is when we are doing where we are a little bit more further along.
+Speaker SPEAKER_00: Forecasting is.
+Speaker SPEAKER_03:  only comes into play if it's sold.
+Speaker SPEAKER_03: Hey, we've gotten a signed contract.
+Speaker SPEAKER_03: We've got an agreement.
+Speaker SPEAKER_03: They've actually gave us a PO.
+Speaker SPEAKER_03: All right, it's sold.
+Speaker SPEAKER_03: That's when forecasting comes into play.
+Speaker SPEAKER_00: But then that arrow needs to shift to the sold piece, right?
+Speaker SPEAKER_00: OK.
+Speaker SPEAKER_03: The arrow, quite honestly, it could hit just about anywhere along the line.
+Speaker SPEAKER_03: Let's say you've got a proposal.
+Speaker SPEAKER_03: At some point, if they agree to it at any point, it'll go to forecast.
+Speaker SPEAKER_03: Forecast
+Speaker SPEAKER_03:  comes into play when an agreement is reached.
+Speaker SPEAKER_04: Yeah, I think by definition, if an agreement is reached.
+Speaker SPEAKER_03: Yeah, you probably have it there.
+Speaker SPEAKER_04: I mean, I'm actually thinking at this closed one, right?
+Speaker SPEAKER_04: Because once the agreement is reached, if you had an opportunity, by definition, it's now closed one, right?
+Speaker SPEAKER_04: Correct.
+Speaker SPEAKER_04: And then in this scenario where it's closed before an opportunity is even created, then it's just straight to forecast update without going into an opportunity.
+Speaker SPEAKER_04:  So let me just make that note.
+Speaker SPEAKER_03: And of those that are sold, before it goes into the opportunity, they're probably small enough that a forecast is probably not even necessary.
+Speaker SPEAKER_03: It's probably not going to move the needle enough that operations would even notice it.
+Speaker SPEAKER_03: What I'm saying is that if we walk in, first sale, first meeting,
+Speaker SPEAKER_03:  give them a price out of the price list, they say yes, they're probably buying small.
+Speaker SPEAKER_04: It's unlikely that the volume moves in the oil, in other words.
+Speaker SPEAKER_04: Correct.
+Speaker SPEAKER_03: That's what I'm saying.
+Speaker SPEAKER_03: If you're going to do actual forecasting, it's probably more apt to have it down by the closed when it is up by the opportunity.
+Speaker SPEAKER_04: OK.
+Speaker SPEAKER_04: Sounds good.
+Speaker SPEAKER_04: So we'll move that.
+Speaker SPEAKER_04: We have our stages here.
+Speaker SPEAKER_04:  When we call up to the PIB process, we weren't really sure exactly where this might happen.
+Speaker SPEAKER_04: I'm sure it can happen at various places, but if commercialization is needed, I assume this gets engaged earlier than later.
+Speaker SPEAKER_03: Yeah, so I'd probably say the PIB, does it need commercialization?
+Speaker SPEAKER_03: Yes, it goes up to PIB.
+Speaker SPEAKER_03: If the PIB process is agreed and says yes, it would probably, the error would come down to internal alignment.
+Speaker SPEAKER_03:  The 30% would go to that amount.
+Speaker SPEAKER_04: OK, good to know.
+Speaker SPEAKER_04: I guess what we can we can kind of go through these stages here and then I think things branch off into ERP here.
+Speaker SPEAKER_04:  Anything we're missing in this kind of stage progression here?
+Speaker SPEAKER_04: Or is it just going through the motions?
+Speaker SPEAKER_04: Anything major that we might need to add?
+Speaker SPEAKER_04: So at every stage, it's either we progress or we go to a no-sale.
+Speaker SPEAKER_03: Yeah, so it's correct.
+Speaker SPEAKER_03: Go to a no-sale.
+Speaker SPEAKER_03: Explain the manual product creation.
+Speaker SPEAKER_03: So that's for a new product.
+Speaker SPEAKER_03: We don't have it yet.
+Speaker SPEAKER_03:  That process, what is there?
+Speaker SPEAKER_04: My understanding is, you know, when you're in this opportunity status idea, and it's something that will require commercialization, there's no product intelligence that you can drag it to.
+Speaker SPEAKER_04: So there's like a placeholder kind of thing, I think.
+Speaker SPEAKER_03: And then by subcategory, it might be a liquid portion, cup, rectangle, liquid portion, cup, round, liquid portion, pouch, whatever, just a placeholder.
+Speaker SPEAKER_04: And then at some point when PIB is complete,
+Speaker SPEAKER_04:  Is that updated with like an actual product record or does it always just stay as a category?
+Speaker SPEAKER_03: It's a great question.
+Speaker SPEAKER_03: Oh, it is, yes.
+Speaker SPEAKER_03: So once the item number is created and that, so that number is then sent out to the salesperson who was involved in that PIV, they go into and update, tell us to put that item number in.
+Speaker SPEAKER_04:  So that's this.
+Speaker SPEAKER_04: So after PIV, the opportunity has to be updated with what the actual product is.
+Speaker SPEAKER_04: And I'm guessing this may be earlier on.
+Speaker SPEAKER_03: No, it's probably not.
+Speaker SPEAKER_03: You aren't going to create all of that unless you've won.
+Speaker SPEAKER_03: I'm not going to create an item number.
+Speaker SPEAKER_03: I'm not going to do any of that stuff until I know I've got a sale.
+Speaker SPEAKER_03: No reason to do it otherwise.
+Speaker SPEAKER_03: So I think you've got it in the right place.
+Speaker SPEAKER_04:  this PIB will just go to 30% instead of a, okay, cool.
+Speaker SPEAKER_00: And then, you know, so that's- Sorry to confirm something here on the PIB process.
+Speaker SPEAKER_00: The product, so when you go back to the arrow for the PIB, right, it's going to the AS400 for creation and so forth.
+Speaker SPEAKER_00: So once it's created, how does the salesperson know that, you know, it has been?
+Speaker SPEAKER_00: So I guess someone communicate back to them saying that this was a concept, now it's a commercialized product.
+Speaker SPEAKER_00:  And now you can go back in the opportunity and then update it, right?
+Speaker SPEAKER_00: Correct.
+Speaker SPEAKER_00: Does that manual communication via email?
+Speaker SPEAKER_00: I'm assuming that gets notified.
+Speaker SPEAKER_03: There's an email communication that says, here's, you know, we've created the bond, we've created the product.
+Speaker SPEAKER_03: Here are the item numbers.
+Speaker SPEAKER_03: Salesperson goes in, inputs those item numbers.
+Speaker SPEAKER_03: Also inputs, because what ends up happening is when you go in to tell us and you put in those placeholders,
+Speaker SPEAKER_03:  it puts in an average case price for that category.
+Speaker SPEAKER_03: Once you put in the exact item number, you can go in and put in the exact case price.
+Speaker SPEAKER_03: So you get a much more defined view of what the opportunity is valued at, at that point.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: All right.
+Speaker SPEAKER_00: So, so, so basically it, okay.
+Speaker SPEAKER_00: So, so then it's all manual, it's all, you know, being communicated by email to the salesperson,
+Speaker SPEAKER_00:  then they need to come back and manually update it.
+Speaker SPEAKER_00: This is not happening systematically, right?
+Speaker SPEAKER_00: From the commercialization, from the concept to the product.
+Speaker SPEAKER_03: Correct.
+Speaker SPEAKER_03: There's nothing that says, all right, it's been approved.
+Speaker SPEAKER_03: We've got an item number.
+Speaker SPEAKER_03: It doesn't automatically go back in and feed into this.
+Speaker SPEAKER_04: There has to be a manual communication.
+Speaker SPEAKER_04: So this actually then is the wrong order.
+Speaker SPEAKER_04: So after the BOM and the product entry is created,
+Speaker SPEAKER_04:  Only after that can you then create the product in Legacy Target Company CRM.
+Speaker SPEAKER_03: Cool.
+Speaker SPEAKER_03: Then you can define that product in the Legacy Target Company CRM opportunity.
+Speaker SPEAKER_03: Correct.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_03: Okay.
+Speaker SPEAKER_00: But I guess just to clarify, so let's say if it's not, so let's start with the concept, right?
+Speaker SPEAKER_00: So you don't have any product yet.
+Speaker SPEAKER_00: You're just starting with the concept.
+Speaker SPEAKER_00: When you're starting with a concept, the Legacy Target Company CRM will still let you put in some basic information saying that this is a whatever, right?
+Speaker SPEAKER_00: Like PC opportunity,
+Speaker SPEAKER_00:  in this kind of format, so you actually have a high-level product kind of like, you know, aspect that you're trying to do for the concept, not going down to the detail, right?
+Speaker SPEAKER_00: What is the level of detail, the lowest level of detail you're capturing as a salesperson for that?
+Speaker SPEAKER_03: What I would refer to as a subcategory, so inside of liquid portions, it could be a sauce pouch, it could be a
+Speaker SPEAKER_03:  Rectangle cup, could be a round cup, could be a jelly cup, could be jelly pouch.
+Speaker SPEAKER_03: It kind of gets to that, I'm going to say, from liquid portions, which would be the segment to product category, product group, product category.
+Speaker SPEAKER_03: So inside of our vernacular, it's probably
+Speaker SPEAKER_00:  So, category, subcategory kind of thing.
+Speaker SPEAKER_03: Subcategory of the product category.
+Speaker SPEAKER_03: So, product group, product category.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_03: I'm thinking in terms of how straddle.
+Speaker SPEAKER_00: And we may actually zoom in, right?
+Speaker SPEAKER_00: I think that's the other process that we may need to zoom in along with the new customer pieces that, you know, the PIB or product commercialization piece, just so that we can make sure that we are capturing everything.
+Speaker SPEAKER_00: So, where Francisco has this manual product creation,
+Speaker SPEAKER_00:  What you're thinking of there is just having the categorization at a high level, right?
+Speaker SPEAKER_00: Down to the subcategory at probably the lowest level captured at that stage, right?
+Speaker SPEAKER_00: Because you don't have the product information at that point.
+Speaker SPEAKER_04: Yeah, but the subcategory entry is actually in this stage here, right?
+Speaker SPEAKER_04: But then this order will change, you know, but after the product is created in the ERP,
+Speaker SPEAKER_04:  Then you have, you know, correct me if I'm wrong, but then you'll have... Okay, so that error needs to be changed then, Francisco, because that was, that's throwing me off, right?
+Speaker SPEAKER_00: So basically that after the creation and ERP is when we'll have that, right?
+Speaker SPEAKER_04: This, the product... Yeah, Mr. Amil, that's when you'll have like your product number and all that stuff that you can then tell us.
+Speaker SPEAKER_04:  So this, the stage, the step will now be, you know, after this create entry and product master, because then there's information, I'm sure there's a bomb ID and things like that that you have to put into Legacy Target Company CRM.
+Speaker SPEAKER_06: Sure.
+Speaker SPEAKER_06: Do we have a bill of material in Legacy Target Company CRM?
+Speaker SPEAKER_02: I don't think so.
+Speaker SPEAKER_04: Or at least maybe a product code at least,
+Speaker SPEAKER_04:  skew or whatever it is that you put in.
+Speaker SPEAKER_03: Inside of strata, it's segment, group, category, right?
+Speaker SPEAKER_03: I think that's how it moves down.
+Speaker SPEAKER_02: There's a bunch of different categories.
+Speaker SPEAKER_02: Yeah.
+Speaker SPEAKER_03: And then there's a bunch of different categories.
+Speaker SPEAKER_03: We tried to figure, we didn't want to go any lower than that because we wanted it somewhat broad, but product group was too broad.
+Speaker SPEAKER_03: So I think it was the, I think it's product categories right underneath that in the strata and vernacular.
+Speaker SPEAKER_03:  But anyway.
+Speaker SPEAKER_02: And then also when we create a customer master, it's not just in the AS500, it's also in Oracle.
+Speaker SPEAKER_02: They take a credit application and they create it.
+Speaker SPEAKER_02: The 400 needs it first because they're going to do order entry, but the invoice needs to go over to Oracle.
+Speaker SPEAKER_06: Got it, thanks.
+Speaker SPEAKER_04:  On that note, I know we have six minutes, but is this flow generally, generally accurate?
+Speaker SPEAKER_04: I'll add Oracle.
+Speaker SPEAKER_04: Is it just the customer, or is it also the product?
+Speaker SPEAKER_02: Yeah, just the customer.
+Speaker SPEAKER_02: And for the product, I would add QAD, because that's where the item and the bill of material and all of that is on it.
+Speaker SPEAKER_06:  Yeah, that looks about right.
+Speaker SPEAKER_04: And then these are just oversimplified because we're not really concerned with it.
+Speaker SPEAKER_04: But what I wanted to call out is that there's an order, manufacturing, shipping, and then is this like a manual email?
+Speaker SPEAKER_04: How does the seller basically know, hey, this has shipped, and I can call this a sale?
+Speaker SPEAKER_04: For the most part, yeah.
+Speaker SPEAKER_03: So it's shipped.
+Speaker SPEAKER_03: It isn't going to register as a sale.
+Speaker SPEAKER_03:  So it's landed.
+Speaker SPEAKER_03: I don't believe it.
+Speaker SPEAKER_03: Maybe when we send the invoice out, it might.
+Speaker SPEAKER_03: So it's that 7 to 10 days.
+Speaker SPEAKER_01: Typically a ship confirmed event in ERP is when I think the review recognition happens.
+Speaker SPEAKER_01: So I don't know what's the policy you guys have, but some public finance may.
+Speaker SPEAKER_03: I know, I know future state from direction I got last week is we're not going to have the
+Speaker SPEAKER_03:  closed at 99%, it's just going to be closed.
+Speaker SPEAKER_03: Whatever Parent Company CRM platform (that Target Company is migrating to) has now, that's what we're going to go to.
+Speaker SPEAKER_03: But again, within our system now, it's this way.
+Speaker SPEAKER_01: So I know you're going to go with this one.
+Speaker SPEAKER_01: Can I take one, 10 seconds?
+Speaker SPEAKER_01: In this flow, did we put this sales portal?
+Speaker SPEAKER_01: Is that even needed?
+Speaker SPEAKER_01: Because I kept on hearing from Arlette, from you, sales portal.
+Speaker SPEAKER_03: Sales portal is not necessary in this.
+Speaker SPEAKER_03:  Well, sales portal is where the CRM resides.
+Speaker SPEAKER_03: That's how you get at it.
+Speaker SPEAKER_03: But the sales portal as in totality is not necessary.
+Speaker SPEAKER_03: We can just talk about tell us as a CRM.
+Speaker SPEAKER_03: When you talk to our sales team.
+Speaker SPEAKER_00: That is out of scope then, Peter, for this exercise here, we're just focusing on the CRM, right?
+Speaker SPEAKER_00: Just that's fair to say.
+Speaker SPEAKER_04: So yeah, I guess to just confirm my understanding, when somebody says sales portal, it's
+Speaker SPEAKER_04:  the CRM portion and then kind of the product information portion.
+Speaker SPEAKER_04: And sales portal is those things put together, is that, do I understand that correctly?
+Speaker SPEAKER_03: Sales portal is all of that put together.
+Speaker SPEAKER_03: Okay, got it.
+Speaker SPEAKER_00: Sales portal, again, I'm sorry, sorry to clarify, sales portal to me is a repository, right, more so to have all these information, the product, you know, like specs and all the stuff like that can help the salespeople.
+Speaker SPEAKER_00:  able to sell the CRM as a portion of it.
+Speaker SPEAKER_00: We're just taking the CRM out, but then we're keeping the other pieces of repository intact for the sales team, right?
+Speaker SPEAKER_03: Correct.
+Speaker SPEAKER_03: The idea, the future state idea was that this is where like Parent Company CRM platform (that Target Company is migrating to) is going to be, everything's at one spot.
+Speaker SPEAKER_03: That's where inevitably we were going to take Legacy Target Company CRM, but
+Speaker SPEAKER_00:  We're just scoping it out right now.
+Speaker SPEAKER_00: I guess that would be more of a future state.
+Speaker SPEAKER_00: How do we bring the other aspect of pieces in?
+Speaker SPEAKER_00: Yep.
+Speaker SPEAKER_00: That makes sense.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: I know we have a hard stop.
+Speaker SPEAKER_00: Anything else, Francisco?
+Speaker SPEAKER_04: I have kind of a manual email order, ship notification, seller updates, the sale, and then we just have some reporting up here.
+Speaker SPEAKER_03:  Francisco, if you have any questions about it, or you want to just bounce it, just send me a note.
+Speaker SPEAKER_00: I think we may have to do that, right?
+Speaker SPEAKER_00: So this is an initial meeting, but there'll be a lot of follow-ups that we need to do.
+Speaker SPEAKER_00: I mean, I know Rajesh and I, we were connecting as a side note, we need to basically figure out once we assess the current state, the to-be state and the areas that are going to be high impact, we may come back to you saying and confirm that these are the things that are going to change.
+Speaker SPEAKER_01:  in the future state and are you aligned with that that change in the future state right so then we may come back to you as well yeah we have some topic one last 10 seconds on that topic what she said either between yourself and bill and kerry have you guys put down like a to be processed flow of how a seller
+Speaker SPEAKER_01:  would start from the Parent Company CRM platform (that Target Company is migrating to) once you start putting an opportunity there and how will the handshake happen in your ecosystem as anybody puts any kind of a flow because that'll really help us kind of visualize what kind of the areas of impact from a systems perspective and then help us complete our BRD and conceptual solution and so on and so forth.
+Speaker SPEAKER_03: The short answer to your question is no.
+Speaker SPEAKER_00:  We may need to start somewhere.
+Speaker SPEAKER_00: I think that's the way we are hearing.
+Speaker SPEAKER_00: We need to start.
+Speaker SPEAKER_03: We need to start it and then come back.
+Speaker SPEAKER_03: Part of what came out of last week when we talked about this was also, and this came from one of my cohorts, was it could you, it was kind of more directionally.
+Speaker SPEAKER_03: We've got a lot of things going on and tell us what are the most important things we should still be continuing to do from a sales standpoint to put in.
+Speaker SPEAKER_03: So from an opportunity standpoint, are there things we shouldn't be putting in?
+Speaker SPEAKER_03:  But I think Lewis was going to follow back up with more directionally where he wanted the Target Company sales team focused on CRM.
+Speaker SPEAKER_03: But again, his direction to me is that currently there are no active objectives.
+Speaker SPEAKER_03: There will be no active objectives no matter what is coming down.
+Speaker SPEAKER_03: We're not going to add more complexity.
+Speaker SPEAKER_03: We're just going to try to keep it flowing.
+Speaker SPEAKER_03: But again, back to your answer to your question, no, there hasn't been that.
+Speaker SPEAKER_00:  Okay, so we'll come back to you on that too, Peter, just to confirm.
+Speaker SPEAKER_00: And then of course, engage Bill and Carrie and team as well, just to make sure that everybody's aligned on that.
+Speaker SPEAKER_00: Okay.
+Speaker SPEAKER_00: All right.
+Speaker SPEAKER_00: I know we're over our time.
+Speaker SPEAKER_00: So we will share, Francisco, you will share this, right, with the team here.
+Speaker SPEAKER_01:  One last thing, so Francisco, if we can make a list of for completing our BRD, what all things which you need confirmation from Peter, especially in the context of, you know, the future state, make a list, send it out to Peter, same with Kerry, you know, so that we are all on the same page and we just complete our BRD by end of this week.
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_06: Yeah.
+Speaker SPEAKER_06: Okay.
+Speaker SPEAKER_06: Cool.
+Speaker SPEAKER_06: Alrighty.
+Speaker SPEAKER_06: Thank you everyone.
+Speaker SPEAKER_06: Appreciate it.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_01: Bye.

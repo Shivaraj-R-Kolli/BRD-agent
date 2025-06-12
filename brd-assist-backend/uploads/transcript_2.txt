@@ -1,0 +1,23 @@
+ Transcript 2: Anaplan Solution Architect, Model Builders, and Demand Planner
+
+Anaplan Solution Architect:  
+"Thanks, everyone. From a technical perspective, our main challenge is integrating this demand data into the existing supply planning model without disrupting ongoing calculations. We need a flexible, scalable solution that can handle daily updates and scenario analysis."
+
+Model Builder 1:  
+"I suggest creating a dedicated demand input module within Anaplan. This module will serve as the source of demand data, which can be linked to the main supply model via line items and relationships. We should design it to accommodate multiple data sources, including forecast adjustments and actuals."
+
+Model Builder 2:  
+"To automate data loads, we can leverage Anaplan Connect or APIs to pull data directly from our ERP and forecasting systems. We should define ETL (Extract, Transform, Load) processes that validate data at each step—checking for missing values, outliers, or inconsistent data points."
+
+Demand Planner:  
+"That’s crucial. I’d like to see validation rules embedded in the data load process, such as thresholds for demand spikes or drops. Also, we should create a version control mechanism within Anaplan to compare forecast versus actual demand, enabling us to refine our models continuously."
+
+Anaplan Solution Architect:  
+"Good suggestions. I will work on designing the architecture for the data flow, ensuring secure and reliable transfers. We’ll also need to define key demand metrics—like cumulative demand, demand growth rate, and demand variance—that will be used in dashboards and scenario planning."
+
+Model Builders:  
+"Once the demand data is flowing smoothly, we can develop dashboards that visualize demand versus supply, highlighting gaps and excesses. We should also include scenario analysis capabilities to simulate supply adjustments based on demand changes."
+
+Demand Planner:  
+"And to support decision-making, these dashboards should offer drill-downs, filtering options, and trend analyses, so planners can quickly identify root causes of variances."
+

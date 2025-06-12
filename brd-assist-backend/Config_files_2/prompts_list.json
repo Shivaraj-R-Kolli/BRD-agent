@@ -1,0 +1,4 @@
+{
+   "Summary":" Give business requirements with respective priority and Acceptance_criteria. Each requirement should have its own priority and acceptance_criteria . Give output in below format, {'business requirement1':{'br1':'business requirement','priority':'H','Acceptance_criteria':'Acceptance_criteria'},'business requirement2':{'br1':'business requirement','priority':'H','Acceptance_criteria':'Acceptance_criteria'}, also print for which Business Requirement "
+
+}

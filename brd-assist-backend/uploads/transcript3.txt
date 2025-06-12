@@ -1,0 +1,704 @@
+Speaker SPEAKER_10:  Oh, there she is.
+Speaker SPEAKER_10: Perfect timing.
+Speaker SPEAKER_10: I know, Mark, you and I talked a little bit yesterday, the other day about just really wanting to get an understanding of the customer hierarchy as well as the product hierarchy and just how you guys organize your data.
+Speaker SPEAKER_10: So I think that's really my number one objective today is just to kind of get educated as to how Target Company looks at both your customer hierarchy as well as product
+Speaker SPEAKER_10:  data and between, I thought, yourself and Arlette, Evan, seems like might be the right place for us to start just so we can get grounded as to how you guys look at the business and how it's used as well, right, like where it's used.
+Speaker SPEAKER_08: Yeah, absolutely.
+Speaker SPEAKER_08: So do you mind if I start?
+Speaker SPEAKER_10: Please.
+Speaker SPEAKER_08: Let me share this.
+Speaker SPEAKER_08: I'd like to leverage, can you guys see this?
+Speaker SPEAKER_10:  We can.
+Speaker SPEAKER_10: We can see your screen.
+Speaker SPEAKER_08: I'd like to leverage stuff where we're already working on.
+Speaker SPEAKER_08: Kerry and Constantine, and Evan and I, Arlette, as well as the IT team on the Parent Company side, have started working through this.
+Speaker SPEAKER_08: This is for the sales reporting database that you guys are going to create.
+Speaker SPEAKER_08: I thought I'd start here and not duplicate.
+Speaker SPEAKER_08: If we want to look at the sales hierarchy first,
+Speaker SPEAKER_08:  We have this information and I'll go back and forth from here to our dataset that we have in Power BI.
+Speaker SPEAKER_08: But these are, I think, the five fields that help with the sales hierarchy.
+Speaker SPEAKER_08: I think Kerry and Constantine indicated that all of this stuff would flow once we knew the city-state zip.
+Speaker SPEAKER_08: What we will have in our dataset, and I try to color-code this a little bit, these are individual,
+Speaker SPEAKER_08:  line items of items, customers, SHIP2s, all of that.
+Speaker SPEAKER_08: We have SHIP2 description, city, state, zip, that will be part of a file that we can give you pretty easily.
+Speaker SPEAKER_08: Obviously, we're going to have naming convention differences, which I don't know how we get past that.
+Speaker SPEAKER_08:  I think Evan too, we have the ship to number as well.
+Speaker SPEAKER_08: We should be able to give you that so there's a unique number to it.
+Speaker SPEAKER_08: I think if we provide you as part of this entire dataset, if we provided you this information, you would be able to back into this entire sales hierarchy.
+Speaker SPEAKER_08: Does that make sense to you guys?
+Speaker SPEAKER_10: I think so.
+Speaker SPEAKER_10: You got selling region, selling sub-region,
+Speaker SPEAKER_10:  Sales Manager, Master Rev.
+Speaker SPEAKER_08: Those were the items that we were going to put into the sales reporting database that you guys already have, or that we're going to create, I guess, with our data and Parent Company's data.
+Speaker SPEAKER_10: So, yep.
+Speaker SPEAKER_10: I was going to ask my other, Mark Godfrey.
+Speaker SPEAKER_10: That's going to be tough because we have two Marks on call.
+Speaker SPEAKER_10: But Mark, does that look right to you too?
+Speaker SPEAKER_07: So column K and L, that's Parent Company data.
+Speaker SPEAKER_08:  This is DIMA data.
+Speaker SPEAKER_07: It is.
+Speaker SPEAKER_07: So you're creating those?
+Speaker SPEAKER_07: Is that your SHIP2 number?
+Speaker SPEAKER_07: That's your actual format?
+Speaker SPEAKER_07: Yes.
+Speaker SPEAKER_07: Okay.
+Speaker SPEAKER_04: That's a five digits customer number.
+Speaker SPEAKER_04: Is that ours?
+Speaker SPEAKER_04: Because ours is six.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_07: I mean, that's the Parent Company format.
+Speaker SPEAKER_07: That's why I'm surprised to see it in the exact same format, unless that's just a coincidence.
+Speaker SPEAKER_08:  Yeah.
+Speaker SPEAKER_08: Sorry, that is Parent Companys.
+Speaker SPEAKER_08: My dataset didn't have the ship to number in it, so we can get that though.
+Speaker SPEAKER_08: If you go back here, remember I said that I only have the description in here with the city state zip, so my bad, but we can get that number.
+Speaker SPEAKER_07: We can add.
+Speaker SPEAKER_07: In your system, does the ship to correspond to a ship from location?
+Speaker SPEAKER_07:  So in other words, if you ship a Cisco OPCO from two different locations, is that two different SHIP2s?
+Speaker SPEAKER_08: No.
+Speaker SPEAKER_08: We have a production and shipping warehouse that goes along with it.
+Speaker SPEAKER_08: So here's the production and shipping warehouse.
+Speaker SPEAKER_07: So it does have the SHIP from.
+Speaker SPEAKER_07: So again, if URM stores in this example, if you shipped it from two of your DIMA locations, would it have two different SHIP2 records?
+Speaker SPEAKER_08: No.
+Speaker SPEAKER_08:  It would not.
+Speaker SPEAKER_07: So there'd be two lines on here then.
+Speaker SPEAKER_07: That's correct.
+Speaker SPEAKER_07: With the same and pointing to the same entity.
+Speaker SPEAKER_02: Yep.
+Speaker SPEAKER_07: Okay.
+Speaker SPEAKER_02: So anything else on that one?
+Speaker SPEAKER_07: No, I think that's good.
+Speaker SPEAKER_08: Okay.
+Speaker SPEAKER_08:  Then if we look at the customer hierarchy, I think we actually have everything that you guys have.
+Speaker SPEAKER_08: We just maybe call it something different, but we just went through the ship to, but in addition to the ship to, we have sold to.
+Speaker SPEAKER_08: Then we manually keep up with, you guys call it super customer.
+Speaker SPEAKER_08: We have a customer parent.
+Speaker SPEAKER_08: We have an offline table that Evan updates where this all rolls to.
+Speaker SPEAKER_02:  So we can obviously provide you that table that's actually in this file.
+Speaker SPEAKER_02: So it's customer number, name, and parent.
+Speaker SPEAKER_07: That's only one level of parent.
+Speaker SPEAKER_08: Yeah, it's shipped to, sold to parent.
+Speaker SPEAKER_07: And that's just for reporting, or is that functionally used in the ERP?
+Speaker SPEAKER_08:  The parent is not used in the ERP.
+Speaker SPEAKER_08: Again, that's an offline.
+Speaker SPEAKER_08: Here it is.
+Speaker SPEAKER_08: This is the spreadsheet that Evan keeps up with.
+Speaker SPEAKER_09: That's updated about once a month.
+Speaker SPEAKER_05: We do have a functionality for a parent in the ERP, but they've not chosen to use that.
+Speaker SPEAKER_07: Again, not trying to get too deep into your ERP, but for things like credit then or accounts receivable, where does that roll up to?
+Speaker SPEAKER_02:  Or is it by the individual SHIP2 here?
+Speaker SPEAKER_02: Not sure I understood the question.
+Speaker SPEAKER_07: So where you would have these, like again, URM, if there's three or four different SHIP2s, they roll up to a level within your, inside your ERP for like AR credit, those types of things, other ERP functions.
+Speaker SPEAKER_08: Sold to.
+Speaker SPEAKER_08:  So from an accounting perspective, it would roll to a Sol2.
+Speaker SPEAKER_07: That's a Sol2.
+Speaker SPEAKER_07: OK.
+Speaker SPEAKER_08: Yep.
+Speaker SPEAKER_00: So just to add to Mark's question, so is it the Sol2 level is you have those credit limits identified?
+Speaker SPEAKER_08: Pretty sure that's correct.
+Speaker SPEAKER_08: We can check with Don Soneza on that, but I'm pretty sure that's what it is, yes.
+Speaker SPEAKER_07: All right.
+Speaker SPEAKER_07: So in your world, the Sol2 is really a Bill2 then?
+Speaker SPEAKER_07: Yes.
+Speaker SPEAKER_05:  Aren't those the same thing, Arlette?
+Speaker SPEAKER_05: Yes.
+Speaker SPEAKER_05: We can put something on credit hold at a SHIP-2 level on the i-Series side.
+Speaker SPEAKER_07: Then again, back to the reporting, from a reporting point of view, do you typically report at the SALES reporting?
+Speaker SPEAKER_05: SALES reporting, it would be SALES-2, SHIP-2.
+Speaker SPEAKER_08:  Yeah, I would say most of the time we roll it up to the parent.
+Speaker SPEAKER_07: All the way to the offline parent.
+Speaker SPEAKER_08: Yeah, so we talk about Cisco in general, not which opcode was sold to usually.
+Speaker SPEAKER_07: OK, sorry, one last.
+Speaker SPEAKER_07: The Cisco sold to, would each opcode be a sold to then?
+Speaker SPEAKER_07: And then the parent is the overall Cisco?
+Speaker SPEAKER_05: Yes.
+Speaker SPEAKER_05: Except in the case of the RDC and the- Yeah.
+Speaker SPEAKER_05:  Southeast RDC and the Northeast RDC.
+Speaker SPEAKER_05: Then we have a separate set of books, which Cisco will EDI us back.
+Speaker SPEAKER_05: We actually sell to the Northeast RDC and the Southeast RDC, and that would be in what we call actual sales that we invoice off our system.
+Speaker SPEAKER_05: But then Cisco sends us back like the Northeast RDC.
+Speaker SPEAKER_05: This was Cisco Albany, and we can break that out for our salespeople, but that's a separate set of
+Speaker SPEAKER_05:  of books so we don't double dip.
+Speaker SPEAKER_05: It's redistributed sales.
+Speaker SPEAKER_07: Right, you get the data back from the RDC and reallocate it.
+Speaker SPEAKER_05: Right, and that same thing happens with DOT and Alpine.
+Speaker SPEAKER_07: Yeah, do that too.
+Speaker SPEAKER_07: Okay, great.
+Speaker SPEAKER_07: Thank you.
+Speaker SPEAKER_10: How do you treat, maybe going back to the customer parent list marker, Evan, how do you manage, say like a PFG, which obviously has Vistar, like do you view them
+Speaker SPEAKER_08:  pfg corporate the entity or do you them each as just kind of curious what your business rules are for establishing yeah that's one of those murky ones um we talked about that the other day i think we need to add another layer for those guys because sometimes it shows up i'd have to look and see exactly how that showed up but
+Speaker SPEAKER_08:  All the PFG houses, but then merchants rolls up there.
+Speaker SPEAKER_08: I think Reinhardt rolls in now, but you can see Reinhardt is sold to separately in our dataset.
+Speaker SPEAKER_09: Specifically for Vistar though, we report that separately, as of now.
+Speaker SPEAKER_10: Vistar is considered a separate entity.
+Speaker SPEAKER_10: Actually, Mark Guthrie and I were having this exact conversation yesterday, so I was curious how you guys viewed
+Speaker SPEAKER_10:  PFG.
+Speaker SPEAKER_10: This is similar to what we're doing with our master customer level or parent customer.
+Speaker SPEAKER_02: OK, this is helpful.
+Speaker SPEAKER_02: OK, so any other questions on customer hierarchy?
+Speaker SPEAKER_10: Is there any tagging of like segment or anything like that?
+Speaker SPEAKER_10: And is it done at the parent level or the sole two?
+Speaker SPEAKER_02: Or should two?
+Speaker SPEAKER_08: What segment the customer falls in?
+Speaker SPEAKER_08: Yeah.
+Speaker SPEAKER_08:  Question.
+Speaker SPEAKER_08: There is a. There is a field that is.
+Speaker SPEAKER_08: What's the name of it?
+Speaker SPEAKER_08: Evan where they do we do broad line national?
+Speaker SPEAKER_09: Operator that would be customer type, but that is not in this data set.
+Speaker SPEAKER_09: I didn't add it in.
+Speaker SPEAKER_08: Yeah, so we could do that.
+Speaker SPEAKER_08: So we do loosely categorizing broad line and operator.
+Speaker SPEAKER_08:  I don't remember what the other couple are, but there's like five or six.
+Speaker SPEAKER_07: Go ahead.
+Speaker SPEAKER_00: Sorry.
+Speaker SPEAKER_00: Just don't fall on that.
+Speaker SPEAKER_00: So that's part of your customer master.
+Speaker SPEAKER_00: That segment is an attribute.
+Speaker SPEAKER_08: Yes.
+Speaker SPEAKER_08: Yep.
+Speaker SPEAKER_08: And we could add that to this.
+Speaker SPEAKER_07: That would be helpful.
+Speaker SPEAKER_07: Is that something we'd want to keep in the consolidated reporting or would it just morph over to the Parent Company structure?
+Speaker SPEAKER_10:  See what they are, but if it's operator, did you say Mark?
+Speaker SPEAKER_10: Yeah, I think that's what they are.
+Speaker SPEAKER_09: Evan, do you have a list of what they are?
+Speaker SPEAKER_09: I don't in front of me.
+Speaker SPEAKER_09: I can try to pull one up.
+Speaker SPEAKER_09: I do know the majority are obviously Broadline.
+Speaker SPEAKER_09: C-Store is another one that we call out.
+Speaker SPEAKER_11: Those are sales channels.
+Speaker SPEAKER_02: Yeah.
+Speaker SPEAKER_02: Those are the two big ones.
+Speaker SPEAKER_02: I can try to pull up a list.
+Speaker SPEAKER_07:  OK, I guess the question would be is if it's necessary to keep reporting those that way or if it needs to kind of fold into how Parent Company does it, which again, we have sales channels and those can be called out pretty easily.
+Speaker SPEAKER_10: That's going to be a call for Lewis and Adam to make, so we just probably need to see what they are and if we need to maintain them or merge them, I think.
+Speaker SPEAKER_07:  Yeah, but that can be easily done within the structures we have, Parent Company has.
+Speaker SPEAKER_08: Yeah, I'll be honest with you, it's not even in this query.
+Speaker SPEAKER_08: We don't use it all that often.
+Speaker SPEAKER_08: We really don't.
+Speaker SPEAKER_08: To differentiate.
+Speaker SPEAKER_08: So if we had to go in and change them on our side, I don't think it would be a big deal.
+Speaker SPEAKER_08:  The next one is the product category hierarchy.
+Speaker SPEAKER_08: You guys do something a little different.
+Speaker SPEAKER_08: You have item and product differently.
+Speaker SPEAKER_08: We don't have that differentiation.
+Speaker SPEAKER_08: Those two terms are interchangeable, but they're the same.
+Speaker SPEAKER_08: We do have these three categories.
+Speaker SPEAKER_08: I think they're named differently, but we do have three categories.
+Speaker SPEAKER_08: If you look at the gray ones here, we have item number and item description.
+Speaker SPEAKER_08:  Then they roll to product type, then the product group, and then the product category.
+Speaker SPEAKER_08: Product category is three of them, dry blend, dry condiment, and liquid.
+Speaker SPEAKER_08: Then below that is a subgrouping we call product group, and then it further breaks out into product type.
+Speaker SPEAKER_08: We've got a product group of frozen desserts, and soft serve is one of those product types underneath that.
+Speaker SPEAKER_08: Each item,
+Speaker SPEAKER_08:  would go into one of those hierarchies.
+Speaker SPEAKER_07: That's pretty straightforward.
+Speaker SPEAKER_07: Back to the other, though, where product and item, just to see.
+Speaker SPEAKER_07: Because really, the difference is just that.
+Speaker SPEAKER_08: You put this 0.25 in front.
+Speaker SPEAKER_07:  Yeah, it's a ship location.
+Speaker SPEAKER_07: So what we call a, what Parent Company calls a finished good has to exist at a location.
+Speaker SPEAKER_07: That's the actual inventory and, and sold item and it includes a location, but the skew, which is what you're calling item there.
+Speaker SPEAKER_07: It's, um, yeah.
+Speaker SPEAKER_07: So that's, that's like a company level definition for Parent Company.
+Speaker SPEAKER_07:  The only difference for product is you add a location to it, either a stocking location or a manufacturing location.
+Speaker SPEAKER_08: In our data, we have produced and shipped warehouse, so you could put a production warehouse number in front of that.
+Speaker SPEAKER_08: All of ours are two digits.
+Speaker SPEAKER_07: Got it.
+Speaker SPEAKER_07: Thanks.
+Speaker SPEAKER_08: Otherwise, I think the product hierarchy is pretty clean and matches yours.
+Speaker SPEAKER_08: It's just this product that would be different.
+Speaker SPEAKER_05:  I thought the difference was that three digit trailer code like HVR for Hidden Valley Ranch.
+Speaker SPEAKER_05: I thought that was the label.
+Speaker SPEAKER_08: They do include something in there for that, yes.
+Speaker SPEAKER_07: So there was a concept with Parent Company back when they were primarily a private label company where that middle five digits was what was called a base product.
+Speaker SPEAKER_07: And then if they made that same product with 20 different labels,
+Speaker SPEAKER_07:  The base product would carry all the costs and actually still does in the legacy system, carries all the costing and everything.
+Speaker SPEAKER_07: And then you'd add a label to make it become a SKU or an item in this definition.
+Speaker SPEAKER_07: So that is actually going away as they shift over to another ERP.
+Speaker SPEAKER_07: So I wouldn't worry about that part.
+Speaker SPEAKER_07: I would look at it in terms of the full product plus that HVR in this case.
+Speaker SPEAKER_07:  as being the item.
+Speaker SPEAKER_05: The 025, that's the location?
+Speaker SPEAKER_07: That's the location.
+Speaker SPEAKER_05: Okay, gotcha.
+Speaker SPEAKER_08: We do have label type and label owner and label description and override label.
+Speaker SPEAKER_08: We have a lot of different labels.
+Speaker SPEAKER_08: Sometimes this is how you know what the actual customer is.
+Speaker SPEAKER_08: We probably need to figure out how to talk about that at some point.
+Speaker SPEAKER_07:  Yeah, there is still a label file and there are attributes from the label that are used, including paying label allowances.
+Speaker SPEAKER_07: And so it is an entity.
+Speaker SPEAKER_07: I just going forward, unless something's changed in the IT future ERP world, the label, the base code, that middle five digits isn't an entity anymore unto itself.
+Speaker SPEAKER_07: But the label, yeah, still has attributes.
+Speaker SPEAKER_07:  So I don't know if that just confused everyone or what, but the one Oh, in that top example, the one Oh, what is that?
+Speaker SPEAKER_07: One Oh nine, nine, nine used to be that had meaning by itself.
+Speaker SPEAKER_07: And in the future world, it only has meaning when it has the HVR attached to it.
+Speaker SPEAKER_07: So even though you're making the same product for HVR and V and Parent Company label in the future world, it's two different things.
+Speaker SPEAKER_07:  Whereas in today's world, it's one thing with two different attributes.
+Speaker SPEAKER_07: So probably too deep for this call, so sorry.
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_00: So one question on that label.
+Speaker SPEAKER_00: So you mentioned that your product hierarchy is the item, product type, product group, and product category.
+Speaker SPEAKER_00: And then where does this label fit in as part of the hierarchy, or is it completely separate?
+Speaker SPEAKER_08:  It is separate.
+Speaker SPEAKER_08: I mean, it is attached to the item, but I don't think it's a linear progression like the other three are.
+Speaker SPEAKER_09: I would call it an additional attribute on top of the item.
+Speaker SPEAKER_09: The label description is
+Speaker SPEAKER_09:  essentially it can tie to any individual item.
+Speaker SPEAKER_09: The override label is where you get a one-to-many or rather a many-to-one possibility.
+Speaker SPEAKER_09: That's some minutia there though.
+Speaker SPEAKER_09: I don't know if we need to go that deep on it, but the label will be directly attributable to an individual item.
+Speaker SPEAKER_00:  Okay, so basically column E to H will be attribute to this item, you know, number or item number.
+Speaker SPEAKER_09: Yeah, E to G, H is where it gets a little convoluted.
+Speaker SPEAKER_00: Okay, so at least E to G is at an item level, is what you're saying, which is the lowest level in the product hierarchy.
+Speaker SPEAKER_00:  Fair enough.
+Speaker SPEAKER_00: Override label description, if it doesn't have any material impact from any downstream systems or reporting, then it's fine.
+Speaker SPEAKER_00: But I just wanted to get to know how it is related to the product hierarchy.
+Speaker SPEAKER_09: To put it simply, you can have two or three override labels per one item.
+Speaker SPEAKER_05: Basically, you have a DynMustStock item.
+Speaker SPEAKER_05:  And it might, in order entry, they might designate that as a Wendy's label versus the Target Company label.
+Speaker SPEAKER_07: Sorry, you inventory it as a Brightstock or as a generic label?
+Speaker SPEAKER_05: Yes.
+Speaker SPEAKER_07: And then do you slap a different physical label on the outside?
+Speaker SPEAKER_05: Yes.
+Speaker SPEAKER_07: When it ships.
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05: Like, um, when we ship for Chick-fil-A,
+Speaker SPEAKER_05:  They want everything.
+Speaker SPEAKER_05: I mean, their item is a label of Chick-fil-A.
+Speaker SPEAKER_05: Every item has a label.
+Speaker SPEAKER_05: But the stock items, say we send along maybe our salt and pepper to Chick-fil-A, they want it to have their label on it.
+Speaker SPEAKER_05: And it's also for our national sales to report on it as well.
+Speaker SPEAKER_07: But physically, the label is just on the outside of the box.
+Speaker SPEAKER_07: The inside doesn't change.
+Speaker SPEAKER_07: Yeah, they just slap something on there.
+Speaker SPEAKER_07: OK.
+Speaker SPEAKER_08: It does affect price.
+Speaker SPEAKER_08:  So that same DIMA item in our last example of salt could go to Chick-fil-A and Wendy's, exactly the same, and it could be a DIMA label, just generic.
+Speaker SPEAKER_08: So those three things could all have different prices in the system based off of that override label.
+Speaker SPEAKER_00: We go to a different sales channel for reporting.
+Speaker SPEAKER_00: So you create some separate item IDs for them then?
+Speaker SPEAKER_00:  If you have separate pricing.
+Speaker SPEAKER_05: It's the same item, but it's just priced by the label.
+Speaker SPEAKER_00: Oh, so then you get OK to create in that relationship with that particular label.
+Speaker SPEAKER_00: What's the price, right?
+Speaker SPEAKER_00: Yes.
+Speaker SPEAKER_07: But from order managed from a data point of view that does not impact the item number.
+Speaker SPEAKER_07: Not still one item number.
+Speaker SPEAKER_07:  But for reporting, you would pull in label and potentially separate it on that.
+Speaker SPEAKER_08: Yeah.
+Speaker SPEAKER_08: I mean, like a really good example for me is we just won the Hardee's business.
+Speaker SPEAKER_08: We're selling Welch's jelly pouches to them.
+Speaker SPEAKER_08: And so in the override label, we have put Hardee's in there.
+Speaker SPEAKER_08: So we know that it went to Hardee's, but that it's Welch's jelly that we sell to everybody else as Welch's jelly.
+Speaker SPEAKER_07:  Yeah, and that's very similar to what I was trying to describe before.
+Speaker SPEAKER_07: Today's world though, Parent Company inventories everything with a label already on it.
+Speaker SPEAKER_07: We don't do any more Brightstock or used to call it NOL non-label.
+Speaker SPEAKER_02: So, okay.
+Speaker SPEAKER_08:  I think the last hierarchy in here, and I don't know if this was one we want to talk about today, because this is one that Evan and I know really nothing about.
+Speaker SPEAKER_08: This is your product platforms and how that all rolls up.
+Speaker SPEAKER_08: That was something that I think in the sales reporting cube that Constantine had done bug was going to look at.
+Speaker SPEAKER_08: But one thing that we have added and what seems to be in here quite a bit is, in addition to the item, maybe is what the package sizing is and all of that.
+Speaker SPEAKER_08:  we do and jug with handle for the product platform.
+Speaker SPEAKER_08: We've added in here, so we know whether it's a pouch or a cup or those are really our major ones.
+Speaker SPEAKER_08: Evans also added the case count, pack count, unit of measure, and the packaging, so that's really what box it goes in, I think.
+Speaker SPEAKER_08: Is that right, Evan?
+Speaker SPEAKER_09: Yes, and it'll also signify round cup versus rectangular cup.
+Speaker SPEAKER_08:  So we have some additional information if that's useful to creating this last hierarchy, which I think is completely on you guys to do from my understanding.
+Speaker SPEAKER_02: Makes sense.
+Speaker SPEAKER_08: And this data set's ready to go to you guys if you want to take a look at it and see.
+Speaker SPEAKER_08: We probably need to add that.
+Speaker SPEAKER_08:  that one additional field we talked about, but otherwise, this is ready to go.
+Speaker SPEAKER_08: This is for your date July today, so it has all the data in it.
+Speaker SPEAKER_02: We could send this over.
+Speaker SPEAKER_10: That'd be great, Mark.
+Speaker SPEAKER_10: From a process standpoint, if I heard you correctly, Evans, you're on point for updating the parent customer list.
+Speaker SPEAKER_10:  Who else helps manage the changes that are made?
+Speaker SPEAKER_02: Do you know, Arlette, who does each master?
+Speaker SPEAKER_05: Well, the customer ship two is by AR.
+Speaker SPEAKER_05: I think, well, no, customer experience can add a ship to it.
+Speaker SPEAKER_05: It's AR that adds the soul to.
+Speaker SPEAKER_05: And then the parent, that would be Evan.
+Speaker SPEAKER_05:  and adding items that is Garrett Akuta and commercialization and marketing.
+Speaker SPEAKER_05: There's a new item request system that we have, custom system on the iSeries AS400.
+Speaker SPEAKER_05: And so when they decide that they're going to add a new item, they put in a request and then there's screens that sales fills out, screens that marketing fills out, purchasing, supply chain, et cetera.
+Speaker SPEAKER_05:  Then when everybody's filled out everything, then it's converted to an item.
+Speaker SPEAKER_05: Then we have RoboHead, which is a commercialization tool for the images for packaging, etc.
+Speaker SPEAKER_02: Thank you.
+Speaker SPEAKER_08: In other words, everybody in the company has to touch it once for it to become an item?
+Speaker SPEAKER_02: Yeah.
+Speaker SPEAKER_02: Sounds familiar though.
+Speaker SPEAKER_07:  Is there GDSN data also?
+Speaker SPEAKER_05: Yes, we use OneWallSync as well.
+Speaker SPEAKER_07: Okay, do you just post to that manually or do you feed it?
+Speaker SPEAKER_05: We feed it.
+Speaker SPEAKER_05: OneWallSync uses that FUSE spreadsheet, so we download our data into the FUSE spreadsheet and then we upload it into OneWallSync.
+Speaker SPEAKER_07: Okay, thank you.
+Speaker SPEAKER_05: What department handles that in Evitour Foods?
+Speaker SPEAKER_07:  The GDSN specifically?
+Speaker SPEAKER_05: Yeah.
+Speaker SPEAKER_05: Master Data.
+Speaker SPEAKER_07: Yeah, it's Master Data and some IT, but mostly Master Data.
+Speaker SPEAKER_05: Yeah, because I have one person in my group, well there's three of us in IT, and one person specializes in one more sync and GDSN updates, so it would be nice for her to reach out to her equivalent at Parent Company Foods.
+Speaker SPEAKER_10: Is that Tom?
+Speaker SPEAKER_11: It'd be Tom or Lexi.
+Speaker SPEAKER_10: Lexi.
+Speaker SPEAKER_11: I'd say Lexi.
+Speaker SPEAKER_10:  Might say it'd be best.
+Speaker SPEAKER_06: And what's her last name?
+Speaker SPEAKER_06: Van Houten.
+Speaker SPEAKER_06: I don't know if I'm saying that right.
+Speaker SPEAKER_06: V-A-N, yeah, V-A-N-H-O-U-T-E-N.
+Speaker SPEAKER_05: If it's OK, I'll try to email her and let Sharon meet up with her.
+Speaker SPEAKER_10: Yeah, that'd be very helpful for both of us.
+Speaker UNKNOWN: Yeah.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_10: What else are we missing?
+Speaker SPEAKER_10: Yeah, Marco.
+Speaker SPEAKER_07:  I was just going to say, are they involved in this process at all?
+Speaker SPEAKER_07: Might be a Corinne question.
+Speaker SPEAKER_01: But Master Data Group seems... Not yet, Mark, but I think that's coming.
+Speaker SPEAKER_01: We wanted to get through this initial call to kind of understand what level of detail we need to get to for this first effort, and then determine who all needs to be part of it to ensure that we're
+Speaker SPEAKER_01:  mapping everything correctly and there aren't any downstream implications.
+Speaker SPEAKER_01: So I think from here we'll look at kind of formally chartering this I would say and making sure we have the right folks involved in the process.
+Speaker SPEAKER_07: Yeah I'm just thinking you might want to give them a heads up before someone reaches out to them on this if they're not aware.
+Speaker SPEAKER_01:  Yeah, Arlette, maybe I can send an intro note and copy you, and then you can get that moving.
+Speaker SPEAKER_01: So this way, yep, to Mark's point, she has that context.
+Speaker SPEAKER_01: So I can absolutely do that.
+Speaker SPEAKER_01: One question for this group, as we're looking at the product hierarchy and the item master, we aren't, at this point, trying to get bomb data or anything like that into this effort.
+Speaker SPEAKER_01:  Correct?
+Speaker SPEAKER_01: We're strictly looking at it to map our hierarchy to the fields that Mark had on the first page.
+Speaker SPEAKER_11: Just want to make sure I'm clear on what level of detail we're trying to get to, and is that sufficient for this phase?
+Speaker SPEAKER_11: Yep.
+Speaker SPEAKER_07: I mean, I would ask the same question.
+Speaker SPEAKER_07: Who would know that?
+Speaker SPEAKER_07: I mean, is there?
+Speaker SPEAKER_07:  I don't think it's necessary, certainly not necessary for reporting and for some of the other things, anything to do with forge or trade promotion or sales force.
+Speaker SPEAKER_01: Yeah, but I don't think it would be either.
+Speaker SPEAKER_01: But is there anything, I guess, Mark, to that regard then that we would have to be mindful of as we're setting this up?
+Speaker SPEAKER_01: Eventually a bomb's going to have to get attached to it.
+Speaker SPEAKER_01: Is there anything we need to be aware of?
+Speaker SPEAKER_07:  I would say not at this point.
+Speaker SPEAKER_07: That's a whole different level when you get to that.
+Speaker SPEAKER_11: Exactly.
+Speaker SPEAKER_07: And it certainly would come in time, but yeah, because a lot of the other questions I have are around systems and where this is going to live and on the Parent Company side, which is, I guess the next, I'll ask those questions when we're done here.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_01: Yep.
+Speaker SPEAKER_01: No, that's a focus.
+Speaker SPEAKER_01: I think as we,
+Speaker SPEAKER_01:  scope this out, I want to be prescriptive of what's in scope versus out of scope for this effort and make sure that people are comfortable with the portions that are out of scope so that we don't have any surprises further down the line.
+Speaker SPEAKER_02: Yeah, so Bill, is that Lewis dictating that scope?
+Speaker SPEAKER_02:  I don't know if it's, Corinne, you're closer to that than I am.
+Speaker SPEAKER_10: I'm not sure if that's, if there's a collective group or is that in Lewis's purview?
+Speaker SPEAKER_01:  Yeah, I think it's two steps.
+Speaker SPEAKER_01: So I think first is, you know, we're kind of approaching this as how can we make this, how can we ensure we have the right master data mapped and in place for the purpose of executing FORGE and CRM.
+Speaker SPEAKER_01: So I think that is really where I see the focus for this group and this immediate effort.
+Speaker SPEAKER_01:  I think longer term, we do have to figure out how all of the rest of the master data will come into play.
+Speaker SPEAKER_01: I guess it's more a question for those closer to it of, is there anything that we need to be concerned about at this stage of mapping?
+Speaker SPEAKER_01: Because eventually, we will have to do those downstream implications.
+Speaker SPEAKER_01: It might be just providing visibility to the right groups to make sure that they know what we're setting up for this first level.
+Speaker SPEAKER_01:  and making sure there are no red flags on that and then we sequence the rest of the master data that we need to build as we know you know what further system implementations we're doing and things like that.
+Speaker SPEAKER_01: So I think the preferred path would be to keep this isolated here.
+Speaker SPEAKER_01: I think we just need to get sign off from the broader group that there aren't any other downstream implications we'd have to be mindful of which I think we can
+Speaker SPEAKER_01:  I can manage that one if that's the direction that we're headed from this call, so that's why I wanted to confirm.
+Speaker SPEAKER_07: It's forged CRM and consolidated sales reporting.
+Speaker SPEAKER_02: The three in scope right now.
+Speaker SPEAKER_11: Yeah.
+Speaker SPEAKER_11: Which it seems like this would give us all of that.
+Speaker SPEAKER_07:  Well, then it goes to where do we put it?
+Speaker SPEAKER_07: That's the next part of the conversation.
+Speaker SPEAKER_07: Because this can't feed all of those.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_07: As is.
+Speaker SPEAKER_10: As is.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_11: Okay.
+Speaker SPEAKER_10: Before we go to that question, which is the key one, I did have one other question from a process standpoint.
+Speaker SPEAKER_10: This might be going back to Evan and Mark.
+Speaker SPEAKER_10: The is if a salesperson
+Speaker SPEAKER_10:  sells a new customer to Target Company, how is that captured?
+Speaker SPEAKER_10: The new operator, let's use operators in this case, right?
+Speaker SPEAKER_10: Distributors are a little bit different, but where does that process start and how does that customer actually get entered into your master data?
+Speaker SPEAKER_02: I think that might be another RLED question.
+Speaker SPEAKER_02: Or is it RLED?
+Speaker SPEAKER_02: Yeah, sorry.
+Speaker SPEAKER_08: Okay.
+Speaker SPEAKER_08:  Customer setup, so that's really Garrett, right?
+Speaker SPEAKER_04: Customers, no, Garrett's more item setup.
+Speaker SPEAKER_05: Customer setup, I believe the AR does the sol2 setup and the ship2 setup is done by customer experience.
+Speaker SPEAKER_10: Okay, you referenced that customer experience before.
+Speaker SPEAKER_10: Who's on that team?
+Speaker SPEAKER_05: Sharon.
+Speaker SPEAKER_05: Russell is the manager of customer experience.
+Speaker SPEAKER_10:  And then from a trade standpoint, I know this wasn't the full intent, but if there is any programs for those operators, how do those flow into... I think what I heard from someone was that it's all done through your AS400 system, but how does that process work today?
+Speaker SPEAKER_05: Are you talking about the billbacks, the operator payments, or the rebates?
+Speaker SPEAKER_10: I'm kind of curious about all of them, actually.
+Speaker SPEAKER_05:  Okay, well, our rebates, that is handled, I think, by Stacy Clark under Mark Dungy in the pricing area.
+Speaker SPEAKER_05: So, I don't know how they're conceived or whatever, but they will enter one in.
+Speaker SPEAKER_05: There was one that was entered at a UniPro food show.
+Speaker SPEAKER_05: So, that'll be put into the system, and that's kind of off-invoice stuff.
+Speaker SPEAKER_05:  As we invoice every evening, that goes against the rebate files and creates the rebate.
+Speaker SPEAKER_05: Then the next thing is the operator payments.
+Speaker SPEAKER_05: We receive the operator data from the customers and the spreadsheets, etc.
+Speaker SPEAKER_05: Then somebody in AR will take the operator data and they will
+Speaker SPEAKER_05:  upload the operator data from an Excel spreadsheet, and then they'll bring that into the system, upload it into the system, and then process that.
+Speaker SPEAKER_05: And that does not have an invoice attached to it.
+Speaker SPEAKER_05: So there's some processes that go and say, well, as far as our regular invoices, does that seem like that's a fair activity to have this many cases of that item for this customer, et cetera?
+Speaker SPEAKER_05:  And then we'll also look at our outside sales, because that might be something that was sent in by DOT or by Cisco.
+Speaker SPEAKER_05: So they do that kind of as many validation checks as they can when it's not a whole bunch.
+Speaker SPEAKER_05: And then that gets loaded in and to the 400.
+Speaker SPEAKER_05: And then there is the billbacks.
+Speaker SPEAKER_05: And we have a company called, I think it's CBS or DDS out of Kansas.
+Speaker SPEAKER_05:  And what they do is they, our customers send our bill back data to them, you know, whether it's a spreadsheet or a PDF or whatever.
+Speaker SPEAKER_05: And then, um, CBS has, you know, um, they do this for a lot of different companies.
+Speaker SPEAKER_05: So they understand the formats from the individual bill backs, um, distributors or operators, and they key punch that in to us.
+Speaker SPEAKER_05:  He punched that into a file, and that's sent over to us by SFTP, and then we can pull that data into the system.
+Speaker SPEAKER_05: And then we process that data with, you know, same kind of smell test was, you know, did we sell to that customer, you know, or does that look like it would be right?
+Speaker SPEAKER_05: And then it gets processed into our system.
+Speaker SPEAKER_05: Does that answer your question?
+Speaker SPEAKER_02: Couldn't take all those notes, but yeah, I'm glad we're recording.
+Speaker SPEAKER_02:  Oh, Mark, I think you got your other screen on right now.
+Speaker SPEAKER_02: We lost the file.
+Speaker SPEAKER_02: Sorry about that.
+Speaker SPEAKER_02: Go back to the date, thank you.
+Speaker SPEAKER_10: Any other questions, team, on the data itself or the process before we?
+Speaker SPEAKER_10:  kind of close out with Mark's question, which is around.
+Speaker SPEAKER_07: And just to restate what I said, the level of data is fine.
+Speaker SPEAKER_07: It's where it's going to reside and functionally get to those other systems is what's at question.
+Speaker SPEAKER_03: Yeah.
+Speaker SPEAKER_05: We used to process the build back data through Forge, but for whatever reason, they decided that we would just build a custom process on the 400 that would go through and process them.
+Speaker SPEAKER_05:  And then they eventually get into our Oracle system.
+Speaker SPEAKER_10: Got it.
+Speaker SPEAKER_10: When did that stop, Arlette, the Forge processing?
+Speaker SPEAKER_05: I believe it was two years ago.
+Speaker SPEAKER_05: Do you think that's right, Mark?
+Speaker SPEAKER_08: Yeah, that sounds right.
+Speaker SPEAKER_08: I've been here two and a half or so.
+Speaker UNKNOWN: OK.
+Speaker SPEAKER_05: And one of the things was that we
+Speaker SPEAKER_05:  We started using Forge when we were part of Hormel Foods, and they only used Forge for certain processes, so we were only allowed to use it for the same processes.
+Speaker SPEAKER_05: We still had to maintain our customer contract system on the 400, and we had a contract system in Forge, so we were doing double entry there, and would have preferred to put all of our trade spend into Forge, but that was not allowed at that time.
+Speaker SPEAKER_10:  I think we can change that for you.
+Speaker SPEAKER_10: Yeah, that would be nice.
+Speaker SPEAKER_10: Good, well, thank thank you guys for walking us through that.
+Speaker SPEAKER_10: I think.
+Speaker SPEAKER_10: Any.
+Speaker SPEAKER_10: I'll throw it out there one more time.
+Speaker SPEAKER_10: Any more questions, though, for Mark?
+Speaker SPEAKER_10: Evan or Arlette regarding the customer.
+Speaker SPEAKER_10: Dataset or the product data set and Mark, you said you can send this to us once you make those couple of edits.
+Speaker SPEAKER_08: Yeah, those couple things and send it over here.
+Speaker SPEAKER_08:  Who do you want me to send that to?
+Speaker SPEAKER_08: Just this group or?
+Speaker SPEAKER_10: Yeah, just whoever was on the invite, I think would be appropriate.
+Speaker SPEAKER_10: I'll digest and if we have any other questions, we come back to you all, but.
+Speaker SPEAKER_10: Mark, do you want to?
+Speaker SPEAKER_10: Yes, I know you said it now twice, but I just want to see if we get this is more of a Parent Company question, but.
+Speaker SPEAKER_10: Where do we want to?
+Speaker SPEAKER_10: Actually, where would the data reside?
+Speaker SPEAKER_07:  I mean, yeah, my questions really more around who's doing what, who's considering those things.
+Speaker SPEAKER_07: I know we're early here, but I also know we want to get some of this stuff done in a timely fashion.
+Speaker SPEAKER_07: So who owns what?
+Speaker SPEAKER_07: Because I've seen this data in different places.
+Speaker SPEAKER_07: And yeah, it's more around really structured decisions, if anyone's thought that far through.
+Speaker SPEAKER_06:  Yeah, and this part is foundational for both the Forge and CRM part.
+Speaker SPEAKER_02: Yeah, have to have it, yeah.
+Speaker SPEAKER_07: Yeah, although Forge, if Daima is going to run their own instance, it's a different undertaking, which I'm assuming they are.
+Speaker SPEAKER_07: It's really just, yeah, the mechanics of everything.
+Speaker SPEAKER_07: But yeah, to Audrey's point, definitely have to have what's here, both accounts and
+Speaker SPEAKER_07:  products for Parent company CRM platform (that target company is migrating to) to work.
+Speaker SPEAKER_10: Rajesh, is that something you have any initial insights on, or is that?
+Speaker SPEAKER_00: I think one of the guidance, and this was brought up to Kiran, about this potential MDM impact for CRM and Forge, and the sales reporting we are taking into two phases.
+Speaker SPEAKER_00: The first phase, we're not really doing the mapping.
+Speaker SPEAKER_00:  Now I think the guidance was that, you know, we don't want to touch the hour is 400.
+Speaker SPEAKER_00: I think we had our master data is there.
+Speaker SPEAKER_00: I think that was one of his guidance, so we have to kind of think through that.
+Speaker SPEAKER_00: As an overall, whether we take a temporary solution somewhere so that at least you know the CRM and forge projects can, you know, can be done so.
+Speaker SPEAKER_00: And again, that is also if I'm assuming that you know we are going to.
+Speaker SPEAKER_00:  kind of get the copy of the item master and customer master at one time and then on a regular basis updated so that the Target Company users who will access CRM and Forge can see this data for their kind of orders and bookings in Parent company CRM platform (that target company is migrating to) and Forge.
+Speaker SPEAKER_00: I think those are things which needs to be kind of thought through as we do the assessment.
+Speaker SPEAKER_00:  But that's our overall general guidelines from that MDM solution.
+Speaker SPEAKER_00: We have to kind of as of now not to touch this for any guidance.
+Speaker SPEAKER_10: Yeah, not surprised to hear that part, but you so no no other.
+Speaker SPEAKER_10: Um?
+Speaker SPEAKER_10: So no, no decisions that have been made yet.
+Speaker SPEAKER_10: If I'm hearing you correctly, no, I think we know where it's not going to be.
+Speaker SPEAKER_10: We just don't know where it's going to be etc.
+Speaker SPEAKER_00:  Yeah I think we just need to kind of complete the assessment and we identify based on the scope what are those impact areas and then we start kind of firming up probably make some design decisions of where what is our what's the what's the strategy from an MDM perspective.
+Speaker SPEAKER_10: Okay and you're on point to help
+Speaker SPEAKER_10:  shepherd that or who's leading that?
+Speaker SPEAKER_00: Yeah, so I'm the BRM from IT for this initiative as a horizontal BRM, but I'm kind of working like a two-in-a-box along with Shaz for all the commercial routes.
+Speaker SPEAKER_00: But we also see that whole MDM is kind of horizontal because it will kind of come back to any of the operations-related business requests that are coming in or finance or
+Speaker SPEAKER_00:  So this kind of, we have to, that's something which, you know, Crain, we brought up Crain as well, that this has to probably thought through as a horizontal scope of work itself.
+Speaker SPEAKER_00: So that we have one holistic solution, you know, from at least from a DIMA integration perspective.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_10: And then I guess maybe Karan, that goes back to what we were asking earlier.
+Speaker SPEAKER_10: So to your knowledge, are we, are these three projects, the only things that have been identified to date, meaning does finance or,
+Speaker SPEAKER_10:  operations or other teams?
+Speaker SPEAKER_10: Are they doing similar types of work?
+Speaker SPEAKER_10: I don't know the answer to that because I'm not involved in it, so I wasn't sure.
+Speaker SPEAKER_01: I think these are the leading ones, Bill, and that's where I think there's kind of two ways we could go with this.
+Speaker SPEAKER_01: We could go with it and say let's deliver the master data mapping and the process that we want to use to
+Speaker SPEAKER_01:  enable theorem forge and sales reporting and then we'll have to figure out in my mind I think that means that this purely becomes a mapping and reporting and a data feed into our system and not a true master data system of record.
+Speaker SPEAKER_01: We're going to have to have updates on
+Speaker SPEAKER_01:  The DIMA side, because we're not making changes to anything downstream, like order management and all those things, those need to be preserved.
+Speaker SPEAKER_01: And so I think we need guidance from IT on whether or not that's acceptable at this stage to kind of piecemeal our approach to master data.
+Speaker SPEAKER_01: Because I think that would serve the benefit of getting these projects kind of off and running.
+Speaker SPEAKER_01:  I think it's challenging to think about some of the, you know, more downstream operation systems.
+Speaker SPEAKER_01: Like if we're not going to touch AS-400, but all of our Parent Company bombs are set up in AS-400, how would we ever contemplate putting DIMA into that system?
+Speaker SPEAKER_01: It doesn't seem like we'd be ready for it.
+Speaker SPEAKER_07: No, that's exactly it, is there is nowhere else to put it today except legacy or to your point straight in.
+Speaker SPEAKER_07:  EDW, but then that doesn't feed everything you need it to feed.
+Speaker SPEAKER_07: So I think IT to that point needs to really figure out sooner than later what they're, where they're going to put this, how they're going to feed, feed it through to things.
+Speaker SPEAKER_07: I mean, there's mechanisms built out and that are, but they're all legacy based.
+Speaker SPEAKER_07: So if they're going to reinvent anything, probably needs to happen pretty quick.
+Speaker SPEAKER_01:  Yeah and am I maybe thinking about this correctly that a potential solution for for this body of work is DIMA sets up their data as things change or need to be updated for their customer master and
+Speaker SPEAKER_01:  So we're talking really customer master, not even full product category hierarchy.
+Speaker SPEAKER_01: We're not even really talking item master because we're not getting down to the bottom level.
+Speaker SPEAKER_01: So customer and product hierarchy, they would have to maintain their system of record on their side because that needs to flow through their order management as an example and other things downstream.
+Speaker SPEAKER_01: So to me, that needs to be preserved as the system of record
+Speaker SPEAKER_01:  Then Mark, essentially then with that data, have to push out from their system, be mapped in, I'm guessing it's the data warehouse, be mapped to our field and nomenclature, and then be pushed towards CRM and MicroStrategy?
+Speaker SPEAKER_07: I'm not going to answer for IT.
+Speaker SPEAKER_07: I can tell you how I would do it, but that's not relevant here.
+Speaker SPEAKER_07: But yeah, to your point though, yeah, this all belongs in DIMA now.
+Speaker SPEAKER_07: I don't think there's any intent to
+Speaker SPEAKER_07:  change anything that's working there.
+Speaker SPEAKER_07: So then it becomes, how do you extract it?
+Speaker SPEAKER_07: Where do you put it?
+Speaker SPEAKER_07: How do you get it in?
+Speaker SPEAKER_07: And I'll go back again to Forge, to me, is going to be a direct link to Target Company systems.
+Speaker SPEAKER_07: It's going to be their own instance.
+Speaker SPEAKER_07: I don't know that that part even touches the Parent Company systems.
+Speaker SPEAKER_07: At least today, if we're going to do a Forge implementation,
+Speaker SPEAKER_07:  with Dima's system still staying intact, then yeah, it has nothing to do with Parent Company.
+Speaker SPEAKER_07: So, but CRM is integrated and you do need this formatting and it does come through.
+Speaker SPEAKER_07: So you got it.
+Speaker SPEAKER_07: It could live in the EDW, but they don't necessarily have the triggers in there.
+Speaker SPEAKER_07: I don't know.
+Speaker SPEAKER_07: Again, I'm not going to answer IT's questions, but just saying you're not going to do anything.
+Speaker SPEAKER_07:  through legacy means that you gotta figure out some other way to do it on the Parent Company side.
+Speaker SPEAKER_05: Or we stay off Forge until we go on to your systems and then we feed into Forge.
+Speaker SPEAKER_07: I don't see any reason not to do Forge.
+Speaker SPEAKER_07: I think you can benefit from it and then down the road it's gonna, it can evolve.
+Speaker SPEAKER_07: But if there's, well let me rephrase that, if there's
+Speaker SPEAKER_07:  Benefit and using forged today, which I think there is I don't know Why that wouldn't be considered yeah, and I think I think the business Logic behind that too.
+Speaker SPEAKER_10: Is that as we kind of evolved the sales teams to start selling both product lines or anticipating a an increase in those requests and let if I heard you there was just
+Speaker SPEAKER_10:  You have you there that are trying to manage through all that same I know marks team is pretty lean to we're just concerned about the ability to manage the increase in demand for.
+Speaker SPEAKER_10: Operator rebates and so forth.
+Speaker SPEAKER_07: Yeah, I think you would want to set up forge to look like ventures.
+Speaker SPEAKER_07:  instance of it.
+Speaker SPEAKER_07: So the people putting it in would be doing very, very similar things, but the interaction would be back to DIMA's system.
+Speaker SPEAKER_07: DIMA's legacy system.
+Speaker UNKNOWN: Yeah.
+Speaker UNKNOWN: I would agree.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: And I think it would have to be in order to actually do the matching.
+Speaker SPEAKER_01: I had it.
+Speaker SPEAKER_01: I should have realized that, but I just didn't think about it because it's all going to be trying to match off of invoices, which are going to be in their system.
+Speaker SPEAKER_01: So you're right.
+Speaker SPEAKER_01: It is a completely different instance.
+Speaker SPEAKER_01:  Yeah, yeah, yeah, yeah, yeah, I should have thought about it.
+Speaker SPEAKER_10: Didn't we just talk through that the other day?
+Speaker SPEAKER_01: Yeah, yeah, yeah, no, it's like it's yeah, you're right.
+Speaker SPEAKER_01: It's not an implementation or an integration of Forge.
+Speaker SPEAKER_01: It's using Forge as a tool for a diamond and using Forge as a tool for Parent Company Foods.
+Speaker SPEAKER_01: That's completely right.
+Speaker SPEAKER_01: Those were not not ready for all the other things that would have to be in place for Forge.
+Speaker SPEAKER_05:  And Rajesh, I would think that would not be an IT decision.
+Speaker SPEAKER_05: All those decisions would be a business decision and IT would support that, right?
+Speaker SPEAKER_00: Yeah, I think based on the requirements, right?
+Speaker SPEAKER_00: And then we'll do that solutioning.
+Speaker SPEAKER_00: And obviously, there'll be some guiding principles from an IT perspective, that will be a factor to define a solution.
+Speaker SPEAKER_00: Like, for example, that we don't want to touch, you know, with Parent Company's
+Speaker SPEAKER_00:  a legacy from an MDM implementation.
+Speaker SPEAKER_00: So I think that's like that.
+Speaker SPEAKER_07: Yeah, the integrations into Forge are very straightforward and simple.
+Speaker SPEAKER_07: The real question would be on the Target Company side, what you do with the outbound data that you get from Forge and how much you want to integrate that.
+Speaker SPEAKER_07: I mean, there's certainly a model where you can still leverage it, get data out and then either semi automated or
+Speaker SPEAKER_07:  still kind of manually process some things, but at least you've got all the programs in there and you're building data in there.
+Speaker SPEAKER_07: So, it's really the back end into Target Company that's from Forge.
+Speaker SPEAKER_05: I mean, we've done that before.
+Speaker SPEAKER_05: So, we would just reactivate everything that we had and it would just go back to going back into Oracle.
+Speaker SPEAKER_07: Yeah, if you already got it, that's great.
+Speaker SPEAKER_07: You have to go back to Oracle.
+Speaker SPEAKER_05:  But we didn't, I mean, like Hormel did not let us do operator payments before.
+Speaker SPEAKER_05: So that would be something that would be new.
+Speaker SPEAKER_07: Yeah, but they're just just some additional templates.
+Speaker SPEAKER_07: But again, I would suggest we try to match the templates up to what Parent Company uses.
+Speaker SPEAKER_07: So that may be a slight change from what you were doing before, but not significant.
+Speaker SPEAKER_10:  I know, Corinne, we're almost at time.
+Speaker SPEAKER_10: I think we got a lot of good insights today.
+Speaker SPEAKER_10: So again, I don't know if you wanted to close out with any next steps, but I think this is very helpful for Mark, myself, Audrey, to get all the download, and obviously Rajesh and Francisco as well.
+Speaker SPEAKER_10: So Mark, Evan, and Arlette, thanks again for going deep on this topic with us.
+Speaker SPEAKER_10: I appreciate it.
+Speaker SPEAKER_08: Sure.
+Speaker SPEAKER_08: We'll send the data over as soon as we can.
+Speaker SPEAKER_01:  Yep, and so it sounds like from the data, I think we'll have an understanding of the mapping side, Bill, with you and team, and then working with Mark, Evan, and Arlette and team, it feels like that mapping portion of it can progress.
+Speaker SPEAKER_01: I think the question Rajesh that we'll need your assistance with is, I think you hopefully understand now the requirement that we're looking for and the level of data that we're looking to.
+Speaker SPEAKER_01:  import and so I think it's coming back with a recommendation of what's the IT solution to meet those requirements.
+Speaker SPEAKER_01: I think that would be the only question I have is, do you feel like you have enough of an understanding of our requirements to be able to help define the solution while the teams work on the mapping or do we need to further define the requirements?
+Speaker SPEAKER_00: Again, Francisco, please add here.
+Speaker SPEAKER_00: I think from a CRM, we had a call earlier in the day for the forecasting process.
+Speaker SPEAKER_00:  So we are absorbing that information, and then we had this call.
+Speaker SPEAKER_00: And I believe for Forge also, Francisco, we may have one or two calls.
+Speaker SPEAKER_00: I think once we kind of get through that, and if there are any outstanding questions, you know, Shaz and Francisco would be, you know, sharing the bill and team so that we can get that sorted out.
+Speaker SPEAKER_00: With that, we'll get a good idea about what are the high impact areas across the bottom and applications,
+Speaker SPEAKER_00:  you know, infrastructure, security, data, reporting, et cetera.
+Speaker SPEAKER_00: And that's where we then can have a discussion with Bill and team to say, hey, based on what we heard from you, here is what we think are the impact areas and why something is, you know, red, yellow, green from an impact perspective.
+Speaker SPEAKER_00: And based on that, we started forming up, hey, what would be, you know, the solution architecture look like?
+Speaker SPEAKER_00:  You know, so I think that's kind of where we'll get to work very closely hand-in-hand with Bill and team so that our assumptions are an expectation of what they're thinking.
+Speaker SPEAKER_00: So I think that's going to be a journey so that once we get the formed up with a BRD and some kind of a solution, then it will be that, yes, this is kind of what execution would mean and timelines and so on and so forth.
+Speaker SPEAKER_06:  When do you think you'll have that by?
+Speaker SPEAKER_07: Yeah, I was just going to say that journey has an end date, so.
+Speaker SPEAKER_07: Yeah, we're trying to work towards our end date.
+Speaker SPEAKER_00: Yeah, so I think for CRM, you know, that assessment which I said, you know, we should be done by the week of 12th, because unfortunately next week Shaz is traveling
+Speaker SPEAKER_00:  So hopefully the week of 12th is when we're targeting to come with that, our readout on the impact for the CRM.
+Speaker SPEAKER_00: And I guess, Francisco, to keep me honest, the 4G is on the week after, I guess, or something like that.
+Speaker SPEAKER_00: So we will share those details.
+Speaker SPEAKER_00: Yeah.
+Speaker SPEAKER_00: I think we're just a little bit after that.
+Speaker SPEAKER_00:  Yeah, yeah, so we will share that those dates with you well and we can we can have a given that there's three items in 4 days of now as part of the timer.
+Speaker SPEAKER_00:  we can have if needed a weekly check in along with Shaz, myself, Francisco and with your team to see what we have been doing.
+Speaker SPEAKER_00: There are new pen questions so that it is not like the work is happening in a bit of a black box.
+Speaker SPEAKER_00: So we'll keep that constant communication going on so that we can complete that assessment sooner.
+Speaker SPEAKER_00: And then we just once we get that, then we can have
+Speaker SPEAKER_00:  go forward with the BRD and then start forming up what are those solution blocks and where those are the big solution blocks and decisions you have to make like an MDM.
+Speaker SPEAKER_00: So those are the journey in which the next few weeks you will start seeing more of those.
+Speaker SPEAKER_07: So you said, sorry, week of 9-12 is when there will be some tangible decisions?
+Speaker SPEAKER_00: Yes, for CRM.
+Speaker SPEAKER_07: For direction maybe?
+Speaker SPEAKER_00:  The week of 9-12, when we will come back with the initial discovery of the scope of what we understood on the CRM track, which will tell which are the impacted areas, high, medium, and low based on our understanding of the scope.
+Speaker SPEAKER_00: That will have a validation from you so that we understand the scope and the requirements, and then here is our impacted areas and then
+Speaker SPEAKER_00:  Once we get your, go ahead, yes, based on the requirements which we have given, here are the impacted areas so we can quickly go into that drafting the BRD.
+Speaker SPEAKER_00: But in parallel, start thinking about where are those solution decision needs to be made as well, like MDM.
+Speaker SPEAKER_00: We don't want to get to a BRD and then start thinking about, okay, what would be my MDM solution?
+Speaker SPEAKER_00: So we'll start thinking in parallel as to,
+Speaker SPEAKER_00:  What are those solution blocks which will have a longer lead time right after the impact assessment?
+Speaker SPEAKER_02: Does it help?
+Speaker SPEAKER_10: Candidly, not crystal clear to me.
+Speaker SPEAKER_10:  We can take it offline.
+Speaker SPEAKER_10: I know we're past time to set up some time to maybe just go.
+Speaker SPEAKER_10: Yeah, I need to see this laid out and I need it with dates.
+Speaker SPEAKER_10: I mean, that's that's really the simplest thing.
+Speaker SPEAKER_10: So we need to know when can we go?
+Speaker SPEAKER_10: That's what we're trying to plan our work and we know what timeline we're trying to hit.
+Speaker SPEAKER_10: I just need to know when we're going to have decisions so that we can move forward with the data.
+Speaker SPEAKER_07: Yeah.
+Speaker SPEAKER_07: Dates and scope.
+Speaker SPEAKER_07: I mean, make sure you hit everything we're trying to do here.
+Speaker SPEAKER_00:  Yep, I'll take an action item.
+Speaker SPEAKER_00: Again, I don't know whether we can do it.
+Speaker SPEAKER_00: We can try to attempt to have a call I guess tomorrow.
+Speaker SPEAKER_10: I think we have another one, so we can probably squeeze it in if you've got time.
+Speaker SPEAKER_00: Yeah, yeah, we can.
+Speaker SPEAKER_10: I can make something work.
+Speaker SPEAKER_10: We'll do that.
+Speaker SPEAKER_10: Sure.
+Speaker SPEAKER_10: Alright, thanks again everyone.
+Speaker SPEAKER_10: Sorry to keep you hanging.
+Speaker SPEAKER_10: I know some of you are on the list.
+Speaker SPEAKER_00: Thank you.
+Speaker SPEAKER_00: Thanks again.
+Speaker SPEAKER_10: Have a good rest of the day.

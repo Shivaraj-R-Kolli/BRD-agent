@@ -1,0 +1,74 @@
+•	Opportunity Management
+o	In Scope
+	Migrate all opportunities from Telus
+	Map DYMA selling process to Edge Selling Cycle
+o	Out of Scope
+	Product information functionality (data sheets, etc) will not be migrated to Velocity
+o	Key Business Decisions / Questions
+	How will differences between Velocity and Telus be reconciled?
+	Key callout: DYMA does not consider “closed – won” until the first shipment, however VF considers closed won
+	Key callout: DYMA allows only one product per opportunity
+	DYMA uses subjective prioritization, how will opportunities be prioritized in Velocity?  
+	How would we address change management for selling cycle process difference for Dyma vs VF? 
+	Order management will be in DYMA ERP, how will Velocity trigger the start of order creation, even if manual?
+•	Forecasting
+o	In Scope
+	Create automated email to DYMA forecasting for any increment / decrement / date change of a DYMA product, at the Velocity ship to and product level.
+	Ability to filter on DYMA products to support monthly DYMA commercialization call
+o	Out of Scope
+	Forecasting related integration
+	Updates to Forecast Pro
+o	Key Business Decisions / Questions
+	What stage and trigger point should the forecast email be sent?
+•	Commercialization
+o	In Scope
+	Create automated email to trigger PIB process
+o	Out of Scope
+	Commercialization related integration
+	Overall manual PIB process will remain as is
+o	Key Business Decisions / Questions
+	Which stage will Velocity need to trigger the PIB process?
+	Which stage will volume be confirmed during PIB (as part of the stage gate framework)?
+•	Account Planning
+o	In Scope
+	One time load/migration of sales territories
+o	Out of Scope
+	
+o	Key Business Decisions / Questions
+	Will all DYMA accounts be applied to Velocity territories?  If not, how will they be harmonized?
+	What is the business process for account planning targets and how will DYMA process change?
+	How should large account planning and territory management be harmonized?
+•	Reporting/Analytics
+o	In Scope
+	Ability to report and filter on DYMA opportunities
+o	Out of Scope
+	Updates to Velocity-Microstrategy integration
+o	Key Business Decisions / Questions
+	
+•	Lead Management
+o	In Scope
+	Update lead import process to support DYMA lead-gen
+o	Out of Scope
+	Automations or integrations to import/generate leads
+o	Key Business Decisions / Questions
+	What is the business process for DYMA lead creation in Velocity?
+	What types of campaigns will need to be imported to Velocity and how?
+	How will attributes and data objects in Telus objectives be mapped to Velocity leads?
+	How many objectives are in Telus today?
+•	Master Data Management
+o	In Scope
+	Migration of master data to support objectives, opportunities, planning, forecasting including: Accounts, Contacts, Products,  Product Platforms, Territories
+	Update master data to identify DYMA products vs VF products to support forecasting and commercialization
+	Define interim MDM solution/architecture for DYMA master data
+o	Out of Scope
+	Automations or integrations related to: Product creation or updates, Account creation or updates
+	Integrations with PCS
+	Updates to Ventura data models (with the exception of DYMA product indicator)
+	Product training management, product documentation, product images
+o	Key Business Decisions / Questions
+	At which Velocity sales stage will an account need to be created for a lead?
+	How will attributes and data objects be mapped for: accounts, contacts, products, product platforms
+	What is the business process for creating new accounts in DYMA ERP from Velocity opportunities?
+	Account harmonization (e.g. account parent relationships, segment, channel)
+	Product harmonization (e.g. categories, labeled vs non-labeled SKUs, platform)
+	What data syndication is required in Velocity?

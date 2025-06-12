@@ -1,0 +1,734 @@
+This is a meeting transcript of a demo of the legacy target company CRM system 
+Speaker SPEAKER_01:  and then we'll hand it over to you, Tyler.
+Speaker SPEAKER_02: Okay, excellent.
+Speaker SPEAKER_00: Peter says he is joining, so he's coming.
+Speaker SPEAKER_10: Okay, thanks everyone for joining.
+Speaker SPEAKER_10: This is our sales team portal for Diamond Brands and we have a few
+Speaker SPEAKER_10:  We have a few different pieces of content here and tools available to us.
+Speaker SPEAKER_10: We separate them into two different categories, one being our CRM tools.
+Speaker SPEAKER_10: You can see under this food service CRM dropdown here.
+Speaker SPEAKER_10: Then we have other tools that Damia has been licensing for a lot longer, and that is our content management tools.
+Speaker SPEAKER_10: That includes the product catalog, the document library, image library, and the training catalog can go in there as well.
+Speaker SPEAKER_10:  So we'll get started with the content management pieces and then move on towards all the CRM tools.
+Speaker SPEAKER_10: So the product catalog is the main repository for all of Daimler's product data.
+Speaker SPEAKER_10: So this flows through GS1.
+Speaker SPEAKER_10: So whenever an update is made in GS1, they'll publish over that product information to us and it'll sync with our system and update the information accordingly.
+Speaker SPEAKER_10:  So we have these product categories set up where we categorize all of the various products that come into our system.
+Speaker SPEAKER_10: And reps can click into a product within any product category to see all of the details of the SKU.
+Speaker SPEAKER_10: So includes things like the G10, average price, descriptions, pack size, things like that.
+Speaker SPEAKER_10: All the nutrition information is down here as well.
+Speaker SPEAKER_10:  What they can do with this is they can generate a PDF spec sheet by clicking on this button and send that out to clients.
+Speaker SPEAKER_10: This is our product spec sheet for this product.
+Speaker SPEAKER_10: They can generate that, it downloads to their computer, and they can also e-mail it directly out of the system to either CRM contacts within the system.
+Speaker SPEAKER_10: We can choose from staff, distributor, operator, or broker contacts or
+Speaker SPEAKER_10:  you can choose to enter the email address directly into here and it'll send out to whoever you'd like.
+Speaker SPEAKER_12: One of the ways that our Salesforce use this the most is actually not so much on their computer but more on the app on their phone when they get a client or customer asking for information.
+Speaker SPEAKER_12:  they can quickly access it on their phone and tip it over without having to stop, start up the computer and do that.
+Speaker SPEAKER_12: They can do it right from their phone, which they absolutely love.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_06: I think a good distinction too, just to add to our broker network has access to this side, what we call the portal, not the CRM.
+Speaker SPEAKER_06: So the brokers can pull specs and documents and utilize them as well.
+Speaker SPEAKER_10:  So they can either log into the portal directly or they also have their own environment where they can filter various manufacturers because brokers would rep multiple different manufacturers and they can choose which ones they want to see this product spec sheets for.
+Speaker SPEAKER_10: And that also includes documents as well.
+Speaker SPEAKER_10: So if we switch over to the document library.
+Speaker SPEAKER_10:  This is the main repository for documents.
+Speaker SPEAKER_10: You can permission documents to just the sales team and some just to the brokers or it can be both.
+Speaker SPEAKER_10: But depending on the person's permission, they'll see all their documents that are related to them here.
+Speaker SPEAKER_10: They can do the same thing similar to the product catalog.
+Speaker SPEAKER_10: They can download the document here or they can e-mail it out right from the system and that is available as well on the mobile application.
+Speaker SPEAKER_06:  And these tend to be like point of sale materials, training decks, PowerPoint templates, our NDA, you know, kind of standard templates or legal documents they can pull down from here as well.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_01: So it's like a sales resource basically, right?
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_06: And then we also have our general list prices or price list on here and our product guide.
+Speaker SPEAKER_01:  When you say price list, is that something that's being maintained on nightly basis or how often are you updating price list?
+Speaker SPEAKER_12: Not as often as you guys do.
+Speaker SPEAKER_01: Yeah, OK, but bottom line, I think this is a resource for for the sales team from pricing perspective as well, right?
+Speaker SPEAKER_01: So any kind of point of sale pricing.
+Speaker SPEAKER_01: We also have the product catalog, right?
+Speaker SPEAKER_01: So truly it's like a resource
+Speaker SPEAKER_01:  repository, if you will, that you're trying to get to.
+Speaker SPEAKER_01: I mean, other than the product catalog, which is directly correlated with the GS1, right, GDSN.
+Speaker SPEAKER_01: Other than that, it's more of a repository that you're putting in the files, basically, right?
+Speaker SPEAKER_06: Yep, yeah, so there's a back end, which just a few of us have access to.
+Speaker SPEAKER_06: So we'll go in and take out old files, update the new one, whenever the time is right to do that.
+Speaker SPEAKER_01:  Okay, and you said brokers have access to it.
+Speaker SPEAKER_01: Are there any other external partners having access to it as well?
+Speaker SPEAKER_06: Wendy, can you think of anyone else external?
+Speaker SPEAKER_06: No, I don't think so.
+Speaker SPEAKER_06: There are probably more employees logging in here on this side and looking at some of these resources that would utilize the CRM as well.
+Speaker SPEAKER_06: But I think external, it's just brokers.
+Speaker SPEAKER_01: Okay, all right.
+Speaker SPEAKER_01:  And how many broker users are we talking about?
+Speaker SPEAKER_01: Just curious.
+Speaker SPEAKER_11: Yeah, I can get an exact number in a second.
+Speaker SPEAKER_11: It is 49.
+Speaker SPEAKER_11: Okay.
+Speaker SPEAKER_11: So about 50 broker users are accessing this.
+Speaker UNKNOWN: Okay.
+Speaker SPEAKER_01:  They access everything including CRM as well?
+Speaker SPEAKER_01: The brokers?
+Speaker SPEAKER_01: Or are they limited on CRM?
+Speaker SPEAKER_06: They cannot access CRM.
+Speaker SPEAKER_01: Okay, so just the document.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_06: Yeah, and the way that it's set up, we tend to just give them full access to the site because it's a little bit tricky to manage, but there is functionality to limit even on the document side what they can see if we want to go that route.
+Speaker SPEAKER_12:  I'm curious, on your side, does Action, the broad line broker, have access to parent company CRM platform?
+Speaker SPEAKER_01: They do, they do.
+Speaker SPEAKER_01: We have what we call, you know, there's a partner experience access of cloud that actually allows the brokers to access in a limited fashion.
+Speaker SPEAKER_01: So they're only able to see the leads
+Speaker SPEAKER_01:  that are assigned to them as well as, you know, opportunities that they will convert and so forth.
+Speaker SPEAKER_01: So it's a limited access, but they do have it.
+Speaker SPEAKER_12: Yeah, we were, it was kind of going to be the next phase because there were quite a few of our brokers that actually use Legacy target company CRM or have access to Legacy target company CRM.
+Speaker SPEAKER_12: And we were going to start that.
+Speaker SPEAKER_12: It was kind of, that was going to be like kind of phase two or three.
+Speaker SPEAKER_10: Okay.
+Speaker SPEAKER_10: Makes sense.
+Speaker SPEAKER_10:  Okay, moving on to the image library.
+Speaker SPEAKER_10: It's very similar to document library.
+Speaker SPEAKER_10: So, we just have various images on here that users can click in.
+Speaker SPEAKER_10: Oops.
+Speaker SPEAKER_05: Yeah, if I could just jump in, Tyler, we just, I just deleted most of our images because they were kind of unusable.
+Speaker SPEAKER_05: And I'm in the process of uploading our formal renderings on there.
+Speaker SPEAKER_05: So, we've only got three images in right there right now, but
+Speaker SPEAKER_05:  Like I said, I'm in the process of getting those renderings of packaging and products in the image library.
+Speaker SPEAKER_10: OK.
+Speaker SPEAKER_10: Yeah, so there typically could be more images in here.
+Speaker SPEAKER_10: And they can do the same thing and check off which images they want to send.
+Speaker SPEAKER_10: And they can email those out to whomever.
+Speaker SPEAKER_10:  So that's the bulk of the content management tools.
+Speaker SPEAKER_10: We do have an email manager tool, but I don't think Dime is fully leveraging this, but they might have, you know, you guys might be using your own internal tool.
+Speaker SPEAKER_10: But we have an email manager tool where you can create email campaigns and send out to either CRM contacts or a list of contacts that you create from within the system.
+Speaker SPEAKER_10:  We do have a training catalog and this is mainly used just for our own internal training.
+Speaker SPEAKER_10: It is training on all the various pieces of the Sales Team Portal.
+Speaker SPEAKER_10: If a user had questions about sales call entry, for example, they'd be able to go in here and view resources on that.
+Speaker SPEAKER_10: Okay.
+Speaker SPEAKER_01:  And just on the GDSN part before we go to CRM, do you have like, you know, in my previous life, you know, there was like, we had One World Sync, right, in my previous company, which basically had that linking with the other distributors and whatnot, partners.
+Speaker SPEAKER_01: Do we have something similar here?
+Speaker SPEAKER_06: That's exactly what we do.
+Speaker SPEAKER_06: We use One World Sync.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: All right.
+Speaker SPEAKER_01: Perfect.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_06:  Tyler, do you want to show the homepage of this really quick before you jump over?
+Speaker SPEAKER_06: So just another kind of aspect of the sales portal, we try to keep the homepage pretty maintained.
+Speaker SPEAKER_06: Wendy does that.
+Speaker SPEAKER_06: So highlights for the sales team in terms of new product launches for the most part.
+Speaker SPEAKER_06: And then along the side are quick resources.
+Speaker SPEAKER_06: So there's like the NDA, the private label agreement, our PowerPoint template, our sample order form.
+Speaker SPEAKER_06: So we do try to utilize this homepage, keep it pretty up to date.
+Speaker SPEAKER_02:  All right, makes sense.
+Speaker SPEAKER_10: OK, moving on to the CRM piece, we have two different libraries for depending on the type of customer.
+Speaker SPEAKER_10: We have an operator portfolio, which houses all of the chains.
+Speaker SPEAKER_10: It could be senior care places, universities.
+Speaker SPEAKER_10:  things like that.
+Speaker SPEAKER_10: So they'll all go into this structure here.
+Speaker SPEAKER_10: This is the sales territory structure that we set up according to DIMA's needs.
+Speaker SPEAKER_10: So we have a corporate accounts section as well as a food service division with all of these underneath rolling up to this food service division.
+Speaker SPEAKER_10: So we have North Central, which is a region, and then we have each individual local market represented by states that fall underneath that.
+Speaker SPEAKER_10:  For example, if I'm a rep and I am Jacqueline, I'm assigned to the North Central.
+Speaker SPEAKER_10: Since I'm only assigned to that, I would only see what applies to me.
+Speaker SPEAKER_10: I would just see this local area here, and that applies for everyone else that is listed on the site here as well.
+Speaker SPEAKER_10: It just gives everyone a condensed view and only prevents noise and additional operators in the system that they may not need access to.
+Speaker SPEAKER_01:  So this is, sorry, so these are like territories then?
+Speaker SPEAKER_01: Yep.
+Speaker SPEAKER_01: Okay, so then you have North Central, North East.
+Speaker SPEAKER_01: Are they like, and then you have different states within that?
+Speaker SPEAKER_01: Is that fair to say?
+Speaker SPEAKER_10: Yep, so these are local markets and they roll up to the region, which are the North East and Central.
+Speaker SPEAKER_10: And then we have divisions and then so on and so forth.
+Speaker SPEAKER_10: So, okay.
+Speaker SPEAKER_01:  And okay, so the managers are tied to each one of them, right?
+Speaker SPEAKER_01: So you have like, for example, Jacqueline, is it all North Central, I'm assuming, and Northeast, Tim, and so forth?
+Speaker SPEAKER_01: Is that what it is?
+Speaker SPEAKER_01: Yes.
+Speaker SPEAKER_01: Okay, South Central is Brianna, okay, and Dawn, okay.
+Speaker SPEAKER_01:  So each, basically, quite frank, I mean, when you look, you are breaking it down into these different states and whatnot, but it's the same individual, right, that is there, but then you have broker that's assigned to the different states.
+Speaker SPEAKER_10: Yep.
+Speaker SPEAKER_10: So we connect to broker companies on our back end, and this is what allows, that gives brokers the ability to log in the system and view the products and documents in here.
+Speaker SPEAKER_10: So without this connection with the brokers and the local markets, they wouldn't be able to log in.
+Speaker SPEAKER_01:  Everything is connected just so that I'm clear.
+Speaker SPEAKER_01: The CRM is connected with the other areas of the enablement or the CRM is separate from the access perspective?
+Speaker SPEAKER_10: For access for brokers, it's disconnected.
+Speaker SPEAKER_10: Yeah, we separate those.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: This is truly just the CRM access where they're able to set up the account opportunities and so forth.
+Speaker SPEAKER_01: Brokers are
+Speaker SPEAKER_01:  for that respective, right, for their respective areas.
+Speaker SPEAKER_01: So, if I'm in Illinois, right, so I could actually, Lakeland is the one who can actually do Illinois, right?
+Speaker SPEAKER_10: Yeah, if they have the ability to view the CRM system, they could, but they don't.
+Speaker SPEAKER_01: Ah, okay.
+Speaker SPEAKER_01: So, maybe I'm missing something then, I guess.
+Speaker SPEAKER_01: What
+Speaker SPEAKER_01:  Yeah that's true right brokers do not have access to it so then how do we so is that then the the manager is setting it up for on behalf of the broker?
+Speaker SPEAKER_10:  So we set up this broker connection and it's mainly to show what broker represents this local market and to have them have access to the system.
+Speaker SPEAKER_10: So it doesn't relate to CRM in terms of anything that they can do today, but we could give them access if we work that out with the broker.
+Speaker SPEAKER_10: So if Lakeland wanted to log in and manage accounts within Illinois, we could set that up and do that, but that's not in place today.
+Speaker SPEAKER_09: So in other words, a broker has to have access or a broker has to be assigned to at least one
+Speaker SPEAKER_09:  territory, if you will, in order to access the product catalog and document library.
+Speaker SPEAKER_01: Okay, so let's continue because I'm still not connecting the dots yet.
+Speaker SPEAKER_01: So let's see.
+Speaker SPEAKER_10: Yep.
+Speaker SPEAKER_10: So if we open up this Illinois market, we can see who's assigned to how many different accounts.
+Speaker SPEAKER_10: So we have 45 operators within Illinois, 15 of them are unassigned, 26 are assigned to Jacqueline, 4 are assigned to Don.
+Speaker SPEAKER_10:  So if I wanted to see the full list, I can just click on Illinois.
+Speaker SPEAKER_10: And I can see all of the operators within Illinois, regardless of who it is assigned to.
+Speaker SPEAKER_01: OK.
+Speaker SPEAKER_01: And how many operators, sorry, Tyler, how many operators do we have in total?
+Speaker SPEAKER_11: In total?
+Speaker SPEAKER_11: Let me back up and see.
+Speaker SPEAKER_12: Quick question, are we, just for clarification,
+Speaker SPEAKER_12:  By operators, we're talking about actual restaurateurs or restaurant operations, not distributors, correct?
+Speaker SPEAKER_01: Not distributors.
+Speaker SPEAKER_12: So just to give you a balance of the difference between Target Company and Parent Company and how we go to market.
+Speaker SPEAKER_12: It's very different, whereas Parent Company is highly focused on the operator side of the business and very limited to the distributor side.
+Speaker SPEAKER_12: Target Company was the exact opposite.
+Speaker SPEAKER_12:  We were much more focused on the distributor side, less on the operator side.
+Speaker SPEAKER_12: So this Legacy target company CRM was kind of our first foray into starting to get the operators into a system.
+Speaker SPEAKER_12: So it may seem very light in number to you.
+Speaker SPEAKER_12: It's just because we're at the very front end of getting that operator information.
+Speaker SPEAKER_01: Okay, there'll be more basically, but the scope of it right now from migration perspective, let's say if we were to migrate it, we have about a thousand, roughly a thousand operators that we're looking at.
+Speaker SPEAKER_12:  You'd have more distributors and you'd have operators, which would be the exact opposite with InParent Company.
+Speaker SPEAKER_01: Right, right.
+Speaker SPEAKER_01: I think exactly right.
+Speaker SPEAKER_01: So operators are the one where we want to, because food service industry, as you know, I think the operators are difficult compared to it because distributor manage that relationship for most part.
+Speaker SPEAKER_01: OK, that makes sense.
+Speaker SPEAKER_01: OK, so then.
+Speaker SPEAKER_10:  So let's click on Illinois and then go into one of the accounts here.
+Speaker SPEAKER_10: So let's look at Ace Coffee.
+Speaker SPEAKER_10: Actually, let's use an example with one that has a sales call.
+Speaker SPEAKER_10:  OK, so once we get into an operator profile, we can see in this profile tab all the basic information about the operator.
+Speaker SPEAKER_10: So we have priority level, which is the priority that's given to the account.
+Speaker SPEAKER_10: So it could be an A plus because of the volume that they purchased compared to ABC.
+Speaker SPEAKER_10:  subjective up to the user how they want to designate the priority.
+Speaker SPEAKER_01: There's no metrics that define those levels or like A, B, C, what's A+, what's A+.
+Speaker SPEAKER_12: My push has been more the encouragement of just getting information in.
+Speaker SPEAKER_12: How we are evaluated and what is important, what isn't important, we haven't gotten to yet.
+Speaker SPEAKER_01:  That's fair.
+Speaker SPEAKER_01: So so I guess we're not we're using it, but we're not kind of actively saying that, OK, this is this is high.
+Speaker SPEAKER_01: This is medium.
+Speaker SPEAKER_01: This is low kind of thing.
+Speaker SPEAKER_01: Right.
+Speaker SPEAKER_01: I mean, this is more subjective and, you know, for the sales to for the account manager to put that in.
+Speaker SPEAKER_10: Correct.
+Speaker SPEAKER_10: So we have the sales territory that it's a part of.
+Speaker SPEAKER_10: They could change this if needed.
+Speaker SPEAKER_10:  within their own region.
+Speaker SPEAKER_10: So if I was assigned in north central, I would only see the states that fall underneath that.
+Speaker SPEAKER_10: So I could change it to any other state within that scope.
+Speaker SPEAKER_10: We have the relationship manager, so it's who internally within DIMA is assigned to that account.
+Speaker SPEAKER_10: You may also see Lakeland brokers in here as well if I scroll further down.
+Speaker SPEAKER_10: Moving on, we have account name, primary contact,
+Speaker SPEAKER_10:  primary segment, different things you can signify about the operator, what food management company or buying group they work with, all the
+Speaker SPEAKER_10:  local state address information, things like that.
+Speaker SPEAKER_10: All of social media can be filled in here as well.
+Speaker SPEAKER_10: And we can also designate who the preferred distributor is.
+Speaker SPEAKER_10: And this is based on the territory that the operator is in and the distributors within that parallel territory.
+Speaker SPEAKER_10: So we're seeing all of the distributors within Illinois since this operator exists within the Illinois market.
+Speaker SPEAKER_10:  So if they purchase through Cisco.
+Speaker SPEAKER_01: One quick question on the on the data itself, and I know you confirmed it before.
+Speaker SPEAKER_01: This data is we loaded from master data from Target Company before, but it's not coming back and forth between master data and the Salesforce or the CRM, right?
+Speaker SPEAKER_01: Correct.
+Speaker SPEAKER_01: OK, OK, OK, so this is truly the CRM distributor number and even all the other lists that we're looking at.
+Speaker SPEAKER_01: It's all residing within.
+Speaker SPEAKER_01:  the CRM space is not going to your AS400 or ERP.
+Speaker SPEAKER_01: That's correct.
+Speaker SPEAKER_10: So you can signify that for distributor.
+Speaker SPEAKER_10: This is really nice because it ties the opportunities that are connected with this operator through the distributor.
+Speaker SPEAKER_10: So I would be able to go to Cisco Chicago and see all of the operator opportunities that are pulling through that distributor.
+Speaker SPEAKER_10:  Moving on from that, we have contacts.
+Speaker SPEAKER_10: This is a repository for all the contacts for this operator.
+Speaker SPEAKER_10: It's needed when you're entering a sales call, so we'll at least want one for an account that we're actively calling on.
+Speaker SPEAKER_10: Under interactions, we'll be able to see all of the sales calls that took place within the last 12 months, but we could change the time frame back further.
+Speaker SPEAKER_10: This call is planned, I could open it up and see what this call is about.
+Speaker SPEAKER_10:  We have the Purchasing tab, so this is where the opportunities that you're entering in via sales calls, all of the sold, not sold, and active opportunities would fall under here, and as well as on the Opportunities tab.
+Speaker SPEAKER_10: The reason why we have two separate tabs here is because sometimes, depending on the manufacturer, we will process their claims data or maybe their distributor sales data, and that would also fall under the Purchasing tab along with the opportunities.
+Speaker SPEAKER_01:  I'm sorry, the difference between purchasing versus opportunity.
+Speaker SPEAKER_01: Purchasing is something coming transactionally from system versus opportunities?
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_10: Dom is not currently licensing any of our distributor sales analyzers or operator analyzer, but if they were, you would see either claims data purchasing or confirmed distributor purchasing from invoices on the purchasing tab.
+Speaker SPEAKER_10:  Well, the opportunity tab would show all of the opportunities derived from sales calls.
+Speaker SPEAKER_10: So you can think of the purchasing tab more as confirmed purchasing.
+Speaker SPEAKER_10: But again, this doesn't apply to DIMOF.
+Speaker SPEAKER_10: So I'm just.
+Speaker SPEAKER_01: OK, so there's no data right now for the purchasing.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_10: Thank you.
+Speaker SPEAKER_10: We have a notes tab where you can enter any miscellaneous notes for the operator.
+Speaker SPEAKER_10:  and then a files tab as well.
+Speaker SPEAKER_10: So if you had any files specific to an operator, maybe it's a specific pricing agreement, you could attach files to that as well.
+Speaker SPEAKER_10: These two tabs here are just supposed to be used as a way to profile the operator completely and have it so that if someone were to take over this account, they would have all the information readily available to move forward.
+Speaker SPEAKER_01:  I'm sorry I missed that interaction piece again.
+Speaker SPEAKER_01: Interaction was what?
+Speaker SPEAKER_10: Sales calls.
+Speaker SPEAKER_10: All the past sales calls will show up here.
+Speaker SPEAKER_10: In this example, we just have a planned one, but you would see different completed ones in the full history if there are multiple.
+Speaker SPEAKER_01: That's like an activity then in that case, right?
+Speaker SPEAKER_01: You're basically saying calls, any task also get into this interaction piece as well, or do we have a task or just the calls?
+Speaker SPEAKER_10: We have a task option within sales calls, but they're not separate.
+Speaker SPEAKER_01:  Okay, got it.
+Speaker SPEAKER_01: So it's all sales calls, basically, that's what we're saying in the interaction, right?
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_10: All right, now moving on to the distributor portfolio, this is very similar to the operator portfolio, except it houses all of our distributor customers.
+Speaker SPEAKER_10: So it has the same hierarchy, as you can see here.
+Speaker SPEAKER_10: If we wanted to click into Illinois, so we'll be able to see all the distributors within that market.
+Speaker SPEAKER_10:  and let's see if any sales calls here let's do this one okay on the profile tab of the distributor there's not as much options or fields to fill in data for so a lot of it is pretty standard here even the address since it is
+Speaker SPEAKER_10:  We have a mapping team that works on our back end to relate all the operators and distributors to our record for that operator distributor.
+Speaker SPEAKER_10: With distributors, we pull in that address information that we have on file and then lock it in so that it's not editable.
+Speaker SPEAKER_10: But if any of this needed to be changed, you could reach out to us and we would do that, but that's why this field is grayed out.
+Speaker SPEAKER_10: You can't update the distributor name and who
+Speaker SPEAKER_10:  who the account is assigned to as well as the priority, but it's pretty limited beyond that.
+Speaker SPEAKER_10: We have a context tab.
+Speaker SPEAKER_10: Again, this just holds all of our distributor contacts.
+Speaker SPEAKER_10: You'd be able to see them all here.
+Speaker SPEAKER_10: Interactions, we have all the sales calls here.
+Speaker SPEAKER_10: So you can see in the blue is planned and the white is completed.
+Speaker SPEAKER_10: So I could open up in the past call to see what was on those.
+Speaker SPEAKER_10:  And yeah, we have a lot of opportunities here that were sold.
+Speaker SPEAKER_10: So if I go over to the Opportunities tab, I'll be able to see all of those opportunities listed out here.
+Speaker SPEAKER_10: So we have cases, pounds, and a dollar value based on the average case price for that product, as well as a little chart up here kind of totaling everything up.
+Speaker SPEAKER_01:  Going back to Tyler, the product itself, the data, the master data for product, that's kind of driving this pricing and so forth.
+Speaker SPEAKER_01: How frequent are we updating that master data for products?
+Speaker SPEAKER_10: We did an import of average prices before we launched the CRM, but haven't updated since.
+Speaker SPEAKER_01: So let's say if, I guess because this is only pipeline, so this may be off because the pricing may have changed.
+Speaker SPEAKER_01:  since you initially downloaded that list, right?
+Speaker SPEAKER_01: Okay, got it.
+Speaker SPEAKER_10: On the Operators tab, we'd be able to see all of the operators that have Open Kitchen Chicago listed as their primary distributor.
+Speaker SPEAKER_10: And this is where we'd also be able to see
+Speaker SPEAKER_10:  I'm sorry, the number of opportunities that are pulling through that operator and when the last interaction was with that operator.
+Speaker SPEAKER_10: I could click into each one to see each of those sales calls as well.
+Speaker SPEAKER_01: Just to connect the dots, of course, you have the profile, then you have opportunities or context and so forth, sorry, within the profile, you have opportunities.
+Speaker SPEAKER_01: Then interaction and opportunities, are they tied together?
+Speaker SPEAKER_01:  as well.
+Speaker SPEAKER_01: I missed that.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_10: So the sales calls or interactions create and update your opportunities.
+Speaker SPEAKER_10: So if I go into here there's a few different statuses that we have for opportunities.
+Speaker SPEAKER_10: So we have sale no sale follow up.
+Speaker SPEAKER_10: Those are the main ones that I use and follow up is our active opportunity stage.
+Speaker SPEAKER_10:  So what we would do is, let's say it was in the follow-up status.
+Speaker SPEAKER_10: This just means that it's an active opportunity, it's still being worked on.
+Speaker SPEAKER_10: So this would create an opportunity within that opportunities tab, and it would say, okay, we have it at a 50 percent stage, a thousand cases a year, and this is when we expect it to order.
+Speaker SPEAKER_10: So they would just move it throughout that follow-up process until everything is closed out of sale like we have here.
+Speaker SPEAKER_01:  OK, so so truly it's just called details right there.
+Speaker SPEAKER_01: OK, so you got the call date and everything and then you have the opportunity tied right at the bottom.
+Speaker SPEAKER_01: You have the opportunity tied to the call, right?
+Speaker SPEAKER_10: Yeah, so they would.
+Speaker SPEAKER_10: Let's walk through the process from a brand new call just so we can see you how that's created.
+Speaker SPEAKER_10: So let me just create a new call.
+Speaker SPEAKER_10:  So, what I would do is the sales rep would come in here and enter in the call date.
+Speaker SPEAKER_10: So, when did I talk to this customer?
+Speaker SPEAKER_10: Maybe I talked to them on Monday.
+Speaker SPEAKER_10: Follow-up date is when you next plan to talk to this customer.
+Speaker SPEAKER_10: So, I have another meeting on the 16th.
+Speaker SPEAKER_10: We can enter mileage for, you know, odometer on your car if needed, but I don't think Target Company tracks that.
+Speaker SPEAKER_10: I'm going to need a contact in here.
+Speaker SPEAKER_10:  So you'd be able to select all of your contacts that are within the system for this distributor and you can also add new directly from here.
+Speaker SPEAKER_10: So if I didn't talk to Anthony, I could add a new contact and that'll be saved for next time.
+Speaker SPEAKER_10: So once we finish filling out the basic information of the sales call, we'll start adding items to the call and this is what will create and manage your opportunity pipeline.
+Speaker SPEAKER_10: So I could look at a category, let's say cold beverage and search on that.
+Speaker SPEAKER_10:  We can see all of these products within that cold beverage product category.
+Speaker SPEAKER_10: Now, I can click on one of these and click Add Continue.
+Speaker SPEAKER_10: It'll add that item to the call, and I can continue searching for others to add.
+Speaker SPEAKER_10: Let's just add this ranch and barbecue sauce as well.
+Speaker SPEAKER_10: They can also add
+Speaker SPEAKER_10:  items at the category level.
+Speaker SPEAKER_10: So let's say that we knew this distributor was interested in purchasing our gravy, one of our gravy products, but we're not sure which specific SKU they're interested in, we could add the category level.
+Speaker SPEAKER_10: And then, you know, once we have a better idea down the line of which specific SKUs they're interested in, we could convert that category level opportunity into SKU level opportunities.
+Speaker SPEAKER_10:  We have a miscellaneous entry, so this would be the tasks that you mentioned earlier.
+Speaker SPEAKER_10: If you had anything unrelated to a specific opportunity, we could add this miscellaneous entry and they would be able to enter notes about the task.
+Speaker SPEAKER_10: The rest of these add items and favorites.
+Speaker SPEAKER_10: You can favorite products, so they're quick access within this tab here.
+Speaker SPEAKER_10: Then you can also view recent items that you may have viewed within the product library.
+Speaker SPEAKER_10:  One of us recommended is only for manufacturers that were processing the distributor sales data.
+Speaker SPEAKER_10: So this is an applied DIMA, but this would tell me based on the distributor I have selected, what are they currently purchasing based on the last three months of purchasing and what's currently installed.
+Speaker SPEAKER_10:  Once I'm done, I can go back to the Call Details tab and we'll see all the four different items I added to the call, and we'd begin profiling the opportunities.
+Speaker SPEAKER_10: We can say that this one is still an active opportunity.
+Speaker SPEAKER_10: It's an opportunity worth 250 cases a year.
+Speaker SPEAKER_10: We have different sale types.
+Speaker SPEAKER_10: New business signifies that it's brand new business.
+Speaker SPEAKER_10: They haven't purchased it before, not currently buying.
+Speaker SPEAKER_10:  Incremental volume means that they're currently purchasing this product, but we're trying to increase the volume that they're purchasing by 250 cases a year.
+Speaker SPEAKER_10: An existing business is if we were selling them 250 cases a year currently, but we're at risk of losing that business to a competitor.
+Speaker SPEAKER_10: So depending on what you choose here, it'll affect the pipeline and how this volume is represented on reports.
+Speaker SPEAKER_10:  Stage, we have a few different options here.
+Speaker SPEAKER_10: Idea is the beginning stage for the opportunity.
+Speaker SPEAKER_10: This is used when it's not realized as an opportunity yet.
+Speaker SPEAKER_10: Maybe you're pre-planning a call ahead of meeting with a customer.
+Speaker SPEAKER_10: This will keep the volume that we attach to this opportunity out of the pipeline in order to prevent it from being over-inflated if it's a not realized opportunity yet.
+Speaker SPEAKER_10:  But once we move it into one of these active stages down here, that volume would hit the sales pipeline and be available in reports.
+Speaker SPEAKER_10: We have five different stages here, 10, 30, 50, 75, and 99.
+Speaker SPEAKER_10: This 99 percent stage, we were using this as a placeholder when we got a verbal confirmation that
+Speaker SPEAKER_10:  that this opportunity is close one, but the product has not yet shipped yet.
+Speaker SPEAKER_10: So we're using this estimated order date for when we expect the product to ship.
+Speaker SPEAKER_10: And once we get confirmation that the first product has shipped for this customer, we can move this on to a sale.
+Speaker SPEAKER_10:  The other option we have is no sale.
+Speaker SPEAKER_10: So this is just a close lost opportunity.
+Speaker SPEAKER_10: And once we put an item in the no sale status, we'll have to indicate a reason as to why that did not sell.
+Speaker SPEAKER_10: So these are the default ones that we have here.
+Speaker SPEAKER_10: But we could add to this as well if we wanted more options.
+Speaker SPEAKER_01:  And Tyler, you cannot, just to clarify, you are not able to do opportunities or put opportunities without the calls, right?
+Speaker SPEAKER_01: So you have to have called for the opportunity?
+Speaker SPEAKER_01: Correct, yep.
+Speaker SPEAKER_01: Okay, that makes sense.
+Speaker SPEAKER_01: So truly in the, maybe I missed it, when you went in the opportunity, was there add opportunity button there or no?
+Speaker SPEAKER_01:  I guess it's only view, right?
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_10: So it's true interaction.
+Speaker SPEAKER_10: It might be there for me, but that's because I'm an admin, but everyone else wouldn't have it.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: That was what was driving me.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: All right.
+Speaker SPEAKER_01: So I think that makes sense.
+Speaker SPEAKER_01: And then objectives and all this stuff, is there like a planning piece to this as well through the interaction?
+Speaker SPEAKER_01: For the objective piece here?
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_10: This objective piece is relating to our objective planning and objective dashboard tools.
+Speaker SPEAKER_10:  So, it's ways that we can group a sales campaign together and push leads out to sales reps.
+Speaker SPEAKER_10: So, for example, I think we have, do we have NRA show leads in here potentially?
+Speaker SPEAKER_10: Let's take a look at this.
+Speaker SPEAKER_10: So, if I go into objective dashboard, which is what the sales team would go into,
+Speaker SPEAKER_10:  they would be able to see, it would be specific to which sub-objectives are assigned to them, so they wouldn't see this full list here, but they could go into one of these sub-objectives and they would see, as Trevor, I would see these three targets are assigned to me, so I'd go in here and take action on the call.
+Speaker SPEAKER_10: So it looks like we have items on here, but
+Speaker SPEAKER_10:  Yeah, so Target Company sets these objectives up according to, you know, however they want.
+Speaker SPEAKER_10: We can do it.
+Speaker SPEAKER_10: We've had clients do this for, you know, NRA show leads, for like new product launches.
+Speaker SPEAKER_10: If you want to key in on just a specific group of targets, you're able to more specifically report on that using this objective planning tool.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: So this is kind of going into the bucket of account planning.
+Speaker SPEAKER_01:  Just to clarify, because we have account planning just to put the things together.
+Speaker SPEAKER_01: Account planning and this is the opportunity that ties to the account planning from the objective perspective.
+Speaker SPEAKER_01: You're putting objectives first, which is part of the planning, and then you tie all that planning.
+Speaker SPEAKER_01: Let's say if it's a trade show or whatever that may be.
+Speaker SPEAKER_01: Then you put in the planning and then you tie all the opportunity to the planning piece.
+Speaker SPEAKER_10:  Yep, so it'll create the sales call where the rep would go in there and then create and manage their opportunities from there.
+Speaker SPEAKER_10: Just go through the normal sales call process.
+Speaker SPEAKER_01: So target is basically, again, just to clarify, the targets are
+Speaker SPEAKER_01:  Are they just same as accounts?
+Speaker SPEAKER_01: Are they as well?
+Speaker SPEAKER_01: These are accounts, right?
+Speaker SPEAKER_01: When you set target name?
+Speaker SPEAKER_10: Yeah, these are accounts and sales calls.
+Speaker SPEAKER_10: So you can see Osborne Brothers is the account name and then this whole line here is a sales call.
+Speaker SPEAKER_10: So the call day is 8-1 and it's planned.
+Speaker SPEAKER_10: So I can go in here and just open up the sales call and move on from here.
+Speaker SPEAKER_01: Okay, got it.
+Speaker SPEAKER_01: So truly you have
+Speaker SPEAKER_01:  Objective planning, you have accounts tied to it and then the call that's at the detail level and then opportunity is probably the lowest.
+Speaker SPEAKER_01: Opportunity item is the lowest, right?
+Speaker SPEAKER_10: Yeah, correct.
+Speaker SPEAKER_10: Yeah, so it's kind of that hierarchy there.
+Speaker SPEAKER_10: Objective, operator, sales call, opportunity.
+Speaker SPEAKER_01:  Okay.
+Speaker SPEAKER_01: All right.
+Speaker SPEAKER_01: I think this is helpful.
+Speaker SPEAKER_01: Yep.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: Good.
+Speaker SPEAKER_01: And I'm sure because these are standard objects from Legacy target company CRM, you have documentation on that, right, Tyler?
+Speaker SPEAKER_01: Like if you were to just look at all the different objects that are available, you know, and then how it connects and everything, do you have the documentation from Legacy target company CRM?
+Speaker SPEAKER_01: I'm not sure what you mean by that.
+Speaker SPEAKER_01:  Like just, you know, from your CRM perspective, we're more against CRM is the most urgent priority at this point.
+Speaker SPEAKER_01: So if you were to look at CRM, do you have the documentation of like, you know, what we were looking at, you know, operator, distributor, planning, opportunity, interaction, all those different objects that we looked at, contacts?
+Speaker SPEAKER_10: Yeah, we can pull all sorts of reports for those.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: Like when I mean documentation is like from Legacy target company CRM, these, you know, standard CRM objects,
+Speaker SPEAKER_01:  from tell us that these are the standard objects and this is what it's supposed to hold.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: So we'd love to kind of have that documentation as well as a follow-up.
+Speaker SPEAKER_01: So this way we can then refer back to it like all those different objects that we're looking at and try to map it out.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: Perfect.
+Speaker SPEAKER_10: All right.
+Speaker SPEAKER_10:  So we went through sales calls a little bit within through the distributor operator portfolio, but we also have a sales call dashboard where reps go in and see all the sales calls that are assigned to them or that are planned.
+Speaker SPEAKER_10: So.
+Speaker SPEAKER_10:  If I go to this grid view, it's a lot easier to see through a calendar breakdown.
+Speaker SPEAKER_10: We can see all of the sales calls.
+Speaker SPEAKER_10: This is for all reps, because since I have full visibility, I'm seeing everything.
+Speaker SPEAKER_10: So we can see all of the sales calls that are in here.
+Speaker SPEAKER_10: And over here on the right-hand side, we can see unscheduled calls.
+Speaker SPEAKER_10:  and the ones with T next to it indicates that it's part of the objectives.
+Speaker SPEAKER_10: If I hover over it, it says that this is part of the gourmet table targets objective, and it tells me how many days left are in that objective.
+Speaker SPEAKER_10: So as a wrap, I can come in here and drag and drop this sales call into a date that I know I'm going to contact them, and then enter the sales calls, update the opportunities, and continue on that sales call process until all the opportunities are either close one or close lost.
+Speaker SPEAKER_10:  So we can see a breakdown per week.
+Speaker SPEAKER_10: We can see all of the open sales calls.
+Speaker SPEAKER_10: The blue indicates that it's planned, meaning there's still action need to be taking place for that.
+Speaker SPEAKER_10: And then white means that it's completed.
+Speaker SPEAKER_10: You can see over here as well, it says completed.
+Speaker SPEAKER_10: So that means that sales call is finished.
+Speaker SPEAKER_10: The red indicates that it's past due, meaning we said we were going to call on Ted's Fish Fry on August 21st, but this call is still planned.
+Speaker SPEAKER_10: So we consider that a past due sales call.
+Speaker SPEAKER_01:  And just so that from the call perspective, let's say if you are going to customer and the opportunity, you did the demo, whatnot, and the next step is sample and whatnot, is there like a process flow?
+Speaker SPEAKER_01: Like, okay, you know what, this is first step, second step, third step kind of thing.
+Speaker SPEAKER_01: If you want to see the call flow itself.
+Speaker SPEAKER_10:  So what the rep would do if they had an opportunity where samples were requested, they could come in here, they would add the item onto the call.
+Speaker SPEAKER_10: Let me just, this is an example.
+Speaker SPEAKER_10: So we would put it in the follow-up stage, meaning that it's an active opportunity, enter in the case volume,
+Speaker SPEAKER_10:  And then over here we have a sampled status.
+Speaker SPEAKER_10: So you can say product not sampled, sampled this call, or a sample was requested.
+Speaker SPEAKER_10: And then we also have active stages within here.
+Speaker SPEAKER_10: So maybe internal alignment involves the sample ordering process, and that would be a stage that applies to that.
+Speaker SPEAKER_01: Right.
+Speaker SPEAKER_01: So let's say you got the internal alignment in the first, but then
+Speaker SPEAKER_01:  There's a follow-up after the sample.
+Speaker SPEAKER_01: Are you going to put another call for that, or are you going to use the same call?
+Speaker SPEAKER_10: So you would put it in a follow-up date, and this would automatically create another call based on the date that you have placed here.
+Speaker SPEAKER_10:  And it would also transfer over all of the opportunities that are in this follow-up status.
+Speaker SPEAKER_10: So anything that is marked as sold or not sold, since it's closed, closed one or closed lost, it no longer needs to be updated.
+Speaker SPEAKER_10: So we would only pull over just the active opportunities in the follow-up status.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_01: So basically the call, you get a call, opportunity then resides with the call, with the next call and the next call and whatnot.
+Speaker SPEAKER_01: So let's say you could have four calls
+Speaker SPEAKER_01:  tied to an opportunity, right?
+Speaker SPEAKER_01: And then you'll eventually be able to close it.
+Speaker SPEAKER_01: So you can see, I guess you probably have analytics or reporting that shows number of calls that it took for opportunity to close, right?
+Speaker SPEAKER_10: Okay, got it.
+Speaker SPEAKER_10: So that's about it for the sales call piece.
+Speaker SPEAKER_10: Moving on from that, this is where we get to see a lot of the analytics that we have in place.
+Speaker SPEAKER_10:  So within Insights 360, we have a few different options here.
+Speaker SPEAKER_10: So this dashboard, we have various different dashboard widgets that a sales rep could add to their view.
+Speaker SPEAKER_10: So I added all the widgets here, but if I wanted to, I could condense this page to only have maybe these first four widgets.
+Speaker SPEAKER_10:  I could click at selected widgets and I'll have that in my view.
+Speaker SPEAKER_10: I can create different views so I can have one for, um, filtered for the Northeast.
+Speaker SPEAKER_10: I can have one filtered for, you know, Southwest, whatever it may be.
+Speaker SPEAKER_10: I can have different, um,
+Speaker SPEAKER_10:  widgets in here, depending on the needs for that specific view.
+Speaker SPEAKER_10: And you can also share different views with other users as well.
+Speaker SPEAKER_10: So if I was a manager of the Northeast and I was managing people underneath me, I'd maybe want to set up specific views and share that with them so they would be able to see exactly what I want them to do.
+Speaker SPEAKER_10:  But we have a few different widgets on here.
+Speaker SPEAKER_10: Opportunity summary looks at your total pipeline, so we can see how many active opportunities we have, as well as past due, at risk, sold, retained, lost, and no sale.
+Speaker SPEAKER_10: You can see the total number of opportunities as well as the volume that represents and the impact it has for this year based on the estimated order date that is being put in for those opportunities.
+Speaker SPEAKER_01:  Only thing that I'm seeing, I'm not seeing dollars, so I'm only seeing cases.
+Speaker SPEAKER_01: Is that because we don't have the, we don't get to the dollar piece, or is it just, you know, we're focused on the case?
+Speaker SPEAKER_10: No, you can filter each of these widgets, and this one actually does have the option to change the unit measures to dollars.
+Speaker SPEAKER_10: So if I click apply, all of that will change to dollars.
+Speaker SPEAKER_10: Got it, okay.
+Speaker SPEAKER_01: All right, so I think that that's, there's your, okay, and then you got the top accounts and whatnot.
+Speaker SPEAKER_01: Okay, so these are different,
+Speaker SPEAKER_01:  Pipeline slash, right, I'm just looking at objectives in there too.
+Speaker SPEAKER_01: Objective status and top operator wins, okay.
+Speaker SPEAKER_01: And is this the, so basically this is not the homepage view, right, for the sale, but they actually can look at market insights to get to that point, right?
+Speaker SPEAKER_01: Yep.
+Speaker SPEAKER_10:  Yeah.
+Speaker SPEAKER_10: This is just like all other aspects of the CRM.
+Speaker SPEAKER_10: It is scoped to the salesperson's responsibilities, so they'd only see what territories apply to them.
+Speaker SPEAKER_10: Got it.
+Speaker SPEAKER_10: Okay.
+Speaker SPEAKER_10: We also have an opportunity and interaction analyzer, and these widgets tie nicely into that as well.
+Speaker SPEAKER_10: What I could do if I wanted to see
+Speaker SPEAKER_10:  Let's see all past due opportunities.
+Speaker SPEAKER_10: This past due opportunity widget is just telling us based on the estimated order date, which opportunities are past due.
+Speaker SPEAKER_10: If we have an opportunity that is active and that estimated order date is in the past, we consider that a past due opportunity.
+Speaker SPEAKER_10: What I could do is come in here and click on this graph here.
+Speaker SPEAKER_10: We have 542,000 cases of opportunities
+Speaker SPEAKER_10:  that are past due in the 10% stage.
+Speaker SPEAKER_10: I could click on that and it would automatically filter the opportunity analyzer for all of those opportunities.
+Speaker SPEAKER_10: It's actually showing all of the past due opportunities, not just the 10%.
+Speaker SPEAKER_01: Got it.
+Speaker SPEAKER_01: And just to clarify, this is, and you mentioned it, I think, just want to confirm.
+Speaker SPEAKER_01: So if I'm a user, like if I'm a salesman, I'm only seeing mine, right?
+Speaker SPEAKER_01: So I'm not seeing the entire thing like you are right now, right?
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_01: Okay, got it.
+Speaker SPEAKER_10:  If I click Reset All, we'll go back to the standard view for this.
+Speaker SPEAKER_10: This is the Opportunity Analyzer.
+Speaker SPEAKER_10: This is showing us all of the opportunities based on date range that we have.
+Speaker SPEAKER_10: All of the opportunity that are entered within the system that may be close one, close loss are currently being worked on.
+Speaker SPEAKER_10: If I go into this filter piece here, this is where we can start filtering all of the sales data, slicing and dicing it however we need.
+Speaker SPEAKER_10:  If we want to only see active opportunities, we could click off these stages here and search.
+Speaker SPEAKER_10: And now we can see a total of all of our active opportunities for this year.
+Speaker SPEAKER_10: And we get a nice total at the bottom as well.
+Speaker SPEAKER_10: We can drag and drop all these columns to get a specific order that we want.
+Speaker SPEAKER_10: We can also add in different columns as well.
+Speaker SPEAKER_10: So we can see the age of the opportunity, how old,
+Speaker SPEAKER_10:  The opportunity is when it was created.
+Speaker SPEAKER_10: You can see the GPO that may be associated with the operator.
+Speaker SPEAKER_10: Also, the sale rep on there, etc.
+Speaker SPEAKER_10: We can set up this opportunity analyzer exactly how we want, and they have the option to save views as well.
+Speaker SPEAKER_10: That way, next time that we come in here, we can just select the save view and see this exact dashboard view that we set up just now.
+Speaker SPEAKER_10:  We also have the option to export to Excel.
+Speaker SPEAKER_10: So if I click on this button, it's going to say, export 603 records.
+Speaker SPEAKER_10: So we have 603 opportunities within the parameters that we set up.
+Speaker SPEAKER_10: And I can click Export, and it'll download that file right up here.
+Speaker SPEAKER_10: So again, the Opportunity Analyzer is looking at the opportunities created from sales calls.
+Speaker SPEAKER_10:  and the interaction analyzer is looking at the sales calls as a whole.
+Speaker SPEAKER_10: So if you're not so interested in the details of the opportunities that are being created from the calls, and you're just more interested at looking at the total interactions that the sales team is having with customers, you can look here as well.
+Speaker SPEAKER_10: So this is just showing us the customer, the call date, if the call is completed, and then the opportunity volume within that call.
+Speaker SPEAKER_10:  Again, just like the opportunity analyzer, you can bring in various other columns.
+Speaker SPEAKER_10: So if I want to bring in this year case dollar and pounds, I could do that as well.
+Speaker SPEAKER_10: So we're seeing that this year impact for all three of those metrics.
+Speaker SPEAKER_01: And Tyler, just to confirm, these are the reports, right?
+Speaker SPEAKER_01: Everything is in this inside, right?
+Speaker SPEAKER_01: So we don't have reports outside this domain, right?
+Speaker SPEAKER_01: Like there's dashboard opportunity interaction, right?
+Speaker SPEAKER_01: Those are the three big buckets and we have reports within that, right?
+Speaker SPEAKER_10:  We do have an additional report center, which is more designed for automated reports.
+Speaker SPEAKER_10: So we can set up reports and have them emailed out at a regular basis.
+Speaker SPEAKER_10:  Let me just load up this load.
+Speaker SPEAKER_10: We have an opportunity list report that's very similar to the Opportunity Analyzer that we've just looked at within Insights 360.
+Speaker SPEAKER_10: But this way, it's a little bit more automated and I don't have to go in to Insights 360 to see that data.
+Speaker SPEAKER_10: I could just set this up so I receive the report every week.
+Speaker SPEAKER_10: But we have a few different reports available here.
+Speaker SPEAKER_10: Sales Call Activities, more like our inner option.
+Speaker SPEAKER_10:  um our interaction analyzer so it'll show more it's more focused on um you know what activity is being made by the sales reps uh and there's different things um such as you know sales rep responsibility report which shows you know all the all the things that are being worked on by a specific sales rep different things like that opportunity executive summary report is um are like very nice looking report that um
+Speaker SPEAKER_10:  have a bunch of graphs and things like that that is typically used for a high-level summary.
+Speaker SPEAKER_09: Is there any analytics of report usage?
+Speaker SPEAKER_09: Which ones are being viewed?
+Speaker SPEAKER_10: Yes, we have a report utilization report, so we have a report that you can run with that.
+Speaker SPEAKER_06: It's a great question.
+Speaker SPEAKER_06: I'd be curious to see that too.
+Speaker SPEAKER_10: Yeah.
+Speaker SPEAKER_06: Then Garrett, do you want to speak to what you do in terms of reporting?
+Speaker SPEAKER_08:  Yeah, sure.
+Speaker SPEAKER_08: So on a monthly basis, we really track, or I call it pipeline activity.
+Speaker SPEAKER_08: So what I'm doing is I'm just assembling every opportunity from every rep.
+Speaker SPEAKER_08: And it's basically giving a breakdown of what Tyler was showing on that Insights 360 dashboard.
+Speaker SPEAKER_08: And so my first check on that one is, I think, on the cases, he was sitting somewhere around 3 million cases.
+Speaker SPEAKER_08:  I want to make sure that the report I pull in, which is basically I assemble it ad hoc, and I'm just making sure that my data aligns with these aggregate numbers here, both in cases and dollars.
+Speaker SPEAKER_08: Then I break that down into, I guess, just a hit list of sorts.
+Speaker SPEAKER_08: That way, when we're looking at and we discuss pipeline activity,
+Speaker SPEAKER_08:  the big hitters or the more visible ones, we want to make sure that number one, that's visible here in Legacy target company CRM, but then also we have it as a discussion point for our monthly commercialization calls.
+Speaker SPEAKER_08: But that is the data that I'm assembling.
+Speaker SPEAKER_08: It's basically a detailed view of these boxes that are in that opportunity summary right there.
+Speaker SPEAKER_08: And it's just something that
+Speaker SPEAKER_08:  The simplicity of it is, since I need to look at it for the entire company, I don't really need to worry too much about filters.
+Speaker SPEAKER_08: I just need to take a look at making sure that I'm pulling in the appropriate fields in the way of dollars, cases, operators.
+Speaker SPEAKER_01: This is more to align with the product commercialization process that you own basically.
+Speaker SPEAKER_08:  Not so much the commercialization process as it is our visibility to pipeline.
+Speaker SPEAKER_08: So a lot of times, and there's some crossover there, don't get me wrong.
+Speaker SPEAKER_08: But a lot of this is we may not necessarily have launched something in PIB, so we're not necessarily looking at it from a commercialization activity, but it's still something that we want to make sure that we're discussing at least on a high level from account to account.
+Speaker SPEAKER_01:  And capacity, right, that you want to make sure that you have capacity to take on.
+Speaker SPEAKER_01: Yes, yes.
+Speaker SPEAKER_06: Yeah, so trying to make sure we have a healthy pipeline of sales activity, but then yes, correct, capacity.
+Speaker SPEAKER_06: And we talk about kind of what are the status of those big projects, what are the next steps, make sure that we're prepared to deliver all that.
+Speaker SPEAKER_01: Okay, so truly these are all the reports that are embedded within the Legacy target company CRM, right, that we're kind of leveraging.
+Speaker SPEAKER_01:  to look at the pipelines, looking at interactions, and activity and opportunity, whatnot.
+Speaker SPEAKER_01: Now from the manager's perspective, like if I'm, let's say if I'm the manager managing, you know, account managers, if you will, how am I looking at that?
+Speaker SPEAKER_01: Is it like I'm looking at the interaction, I'm looking at the pipeline?
+Speaker SPEAKER_01: I mean, what am I looking for as an account manager, or as not account, but as a manager of the account manager, as well as account manager, both of them?
+Speaker SPEAKER_10:  Is that a question for me here?
+Speaker SPEAKER_01: Yeah, like from reporting perspective, is there like certain report more than others like Garrett uses this pipeline piece right for the account managers and the manager of the account managers?
+Speaker SPEAKER_01: Are they using something specific to manage their teams?
+Speaker SPEAKER_01: As well as manage their business.
+Speaker SPEAKER_10:  Yeah, it just might be a combination of these widgets that are here.
+Speaker SPEAKER_10: Because if I was a manager and I had account managers beneath me, I would be able to see everything within my region and all the activity that's going on within that.
+Speaker SPEAKER_10: So I'd be able to see everything that's going on in the sales rep that I manage.
+Speaker SPEAKER_10: So they would use the same reports.
+Speaker SPEAKER_10: It's all scoped so that we can view things in that way.
+Speaker SPEAKER_06: And then Peter probably has the best perspective on that.
+Speaker SPEAKER_06:  unfortunately he's not here, but Tyler, correct me if this is wrong, Peter really set up those objectives in here, right?
+Speaker SPEAKER_06: So I think that's probably part of what he's looking at is the objectives that the VPs established for their teams.
+Speaker SPEAKER_06: How are we performing against those?
+Speaker SPEAKER_01: And I know we have only three minutes, Francisco and Ning, any questions you may have that we haven't addressed?
+Speaker SPEAKER_07:  Got a question to follow up on that objective.
+Speaker SPEAKER_07: Looking at that sales call, sales call dashboard.
+Speaker SPEAKER_07: So those are actually calls driven to create opportunity.
+Speaker SPEAKER_07: But the question is the call, the originator of the call planning is driven by based on a lot of that was saying the VPS objective planning.
+Speaker SPEAKER_07: To try to see how they'll call put on the calendar schedule on the calendar.
+Speaker SPEAKER_10:  Yeah, that's one way that sales calls can be entered in.
+Speaker SPEAKER_10: So they can be prescribed targets or the sales team could come in here and enter a sales call themselves.
+Speaker SPEAKER_10: So if they just talk to a client outside of an objective, they could just enter a sales call here and create that.
+Speaker SPEAKER_10: And then they would create further planned calls until all of their opportunities are close won or close lost.
+Speaker SPEAKER_07:  Okay, so it's, it can be part of the planning from objective from VP or whoever is managing that.
+Speaker SPEAKER_07: Also, it came from salesperson owner accounts can do ad hoc, plug into the plug into the calendar, or the calls that can turn into opportunity.
+Speaker SPEAKER_07: The second question, probably last question I have is to if we are to single out each opportunity and make unique
+Speaker SPEAKER_07:  In your system, you have to tie to a call.
+Speaker SPEAKER_07: You can't just single out opportunities, say 7-11 by May 10 call, May 10 opportunity.
+Speaker SPEAKER_07: How do you make the opportunity unique?
+Speaker SPEAKER_10: Yeah, you can make that.
+Speaker SPEAKER_10: Those opportunities are unique, and I think they even have their own unique ID number.
+Speaker SPEAKER_10: So, like, let's say, for example, let's look at a customer piece.
+Speaker SPEAKER_11:  Let's look at, let's go to example.
+Speaker SPEAKER_11: Okay, let's do.
+Speaker SPEAKER_10:  So Gold Star Foods, we can see that we have a few different opportunities in here for them.
+Speaker SPEAKER_10: And they're all separated based on their individual SKUs.
+Speaker SPEAKER_10: And they all have their volume tied to that as well.
+Speaker SPEAKER_10: So they're all individually separate.
+Speaker SPEAKER_10: They could be on different calls as well.
+Speaker SPEAKER_10: So it doesn't all need to be on the same call.
+Speaker SPEAKER_10: So you can separate the opportunities out from the sales call.
+Speaker SPEAKER_07:  So are you saying each skew will have its own opportunity?
+Speaker SPEAKER_07: There is not going to be a combined option combined skew on single opportunity.
+Speaker SPEAKER_07: Yeah, that's correct, yeah.
+Speaker SPEAKER_01: OK, so you don't have.
+Speaker SPEAKER_01: I think that's a good question thing, so I I missed that.
+Speaker SPEAKER_01: So you you don't have.
+Speaker SPEAKER_01: Basically you have the opportunity truly is opportunity item because that's you know you cannot have multiple items for for a single opportunity, right?
+Speaker SPEAKER_11:  Uh, yes, yeah, right?
+Speaker SPEAKER_01: So that's like the lowest level where you actually going down to the skewed level for a given opportunity.
+Speaker SPEAKER_01: So if you have a different item, then it would be a different opportunity.
+Speaker SPEAKER_01: Yeah, it's the same sales call, but different different opportunity.
+Speaker SPEAKER_01: Basically, yeah.
+Speaker SPEAKER_01: OK, alright, and one last question.
+Speaker SPEAKER_01: I know we're on time.
+Speaker SPEAKER_01: The master data again going about good master data is crucial.
+Speaker SPEAKER_01: The IDs for distributed operators
+Speaker SPEAKER_01:  We know that it's been created.
+Speaker SPEAKER_01: We're not going to put in the legacy, but they did come from the initial ERP.
+Speaker SPEAKER_01: So are they same as ERP as far as numbers go?
+Speaker SPEAKER_01: Like let's say if a distributor XYZ, they are coming from the ERP initially, right?
+Speaker SPEAKER_01: So those IDs are there, especially for distributors, right?
+Speaker SPEAKER_10: Yeah, they should be, right?
+Speaker SPEAKER_10: I mean, so I'm going to dive in from that, but.
+Speaker SPEAKER_10: OK.
+Speaker SPEAKER_00: I mean, we did an upload, you know, from our system once, but you know,
+Speaker SPEAKER_00:  And we can do that, right?
+Speaker SPEAKER_01: We can do a comparison, right?
+Speaker SPEAKER_01: If needed to see how many are missing from between the two, right?
+Speaker SPEAKER_01: Between the ERP and this, you know, Target Company Salesforce or sales enabled tool.
+Speaker SPEAKER_01: Yes.
+Speaker SPEAKER_01: Right.
+Speaker SPEAKER_01: So we can do a comparison afterwards.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01:  All right, I mean, I guess the next two action items then, Tyler, is that if he can get the documentation, right, from Legacy target company CRM on these objects, if you can share that.
+Speaker SPEAKER_01: And is there a way that we can access the staging site just so that we can understand all the nuances and capabilities?
+Speaker SPEAKER_10: No, the dev system is strictly internal.
+Speaker SPEAKER_01: Okay.
+Speaker SPEAKER_01: So there's no way we can access it just to play it around and make sure that we understand all the nuances?
+Speaker SPEAKER_01:  I just want to see how can we get to like, other than the recording, we want to, you know, have some kind of, you know, actual live system that we can work with.
+Speaker SPEAKER_01: So this way we can understand all the key points here.
+Speaker SPEAKER_10: Yeah, we could create, you know, a little test territory within here and give you access to that and enter sales calls within there.
+Speaker SPEAKER_10: So if you wanted to go on yourself, we can give you access to the, you know, the live system.
+Speaker SPEAKER_01:  That's fine.
+Speaker SPEAKER_01: So I guess the live system, we can do it, but we'll have a territory, so it's not going to mess around anything, right, from the perspective.
+Speaker SPEAKER_01: We want to make sure we're not disrupting anything that's currently going on.
+Speaker SPEAKER_10: Yeah, we can create a new territory, new local market, and have it test.
+Speaker SPEAKER_10: We would just want to check in on that regularly to make sure that it's not over inflating the pipeline if you are entering opportunities.
+Speaker SPEAKER_10: But other than that,
+Speaker SPEAKER_09:  Is there any concept of a read-only account or anything like that that we could do?
+Speaker SPEAKER_10: Yeah, there is read-only.
+Speaker SPEAKER_10: We could set up read-only permissions that would allow it so that a user, if they had access to Illinois, they couldn't edit any information about it.
+Speaker SPEAKER_01: Let's start with read-only then, initially.
+Speaker SPEAKER_01: Like I said, we don't want to create any pipelines or anything that could disrupt your analysis and reporting.
+Speaker SPEAKER_01: We want to just look at it for now.
+Speaker SPEAKER_10:  And that documentation that you're looking for, are you looking for a list of all of the various, so for example, all of the fields within the operator portfolio?
+Speaker SPEAKER_01: What exactly are you looking for?
+Speaker SPEAKER_01: Yeah, so standard Legacy target company CRM, because this is a Legacy target company CRM solution, so I'm assuming because any big solution, the package solution that's being sold,
+Speaker SPEAKER_01:  has the objects that you have, like these are the account object, this is the interaction object, this is the opportunity object.
+Speaker SPEAKER_01: So just want to make sure we don't miss anything.
+Speaker SPEAKER_01: Thank you, Jenna.
+Speaker SPEAKER_01: So yeah, I mean, that's all we're looking from the documentation perspective and access, right?
+Speaker SPEAKER_01: The read-only access for Ning, for Francisco and myself, because we would love to kind of like just understand when we look at it to make sure that we're capturing the picture correctly.
+Speaker UNKNOWN:  Okay.
+Speaker SPEAKER_01: Awesome.
+Speaker SPEAKER_01: But it has been very, very, very helpful.
+Speaker SPEAKER_01: Thank you so much for your time.
+Speaker SPEAKER_01: Yeah.
+Speaker SPEAKER_01: Thanks everyone.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_01: Thank you.
+Speaker SPEAKER_01: Thank you, Arlette.
+Speaker SPEAKER_01: Appreciate it.
+Speaker SPEAKER_01: Thanks.
+Speaker SPEAKER_01: Take care.
+Speaker SPEAKER_01: Bye.
+Speaker SPEAKER_00: Thank you.
+Speaker SPEAKER_00: Bye.
+

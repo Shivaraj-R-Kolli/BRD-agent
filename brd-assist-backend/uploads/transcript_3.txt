@@ -1,0 +1,24 @@
+Transcript 3: Supply Lead, Model Builders, and Demand Analyst
+
+Supply Lead:  
+"Now that we’re on track to have the demand data integrated, our focus shifts to balancing demand and supply. The key is to analyze variances comprehensively—are we overestimating demand, or are supply constraints limiting fulfillment?"
+
+Model Builder 1:  
+"To facilitate this, I propose creating a variance analysis dashboard that compares demand forecasts against available supply, incorporating safety stock levels, lead times, and capacity constraints. We can set up alerts for when demand exceeds supply by a certain threshold."
+
+Model Builder 2:  
+"Yes, and integrating capacity data from our manufacturing and logistics systems will give us a realistic picture. For example, if demand spikes for Product Y in a specific region, we need to assess whether our current capacity allows for timely fulfillment or if we need contingency plans."
+
+Demand Analyst:  
+"From my side, I can provide insights into demand drivers. For example, if demand variance correlates with marketing campaigns or seasonal events, we can refine our forecast models accordingly. Also, I can help identify anomalies—like sudden demand surges—that might be due to data errors or unusual market events."
+
+Supply Lead:  
+"Excellent. We should also factor in external constraints—such as supplier lead times, transportation delays, and inventory holding costs—so we can develop realistic supply response scenarios."
+
+Model Builders:  
+"Agreed. Our dashboards will include what-if scenarios, allowing us to test different supply adjustments—like increasing safety stocks or expediting shipments—and see their impact on demand fulfillment."
+
+Demand Analyst:  
+"Furthermore, I suggest we establish a regular review cadence—say, weekly or bi-weekly—to monitor demand-supply gaps, especially for high-variance SKUs. This will help us react proactively rather than reactively."
+
+

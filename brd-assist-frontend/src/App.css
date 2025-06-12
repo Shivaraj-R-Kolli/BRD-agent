@@ -1,0 +1,11 @@
+.project-management {
+  display: flex;
+  height: 100vh;
+  background-color: #f9fafb;
+}
+
+@media (max-width: 768px) {
+  .project-management {
+    flex-direction: column;
+  }
+}
