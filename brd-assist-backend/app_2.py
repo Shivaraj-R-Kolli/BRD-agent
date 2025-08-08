@@ -40,8 +40,10 @@ os.environ["OPEN_API_VERSION"] = "2023-09-01-preview"
 # pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 app = Flask(__name__)
 CORS(app, resources={
-    r"/upload*": {"origins": ["http://localhost:3001","https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net"]},
-    r"/pdfs/*": {"origins": ["http://localhost:3001","https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net/"]}
+    r"/update-prompts": {"origins": ["http://localhost:3000", "https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net"]},
+    r"/upload*": {"origins": ["http://localhost:3000","https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net"]},
+    r"/pdfs/*": {"origins": ["http://localhost:3000","https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net/"]},
+    r"/generated-prompts*": {"origins": ["http://localhost:3000","https://brdgene-ath0g6hcd8atcegr.eastus-01.azurewebsites.net"]}
 })
 UPLOAD_FOLDER = 'uploads'
 app.config['UPLOAD_FOLDER']= UPLOAD_FOLDER
@@ -164,8 +166,12 @@ def extract_text_from_docx(docx_path):
 
 
 def extract_text_from_txt(txt_path):
-    with open(txt_path, 'r', encoding='utf-8') as file:
-        return file.read()
+    try:
+        with open(txt_path, 'r', encoding='utf-8') as file:
+            return file.read()
+    except UnicodeDecodeError:
+        with open(txt_path, 'r', encoding='latin-1') as file:
+            return file.read()
 
 
 def get_pdf_to_text(pdf_path):
@@ -298,7 +304,7 @@ Helpful answer:
 
 def get_model():
     llm = ChatOpenAI(engine="gpt-4o-mini",model_name="gpt-4o-mini",
-                    temperature = 0.01)
+                    temperature = 0.01,seed=42)
     return llm
 
 def get_prompts_brd():
@@ -374,6 +380,12 @@ def home():
     return "IG-demo"
 
 @app.route('/test1')
+def test1():
+    # Example usage for testing
+    # files = {"file0": "Config_files/project charter 2.docx", ...}
+    # result = main(files)
+    return "Test endpoint. Use /upload to process files."
+
 def main(file_paths):
     # return 'ig'
     try:
@@ -607,59 +619,48 @@ def preprocess_summary(summary):
 
 #u=main()
 
-"""
-@app.route('/upload', methods=['POST'])
-def upload_file() -> object:
-
-    ## Inputs are 3 - 1.Project Name, 2. Content, 3. List of documents
-    ##
-    print("hello")
-    main()
-    #request is front end parameter
-    # it has files
-    if 'doc1' not in request.files:
-        return jsonify({'error': 'No file'}), 400
-    print(request.files)
-
-    #doc 1... docN are keys whose values are documents
-    brdpdf_file = request.files['doc1']  # Get the uploaded PDF file
-    solpdf_file=request.files['doc2']
-
-    if brdpdf_file.filename == '':
-        return jsonify({'error': 'No file selected'}), 400
-
-    #store filenames of the docs extracted
-    brdfilename = secure_filename(brdpdf_file.filename)
-    solfilename = secure_filename(solpdf_file.filename)
-
-    #create file paths of the document extracted
-    brdpdf_file_path = os.path.join(app.config['UPLOAD_FOLDER'], brdfilename)
-    solpdf_file_path = os.path.join(app.config['UPLOAD_FOLDER'], solfilename)
-
-    #Then save the documents to the respected paths
-    brdpdf_file.save(brdpdf_file_path)
-    solpdf_file.save(solpdf_file_path)
-
-    # Extract entities from the saved PDF file
-    extracted_entities = main(brdpdf_file_path,solpdf_file_path) ## do this for n documents
-    extracted_entities['brdPdf_name'] = brdfilename
-    extracted_entities['solPdf_name'] = solfilename
-    # if 'Summary' in extracted_entities:
-    #     try:
-    #         # Preprocess the summary to ensure it is valid JSON
-    #         processed_summary = preprocess_summary(extracted_entities['Summary'])
-    #         # Convert the processed summary to JSON
-    #         json_summary = json.loads(processed_summary)
-    #         extracted_entities['Summary'] = json_summary
-    #     except (json.JSONDecodeError, TypeError) as e:
-    #         return jsonify({'error': 'Invalid JSON format in Summary field', 'details': str(e)}), 400
-
-    return jsonify({'message': 'File uploaded successfully', 'entities': extracted_entities})
-"""
 
 # Configure upload folder
 #app.config['UPLOAD_FOLDER'] = '/path/to/upload/folder'
+@app.route('/update-prompts', methods=['POST'])
+def update_prompts():
+    try:
+        data = request.get_json()
+        if not data or not isinstance(data, dict):
+            return jsonify({'error': 'Invalid input, expected a JSON object with key-value pairs.'}), 400
 
+        prompts_file = r'C:\Users\hemac\brd-assist-azure\brd-assist\brd-assist-backend\Config_files_2\prompts_list_bs_req.json'
+
+        # Load existing prompts
+        with open(prompts_file, 'r', encoding='utf-8') as f:
+            prompts = json.load(f)
+
+        # Update keys with new values
+        for key, value in data.items():
+            if key in prompts:
+                prompts[key] = value
+            else:
+                # Optionally, skip or add new keys
+                prompts[key] = value
+
+        # Save updated prompts back to file
+        with open(prompts_file, 'w', encoding='utf-8') as f:
+            json.dump(prompts, f, ensure_ascii=False, indent=4)
+
+        return jsonify({'message': 'Prompts updated successfully', 'updated_prompts': prompts})
+    except Exception as e:
+        return jsonify({'error': 'Could not update prompts', 'details': str(e)}), 500
+
+@app.route('/generated-prompts', methods=['GET'])
+def get_generated_prompts():
+    try:
+        with open(r'C:\Users\hemac\brd-assist-azure\brd-assist\brd-assist-backend\Config_files_2\prompts_list_bs_req.json', 'r', encoding='utf-8') as f2:
+            prompts_bs_req = json.load(f2)
+        # Combine the two dictionaries
+        combined_prompts = {**prompts_bs_req}
+        return jsonify({'prompts': combined_prompts})
+    except Exception as e:
+        return jsonify({'error': 'Could not read prompt files', 'details': str(e)}), 500
 
 @app.route('/upload', methods=['POST'])
 def upload_file():

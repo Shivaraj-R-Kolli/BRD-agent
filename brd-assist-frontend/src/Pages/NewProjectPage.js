@@ -135,6 +135,7 @@ const NewProjectPage = () => {
 		"Business Needs and Requirements",
 		"Key Stakeholders",
 		"Key Milestones with Timelines",
+		"In Scope & Out Of Scope",
 	];
 
 	const [sections, setSections] = useState(

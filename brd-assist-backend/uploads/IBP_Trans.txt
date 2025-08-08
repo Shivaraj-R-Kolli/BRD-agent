@@ -1,0 +1,209 @@
+# IBP Training - Pricing Model Meeting Transcript
+
+**Meeting Date:** July 4, 2025  
+**Meeting Time:** 2:00 PM - 4:30 PM  
+**Meeting Type:** IBP Training - Pricing Model Administration  
+**Location:** Virtual Conference Room  
+
+**Attendees:**
+- **Sarah Chen** - Training Facilitator / System Administrator
+- **Marcus Rodriguez** - Product Leader (PL) - Blueberries
+- **Jennifer Kim** - Product Business Manager (PBM) - Strawberries  
+- **David Thompson** - Data Scientist
+- **Emily Watson** - Supply Chain Analyst
+- **Alex Kumar** - New Hire - Business Analyst
+- **Lisa Zhang** - IT Support Specialist
+
+---
+
+## Meeting Opening
+
+**Sarah Chen:** Good afternoon, everyone. Welcome to our IBP Training session on Pricing Model Administration. I know we have a mix of experienced users and some new team members, so we'll make sure to cover everything comprehensively. Alex, I know this is your first week with us, so please don't hesitate to ask questions.
+
+**Alex Kumar:** Thank you, Sarah. I'm excited to learn about this system.
+
+**Sarah Chen:** Perfect. Let's start with the system administration basics. The first thing we need to cover is updating the current period.
+
+## Section 1: System Administration and Setup
+
+**Sarah Chen:** Marcus, as our most experienced PL, can you walk us through why updating the current period is so critical?
+
+**Marcus Rodriguez:** Absolutely. The current period update is essential because it drives our Reference Month calculations. If we don't update this correctly, our CPI calculations on pages 2.05 and 2.06 will be completely off. I learned this the hard way last quarter when our pricing predictions were skewed by 15% because someone forgot to update the date.
+
+**Alex Kumar:** Sarah, you mentioned manually inputting the date. Is there a reason this isn't automated?
+
+**Lisa Zhang:** That's actually on our development roadmap. Currently, it's manual, but we're working on automating this process. The challenge is ensuring the system correctly identifies business days versus weekends and holidays.
+
+**Sarah Chen:** Great question, Alex. Now, let's move to master data loads. Emily, you handle a lot of the data imports. Can you explain the variety type import process?
+
+**Emily Watson:** Sure. We pull variety type data from each berry Enterprise Planning Anaplan through the data hub. The key thing to remember is that this has to be done for each berry type separately - blueberries, strawberries, raspberries, and blackberries. The system won't aggregate them automatically.
+
+**Jennifer Kim:** Emily, I've had issues with the geo hierarchy import from Atlas. Sometimes the data doesn't match what we have in our regional planning. How do you handle discrepancies?
+
+**Emily Watson:** Good point, Jennifer. When there's a mismatch, we need to coordinate with the Atlas team first. Never override the geo hierarchy in our system without confirming with them, because it affects downstream reporting across multiple teams.
+
+**Sarah Chen:** That's a crucial point. Now, let's talk about roles and permissions. David, as our data scientist, you have a unique role in this system. Can you explain your access level?
+
+**David Thompson:** I have access to input model coefficients, but I'm restricted from making pricing overrides. My role is focused on the analytical inputs - coefficients, reviewing elasticity curves, and validating the mathematical models. I can't make business decisions about final pricing.
+
+**Marcus Rodriguez:** And that's exactly how it should be. We have four predetermined roles in the system, and each serves a specific function. Product Leaders like myself can override predicted prices, while PBMs like Jennifer focus on premium calculations and planning group adjustments.
+
+**Alex Kumar:** Can someone explain what DOTA means? I see it referenced several times.
+
+**Sarah Chen:** DOTA stands for Deal, Opportunity, Territory, and Account. It's our hierarchical structure for organizing pricing data. Jennifer, do you want to elaborate?
+
+**Jennifer Kim:** Think of it as our organizational framework. We start with broad deal categories, then drill down to specific opportunities within territories, and finally to individual accounts. This structure allows us to make pricing adjustments at different levels of granularity.
+
+## Section 2: Pricing Model Input for Predicted Price
+
+**Sarah Chen:** Now let's dive into the meat of our pricing model. David, walk us through the model coefficients input process.
+
+**David Thompson:** The model coefficients come from our machine learning algorithms that analyze historical pricing data, market conditions, and consumer behavior. The order of coefficients is critical - population growth factors, seasonal adjustments, competitive pricing impacts, and economic indicators. If you input them in the wrong order, the entire model fails.
+
+**Alex Kumar:** How often do these coefficients change?
+
+**David Thompson:** We typically update them quarterly, but during volatile market periods like we saw during the pandemic, we might update them monthly. The key is balancing model stability with market responsiveness.
+
+**Sarah Chen:** Emily, let's talk about population census data. What's your process for ensuring accuracy?
+
+**Emily Watson:** We source population projections from multiple demographic agencies and cross-reference them. The challenge is that different regions have different reporting cycles, so we often have to interpolate data for certain time periods.
+
+**Marcus Rodriguez:** And that interpolation can significantly impact our household penetration calculations. Sarah, can you explain the HHP process?
+
+**Sarah Chen:** Certainly. For Household Penetration, we input the Fringe HHP percentage for the past year and the future-most year. The system linearly interpolates the middle years. However, we have two override options.
+
+**Jennifer Kim:** I use the percentage lift override frequently. For example, if we're launching a new marketing campaign, I might lift the interpolated HHP by 5% to account for increased brand awareness.
+
+**Marcus Rodriguez:** I prefer the absolute value override when we have concrete market research data. If consumer research shows we'll achieve 23% household penetration in year three, I'll override the interpolated value completely.
+
+**Alex Kumar:** What's the difference in practice between these two methods?
+
+**Sarah Chen:** Great question. Let me give you an example. If the interpolated HHP is 20%, and Jennifer uses a 5% lift override, the result is 21% - that's 20% plus 5% of 20%. If Marcus uses an absolute value override of 23%, it completely replaces the 20% with 23%.
+
+**David Thompson:** The mathematical distinction is important for model validation. Percentage lifts maintain the relative relationship to the trend, while absolute overrides create discontinuities that we need to account for in our algorithms.
+
+**Sarah Chen:** Now, let's address the CPI calculations. This is where many users struggle. The formula is: YoY Change % equals CPI for year y, month m, minus CPI for year y-1, month m, divided by CPI for year y-1, month m, times 100.
+
+**Emily Watson:** The reference month calculation confuses people. Can you clarify that logic?
+
+**Sarah Chen:** The reference month is either the prior-to-current month if today's date is less than the 15th, or the current month if today's date is greater than or equal to the 15th. So today being July 4th, our reference month would be June.
+
+**Lisa Zhang:** We've had tickets about the green highlighting not updating properly. That's usually because someone forgot to update the current period in step zero.
+
+**Marcus Rodriguez:** I always double-check the reference month before making any CPI-based decisions. A wrong reference month can throw off all our relative change calculations.
+
+## Section 3: Pricing Model Input Price
+
+**Sarah Chen:** Moving to pricing inputs. Marcus, walk us through the default price override process.
+
+**Marcus Rodriguez:** This is where business judgment meets data science. David's algorithms give us predicted prices, but we need to consider market realities. For example, if the predicted price for organic strawberries is $8.50 per pound, but we know our key competitor just announced a promotion at $7.99, I might override to $8.00 to stay competitive.
+
+**Jennifer Kim:** The premium calculations are critical here. Each planning group has different value propositions. Our premium berries might command a 15% premium over conventional, while our organic line might be 25% higher.
+
+**Alex Kumar:** How do you determine these premium percentages?
+
+**Jennifer Kim:** It's a combination of historical data, competitive analysis, and consumer willingness-to-pay studies. We adjust them seasonally too. Holiday periods might see higher premiums due to increased demand.
+
+**David Thompson:** The mathematical relationship is straightforward: Adjusted Price equals Baseline Price times one plus Price Premium percentage. But the business logic behind setting those premiums is complex.
+
+**Emily Watson:** And then we have the producing area and variety type overrides. Different growing regions have different cost structures and quality profiles.
+
+**Marcus Rodriguez:** Exactly. California strawberries might command a premium over Florida strawberries due to flavor profiles and growing conditions. The system allows us to adjust at that granular level.
+
+**Sarah Chen:** The high-level price adjustment feature is powerful but requires careful coordination. Jennifer, can you explain the DOTA-level adjustments?
+
+**Jennifer Kim:** DOTA-level adjustments cascade down through the hierarchy. If I make a 3% adjustment at the DOTA level, it applies to all deals within that category. This is useful for market-wide adjustments but requires careful consideration of downstream impacts.
+
+**David Thompson:** From a mathematical perspective, the system calculates the Deal Price percentage change at DOTA-level and applies it to individual Deal Prices. It maintains consistency across the hierarchy.
+
+## Section 4: Pricing Model Reports
+
+**Sarah Chen:** Let's move to reporting capabilities. Emily, you use the version comparison feature extensively. Walk us through that process.
+
+**Emily Watson:** Version comparison is essential for scenario planning. We might create a conservative version, an aggressive version, and a moderate version. The system lets us compare annual AOP revenue across these versions to understand the financial impact of different pricing strategies.
+
+**Marcus Rodriguez:** I use the weekly numbers comparison to track how pricing decisions affect short-term revenue. It's particularly useful during promotional periods to see immediate impact.
+
+**Alex Kumar:** What does AOP stand for?
+
+**Sarah Chen:** AOP is Annual Operating Plan. It's our yearly revenue and volume targets that drive business planning across all departments.
+
+**David Thompson:** The elasticity curve visualization is my favorite feature. We export the data and use Tableau to create interactive dashboards showing how price changes affect demand. It's crucial for understanding consumer price sensitivity.
+
+**Jennifer Kim:** The historical price by planning group report helps us understand seasonal patterns and long-term trends. I reference it constantly when setting new pricing strategies.
+
+**Lisa Zhang:** Just a technical note - the Tableau integration requires specific data formats. If you're having trouble with visualizations, check that your export matches the expected schema.
+
+**Emily Watson:** The price and volume trend visualization is excellent for identifying correlations. We can spot when volume drops are due to pricing versus external factors like weather or supply chain disruptions.
+
+**Marcus Rodriguez:** The AOP versus predicted price comparison is my accountability tool. It shows how often we override the model and by how much. If we're consistently overriding by large amounts, we need to revisit our model parameters.
+
+## Section 5: Snapshots and Exports
+
+**Sarah Chen:** Finally, let's cover version snapshots and exports. Jennifer, you manage snapshots for your planning groups. Explain the process.
+
+**Jennifer Kim:** Snapshots are our historical record. Before making significant changes, I always create a snapshot. It allows us to revert if needed and provides an audit trail for compliance purposes.
+
+**Emily Watson:** The manual backup feature is crucial for data integrity. We backup planning data weekly and before any major system updates.
+
+**Lisa Zhang:** From an IT perspective, these backups are stored in our secure database with automated redundancy. Recovery time is typically under 30 minutes if needed.
+
+**David Thompson:** I use snapshots for model validation. I can compare predicted outcomes against actual results to improve our algorithms.
+
+## Q&A Session
+
+**Alex Kumar:** This is overwhelming. What's the most common mistake new users make?
+
+**Marcus Rodriguez:** Forgetting to update the current period. It seems minor, but it cascades through the entire system.
+
+**Jennifer Kim:** Also, not understanding the hierarchy. Making changes at the wrong level can have unintended consequences across multiple planning groups.
+
+**David Thompson:** From a technical standpoint, inputting coefficients in the wrong order. The system doesn't validate the order - it assumes you know what you're doing.
+
+**Emily Watson:** Not coordinating data imports. If you import variety types before updating geo hierarchy, you might create orphaned records.
+
+**Sarah Chen:** What about permissions? Any gotchas there?
+
+**Lisa Zhang:** Users often request access to years they don't need. We grant minimal necessary access for security and to prevent accidental changes to historical data.
+
+**Alex Kumar:** How long does it take to become proficient with this system?
+
+**Marcus Rodriguez:** With regular use, about three months to feel comfortable. Six months to become truly proficient. The key is understanding the business logic behind the technical processes.
+
+**Jennifer Kim:** Practice with test data first. Don't learn on production data - the financial impact of mistakes can be significant.
+
+**David Thompson:** And always validate your results. If something seems unusual, investigate before proceeding.
+
+## Action Items and Next Steps
+
+**Sarah Chen:** Before we wrap up, let's establish some action items:
+
+1. **Alex** - Complete the online training modules by next Friday
+2. **Lisa** - Schedule follow-up session on advanced reporting features
+3. **David** - Provide Alex with sample coefficient data for practice
+4. **Jennifer** - Share planning group templates with Alex
+5. **Marcus** - Review Alex's first pricing scenario before implementation
+
+**Sarah Chen:** We'll schedule a follow-up session in two weeks to address any questions that arise as you start using the system. Remember, this is a powerful tool that directly impacts our revenue, so accuracy is paramount.
+
+**Alex Kumar:** Thank you everyone. This has been incredibly helpful. I feel much more confident about getting started.
+
+**Marcus Rodriguez:** Don't hesitate to reach out if you run into issues. We all learned through trial and error initially.
+
+**Jennifer Kim:** And remember, the system is only as good as the data we put into it. Garbage in, garbage out.
+
+**David Thompson:** Looking forward to seeing how the new features perform in practice. Keep me posted on any model performance issues.
+
+**Emily Watson:** Happy to help with any data import questions. Better to ask than to corrupt the dataset.
+
+**Lisa Zhang:** I'll send everyone the updated user guide and troubleshooting FAQ after this meeting.
+
+**Sarah Chen:** Thank you all for your time and expertise. Meeting adjourned at 4:30 PM.
+
+---
+
+**Meeting Notes:**
+- Recording available on company portal
+- Slides and documentation shared via email
+- Next training session scheduled for July 18, 2025
+- Follow-up one-on-one sessions available upon request

@@ -118,9 +118,9 @@ const NewProjectModal = ({ onClose }) => {
 
 		try {
 			const response = await axios.post(
-				"https://brdgeneration-hyaqcahxe8hqgth6.eastus-01.azurewebsites.net/upload",
+				// "https://brdgeneration-hyaqcahxe8hqgth6.eastus-01.azurewebsites.net/upload",
 				// brdgeneration-hyaqcahxe8hqgth6.eastus-01.azurewebsites.net
-				// "http://127.0.0.1:5000/upload",
+				"http://127.0.0.1:5000/upload",
 				formData,
 				{
 					headers: {
